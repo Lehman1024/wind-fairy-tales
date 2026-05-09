@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: StoryPageProps) {
   }
 
   return {
-    title: `${story.title.zh ?? story.title.en} | Wind Fairy Tales`,
-    description: `${story.sourceLabel} fairy tale in Chinese and English.`
+    title: story.title.zh ?? story.title.en,
+    description: `${story.sourceLabel} 童话故事，支持中文和英文阅读。`
   };
 }
 

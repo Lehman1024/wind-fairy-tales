@@ -125,6 +125,39 @@ export function SiteFooter({ language }: { language: LanguageMode }) {
             : "Notice: all data on this site comes from third parties and is not affiliated with this site. Please evaluate service quality carefully and avoid fraud."}
         </span>
       </div>
+      <div className="site-footer__sources" aria-label={language === "zh" ? "数据来源" : "Data sources"}>
+        <span>{language === "zh" ? "数据来源" : "Data sources"}</span>
+        <div className="site-footer__source-row">
+          <strong>{language === "zh" ? "格林：" : "Grimm:"}</strong>
+          <a href="https://www.grimmstories.com/zh/grimm_tonghua/list" rel="noreferrer" target="_blank">
+            {language === "zh" ? "中文来源" : "Chinese source"}
+          </a>
+          <span aria-hidden="true">/</span>
+          <a href="https://www.grimmstories.com/en/grimm_fairy-tales/list" rel="noreferrer" target="_blank">
+            {language === "zh" ? "英文来源" : "English source"}
+          </a>
+        </div>
+        <div className="site-footer__source-row">
+          <strong>{language === "zh" ? "安徒生：" : "Andersen:"}</strong>
+          <a href="https://www.yigushi.com/baby/antusheng/" rel="noreferrer" target="_blank">
+            {language === "zh" ? "中文来源" : "Chinese source"}
+          </a>
+          <span aria-hidden="true">/</span>
+          <a href="https://andersen.sdu.dk/vaerk/hersholt/index_e.html" rel="noreferrer" target="_blank">
+            {language === "zh" ? "英文来源" : "English source"}
+          </a>
+        </div>
+        <div className="site-footer__source-row">
+          <strong>{language === "zh" ? "一千零一夜：" : "Arabian Nights:"}</strong>
+          <a href="https://www.yigushi.com/baby/yiqianlingyiye/" rel="noreferrer" target="_blank">
+            {language === "zh" ? "中文来源" : "Chinese source"}
+          </a>
+          <span aria-hidden="true">/</span>
+          <a href="https://www.gutenberg.org/ebooks/128" rel="noreferrer" target="_blank">
+            {language === "zh" ? "英文来源" : "English source"}
+          </a>
+        </div>
+      </div>
       <div className="site-footer__links" aria-label={language === "zh" ? "友情链接" : "Friendly links"}>
         <span>{language === "zh" ? "友情链接" : "Friendly links"}</span>
         <a href="https://www.lehman.top/" rel="noreferrer" target="_blank">
@@ -132,24 +165,6 @@ export function SiteFooter({ language }: { language: LanguageMode }) {
         </a>
         <a href="https://www.windseeker.link/" rel="noreferrer" target="_blank">
           {language === "zh" ? "追风导航" : "Windseeker Links"}
-        </a>
-      </div>
-      <div className="site-footer__sources" aria-label={language === "zh" ? "数据来源" : "Data sources"}>
-        <span>{language === "zh" ? "数据来源" : "Data sources"}</span>
-        <a href="https://andersen.sdu.dk/vaerk/hersholt/index_e.html" rel="noreferrer" target="_blank">
-          {language === "zh" ? "安徒生英文来源" : "Andersen English source"}
-        </a>
-        <a href="https://www.yigushi.com/baby/antusheng/" rel="noreferrer" target="_blank">
-          {language === "zh" ? "安徒生中文来源" : "Andersen Chinese source"}
-        </a>
-        <a href="https://www.grimmstories.com/en/grimm_fairy-tales/list" rel="noreferrer" target="_blank">
-          {language === "zh" ? "格林童话来源" : "Grimm source"}
-        </a>
-        <a href="https://www.gutenberg.org/ebooks/128" rel="noreferrer" target="_blank">
-          {language === "zh" ? "一千零一夜英文来源" : "Arabian Nights English source"}
-        </a>
-        <a href="https://www.yigushi.com/baby/yiqianlingyiye/" rel="noreferrer" target="_blank">
-          {language === "zh" ? "一千零一夜中文来源" : "Arabian Nights Chinese source"}
         </a>
       </div>
       <div className="site-footer__legal" aria-label={language === "zh" ? "版权与备案信息" : "Copyright and filing information"}>

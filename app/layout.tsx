@@ -2,8 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Wind Fairy Tales",
-  description: "A bilingual fairy-tale text review site for Andersen and Grimm stories.",
+  title: {
+    default: "追风童话故事集",
+    template: "%s | 追风童话故事集"
+  },
+  description: "格林、安徒生与一千零一夜的双语文本阅读站。",
   icons: {
     icon: "/brand/favicon.svg"
   }
