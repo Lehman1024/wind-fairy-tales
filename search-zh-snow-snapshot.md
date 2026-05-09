@@ -1,0 +1,106 @@
+- generic [ref=e1] [box=0,12,1425,1000]:
+  - main [ref=e2] [box=0,12,1425,1000]:
+    - navigation "Primary navigation" [ref=e3] [box=123,12,1180,72]:
+      - link "追风童话故事集" [ref=e4] [cursor=pointer] [box=147,29,160,38]:
+        - /url: /
+        - generic [ref=e5] [box=195,38,112,20]: 追风童话故事集
+      - generic "Language switch" [ref=e6] [box=1179,28,100,40]:
+        - button "中" [ref=e7] [cursor=pointer] [box=1185,34,42,28]
+        - button "EN" [ref=e8] [cursor=pointer] [box=1231,34,42,28]
+    - generic [ref=e9] [box=123,84,1180,337]:
+      - generic [ref=e11] [box=423,144,858,111]:
+        - generic [ref=e12] [box=423,144,122,18]:
+          - img [ref=e13] [box=423,145,16,16]
+          - text: 儿童故事图书馆
+        - heading "打开一座双语童话森林" [level=1] [ref=e16] [box=423,175,858,70]
+      - generic "Corpus statistics" [ref=e17] [box=145,314,1136,83]:
+        - generic [ref=e18] [box=145,314,275,83]:
+          - strong [ref=e19] [box=163,328,239,33]: "424"
+          - text: 篇童话
+        - generic [ref=e20] [box=432,314,275,83]:
+          - strong [ref=e21] [box=450,328,239,33]: "201"
+          - text: 安徒生
+        - generic [ref=e22] [box=719,314,275,83]:
+          - strong [ref=e23] [box=737,328,239,33]: "223"
+          - text: 格林
+        - generic [ref=e24] [box=1006,314,275,83]:
+          - strong [ref=e25] [box=1024,328,239,33]: "424"
+          - text: 双语可读
+    - region "Catalog controls" [ref=e26] [box=123,421,1180,78]:
+      - generic [ref=e27] [box=147,438,587,44]:
+        - img [ref=e28] [box=161,451,17,18]
+        - textbox "Search stories" [active] [ref=e31] [box=186,449,533,22]:
+          - /placeholder: 搜索童话标题
+          - text: 雪
+      - generic "Source filter" [ref=e32] [box=745,437,264,46]:
+        - button "全部" [ref=e33] [cursor=pointer] [box=751,443,76,34]:
+          - img [ref=e34] [box=763,452,16,16]
+          - text: 全部
+        - button "安徒生" [ref=e36] [cursor=pointer] [box=832,443,91,34]:
+          - img [ref=e37] [box=844,452,16,16]
+          - text: 安徒生
+        - button "格林" [ref=e39] [cursor=pointer] [box=927,443,76,34]:
+          - img [ref=e40] [box=939,452,16,16]
+          - text: 格林
+      - generic "Version modes" [ref=e42] [box=1021,443,257,34]:
+        - generic [ref=e43] [box=1021,443,80,34]:
+          - img [ref=e44] [box=1035,452,16,16]
+          - text: 文本
+        - generic [ref=e46] [box=1110,443,80,34]:
+          - img [ref=e47] [box=1124,452,16,16]
+          - text: 插画
+        - generic [ref=e52] [box=1198,443,80,34]:
+          - img [ref=e53] [box=1212,452,16,16]
+          - text: 漫画
+    - generic [ref=e56] [box=123,499,1180,45]:
+      - generic [ref=e57] [box=145,517,59,19]: 5 篇故事
+      - generic [ref=e58] [box=1117,517,163,19]:
+        - img [ref=e59] [box=1117,519,15,15]
+        - text: 顶部可切换中文/英文
+    - region "Story list" [ref=e63] [box=123,544,1180,388]:
+      - link "安徒生童话 那个雪人 约 2,848 字" [ref=e1351] [cursor=pointer] [box=145,544,274,166]:
+        - /url: /stories/andersen/the_snow_man?lang=zh
+        - generic [ref=e1352] [box=165,564,234,53]:
+          - generic [ref=e1353] [box=165,566,70,18]: 安徒生童话
+          - heading "那个雪人" [level=2] [ref=e1354] [box=165,592,234,25]
+        - generic [ref=e1356] [box=165,662,116,28]:
+          - img [ref=e1357] [box=175,668,15,15]
+          - text: 约 2,848 字
+      - link "安徒生童话 冰雪女王 约 427 字" [ref=e1360] [cursor=pointer] [box=432,544,274,166]:
+        - /url: /stories/andersen/the_snow_queen?lang=zh
+        - generic [ref=e1361] [box=452,564,234,53]:
+          - generic [ref=e1362] [box=452,566,70,18]: 安徒生童话
+          - heading "冰雪女王" [level=2] [ref=e1363] [box=452,592,234,25]
+        - generic [ref=e1365] [box=452,662,104,28]:
+          - img [ref=e1366] [box=462,668,15,15]
+          - text: 约 427 字
+      - link "安徒生童话 降雪场 约 2,200 字" [ref=e1369] [cursor=pointer] [box=720,544,274,166]:
+        - /url: /stories/andersen/the_snowdrop?lang=zh
+        - generic [ref=e1370] [box=740,564,234,53]:
+          - generic [ref=e1371] [box=740,566,70,18]: 安徒生童话
+          - heading "降雪场" [level=2] [ref=e1372] [box=740,592,234,25]
+        - generic [ref=e1374] [box=740,662,116,28]:
+          - img [ref=e1375] [box=750,668,15,15]
+          - text: 约 2,200 字
+      - link "格林童话 白雪公主 约 278 字" [ref=e2449] [cursor=pointer] [box=1007,544,274,166]:
+        - /url: /stories/grimm/snowwhite?lang=zh
+        - generic [ref=e2450] [box=1027,564,234,53]:
+          - generic [ref=e2451] [box=1027,566,56,18]: 格林童话
+          - heading "白雪公主" [level=2] [ref=e2452] [box=1027,592,234,25]
+        - generic [ref=e2454] [box=1027,662,104,28]:
+          - img [ref=e2455] [box=1037,668,15,15]
+          - text: 约 278 字
+      - link "格林童话 雪白和玫瑰红 约 3,616 字" [ref=e2458] [cursor=pointer] [box=145,724,274,166]:
+        - /url: /stories/grimm/snowwhite_and_rosered?lang=zh
+        - generic [ref=e2459] [box=165,744,234,53]:
+          - generic [ref=e2460] [box=165,746,56,18]: 格林童话
+          - heading "雪白和玫瑰红" [level=2] [ref=e2461] [box=165,772,234,25]
+        - generic [ref=e2463] [box=165,842,116,28]:
+          - img [ref=e2464] [box=175,848,15,15]
+          - text: 约 3,616 字
+    - button "回到顶部" [box=1148,938,119,51]:
+      - generic [box=1198,954,30,19]: 顶部
+      - img [box=1235,955,17,17]
+  - button "Open Next.js Dev Tools" [ref=e3885] [cursor=pointer] [box=22,946,32,32]:
+    - img [ref=e3886] [box=22,942,40,40]
+  - alert [ref=e3889] [box=-1,1011,1,1]

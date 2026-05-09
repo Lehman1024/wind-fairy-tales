@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="220" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">Playful open storybook</title>
+  <desc id="desc">A bright open book with simple stars and a moon.</desc>
+  <rect width="320" height="220" rx="24" fill="#fff8ec"/>
+  <path d="M38 150h242" stroke="#243142" stroke-width="8" stroke-linecap="round"/>
+  <path d="M74 72c34 0 62 9 86 31v82c-25-19-53-29-86-29-12 0-23 2-33 6V82c10-6 21-10 33-10Z" fill="#ffffff" stroke="#243142" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M246 72c-34 0-62 9-86 31v82c25-19 53-29 86-29 12 0 23 2 33 6V82c-10-6-21-10-33-10Z" fill="#fff0c9" stroke="#243142" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M160 103v82" stroke="#243142" stroke-width="7" stroke-linecap="round"/>
+  <path d="M87 102c20 1 36 5 52 14M87 126c20 1 36 5 52 14" stroke="#8bd8bd" stroke-width="7" stroke-linecap="round"/>
+  <path d="M233 102c-20 1-36 5-52 14M233 126c-20 1-36 5-52 14" stroke="#ff8f70" stroke-width="7" stroke-linecap="round"/>
+  <path d="M194 36a23 23 0 1 0 31 30 31 31 0 1 1-31-30Z" fill="#ffd166" stroke="#243142" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M80 43l5 11 12 2-9 8 2 12-10-6-10 6 2-12-9-8 12-2 5-11Z" fill="#b9a7ff" stroke="#243142" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M254 50l4 8 9 2-7 6 2 9-8-5-8 5 2-9-7-6 9-2 4-8Z" fill="#8ecae6" stroke="#243142" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="53" cy="118" r="9" fill="#f7a8b8" stroke="#243142" stroke-width="4"/>
+  <circle cx="276" cy="118" r="9" fill="#8bd8bd" stroke="#243142" stroke-width="4"/>
+</svg>

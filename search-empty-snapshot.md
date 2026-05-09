@@ -1,0 +1,66 @@
+- generic [ref=e1] [box=0,12,1425,1000]:
+  - main [ref=e2] [box=0,12,1425,1000]:
+    - navigation "Primary navigation" [ref=e3] [box=123,12,1180,72]:
+      - link "追风童话故事集" [ref=e4] [cursor=pointer] [box=147,29,160,38]:
+        - /url: /
+        - generic [ref=e5] [box=195,38,112,20]: 追风童话故事集
+      - generic "Language switch" [ref=e6] [box=1179,28,100,40]:
+        - button "中" [ref=e7] [cursor=pointer] [box=1185,34,42,28]
+        - button "EN" [ref=e8] [cursor=pointer] [box=1231,34,42,28]
+    - generic [ref=e9] [box=123,84,1180,337]:
+      - generic [ref=e11] [box=423,144,858,111]:
+        - generic [ref=e12] [box=423,144,122,18]:
+          - img [ref=e13] [box=423,145,16,16]
+          - text: 儿童故事图书馆
+        - heading "打开一座双语童话森林" [level=1] [ref=e16] [box=423,175,858,70]
+      - generic "Corpus statistics" [ref=e17] [box=145,314,1136,83]:
+        - generic [ref=e18] [box=145,314,275,83]:
+          - strong [ref=e19] [box=163,328,239,33]: "424"
+          - text: 篇童话
+        - generic [ref=e20] [box=432,314,275,83]:
+          - strong [ref=e21] [box=450,328,239,33]: "201"
+          - text: 安徒生
+        - generic [ref=e22] [box=719,314,275,83]:
+          - strong [ref=e23] [box=737,328,239,33]: "223"
+          - text: 格林
+        - generic [ref=e24] [box=1006,314,275,83]:
+          - strong [ref=e25] [box=1024,328,239,33]: "424"
+          - text: 双语可读
+    - region "Catalog controls" [ref=e26] [box=123,421,1180,78]:
+      - generic [ref=e27] [box=147,438,587,44]:
+        - img [ref=e28] [box=161,451,17,18]
+        - textbox "Search stories" [active] [ref=e31] [box=186,449,533,22]:
+          - /placeholder: 搜索童话标题
+          - text: 不存在的故事XYZ
+      - generic "Source filter" [ref=e32] [box=745,437,264,46]:
+        - button "全部" [ref=e33] [cursor=pointer] [box=751,443,76,34]:
+          - img [ref=e34] [box=763,452,16,16]
+          - text: 全部
+        - button "安徒生" [ref=e36] [cursor=pointer] [box=832,443,91,34]:
+          - img [ref=e37] [box=844,452,16,16]
+          - text: 安徒生
+        - button "格林" [ref=e39] [cursor=pointer] [box=927,443,76,34]:
+          - img [ref=e40] [box=939,452,16,16]
+          - text: 格林
+      - generic "Version modes" [ref=e42] [box=1021,443,257,34]:
+        - generic [ref=e43] [box=1021,443,80,34]:
+          - img [ref=e44] [box=1035,452,16,16]
+          - text: 文本
+        - generic [ref=e46] [box=1110,443,80,34]:
+          - img [ref=e47] [box=1124,452,16,16]
+          - text: 插画
+        - generic [ref=e52] [box=1198,443,80,34]:
+          - img [ref=e53] [box=1212,452,16,16]
+          - text: 漫画
+    - generic [ref=e56] [box=123,499,1180,45]:
+      - generic [ref=e57] [box=145,517,59,19]: 0 篇故事
+      - generic [ref=e58] [box=1117,517,163,19]:
+        - img [ref=e59] [box=1117,519,15,15]
+        - text: 顶部可切换中文/英文
+    - region "Story list" [ref=e63] [box=123,544,1180,42]
+    - button "回到顶部" [box=1148,938,119,51]:
+      - generic [box=1198,954,30,19]: 顶部
+      - img [box=1235,955,17,17]
+  - button "Open Next.js Dev Tools" [ref=e3885] [cursor=pointer] [box=22,946,32,32]:
+    - img [ref=e3886] [box=22,942,40,40]
+  - alert [ref=e3889] [box=-1,1011,1,1]

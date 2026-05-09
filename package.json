@@ -1,0 +1,26 @@
+{
+  "name": "wind-fairy-tales",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "data:fetch": "node scripts/fetch-stories.mjs && node scripts/build-fairy-tales-json.mjs",
+    "data:bundle": "node scripts/build-fairy-tales-json.mjs",
+    "data:check": "node scripts/check-data.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest"
+  }
+}
