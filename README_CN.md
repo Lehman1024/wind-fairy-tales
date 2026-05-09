@@ -93,12 +93,15 @@ npm run data:check
 
 ## 环境变量
 
-备案号是公开展示信息，适合在 Vercel 的 Environment Variables 中配置。未配置时，对应页脚行不会显示。
+备案号是公开展示信息，适合在 Vercel 的 Environment Variables 中配置。未配置备案号时，对应页脚行不会显示。ICP备案默认跳转到 `https://beian.miit.gov.cn/`；公安备案可以配置数字备案编码或完整跳转链接，未配置时会尝试从备案号中提取数字生成跳转链接。
 
 | 变量 | 必填 | 说明 |
 | --- | --- | --- |
 | `NEXT_PUBLIC_ICP_RECORD` | 否 | ICP 备案号 |
+| `NEXT_PUBLIC_ICP_RECORD_URL` | 否 | ICP 备案跳转链接，默认 `https://beian.miit.gov.cn/` |
 | `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD` | 否 | 公安备案号 |
+| `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD_CODE` | 否 | 公安备案数字编码，用于生成跳转链接 |
+| `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD_URL` | 否 | 公安备案完整跳转链接 |
 | `NEXT_PUBLIC_POLICE_RECORD` | 否 | 公安备案号兼容别名 |
 
 参考 [.env.example](./.env.example)。
@@ -139,7 +142,7 @@ npm run data:check   # 校验数据完整性
 3. Framework Preset 选择 `Next.js`。
 4. Install Command 使用 `npm install`。
 5. Build Command 使用 `npm run build`。
-6. 如需展示备案号，在 Vercel 环境变量中配置 `NEXT_PUBLIC_ICP_RECORD` 和 `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD`。
+6. 如需展示备案跳转信息，在 Vercel 环境变量中配置 `NEXT_PUBLIC_ICP_RECORD`、`NEXT_PUBLIC_PUBLIC_SECURITY_RECORD` 和可选备案链接变量。
 
 ### 自托管服务器
 

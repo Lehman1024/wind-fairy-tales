@@ -7,9 +7,17 @@ import type { LanguageMode } from "../lib/stories";
 
 const THEME_STORAGE_KEY = "wind-fairy-tales-theme";
 const ICP_RECORD = process.env.NEXT_PUBLIC_ICP_RECORD?.trim();
+const ICP_RECORD_URL = process.env.NEXT_PUBLIC_ICP_RECORD_URL?.trim() || "https://beian.miit.gov.cn/";
 const PUBLIC_SECURITY_RECORD = (
   process.env.NEXT_PUBLIC_PUBLIC_SECURITY_RECORD ?? process.env.NEXT_PUBLIC_POLICE_RECORD
 )?.trim();
+const PUBLIC_SECURITY_RECORD_CODE =
+  process.env.NEXT_PUBLIC_PUBLIC_SECURITY_RECORD_CODE?.trim() || PUBLIC_SECURITY_RECORD?.replace(/\D/g, "") || "";
+const PUBLIC_SECURITY_RECORD_URL =
+  process.env.NEXT_PUBLIC_PUBLIC_SECURITY_RECORD_URL?.trim() ||
+  (PUBLIC_SECURITY_RECORD_CODE
+    ? `https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=${PUBLIC_SECURITY_RECORD_CODE}`
+    : "https://www.beian.gov.cn/");
 
 type SiteNavProps = {
   homeHref: string;
@@ -144,16 +152,22 @@ export function SiteFooter({ language }: { language: LanguageMode }) {
           {language === "zh" ? "一千零一夜中文来源" : "Arabian Nights Chinese source"}
         </a>
       </div>
-      <div className="site-footer__legal">
-        <span>© {currentYear} Wind Fairy Tales</span>
-        {ICP_RECORD ? <span>{language === "zh" ? `ICP备案号：${ICP_RECORD}` : `ICP filing: ${ICP_RECORD}`}</span> : null}
-        {PUBLIC_SECURITY_RECORD ? (
-          <span>
-            {language === "zh"
-              ? `公安备案号：${PUBLIC_SECURITY_RECORD}`
-              : `Public security filing: ${PUBLIC_SECURITY_RECORD}`}
-          </span>
-        ) : null}
+      <div className="site-footer__legal" aria-label={language === "zh" ? "版权与备案信息" : "Copyright and filing information"}>
+        <span className="site-footer__copyright">© {currentYear} Wind Fairy Tales</span>
+        <div className="site-footer__records">
+          {ICP_RECORD ? (
+            <a className="site-footer__record-link" href={ICP_RECORD_URL} rel="noreferrer" target="_blank">
+              {language === "zh" ? `ICP备案号：${ICP_RECORD}` : `ICP filing: ${ICP_RECORD}`}
+            </a>
+          ) : null}
+          {PUBLIC_SECURITY_RECORD ? (
+            <a className="site-footer__record-link" href={PUBLIC_SECURITY_RECORD_URL} rel="noreferrer" target="_blank">
+              {language === "zh"
+                ? `公安备案号：${PUBLIC_SECURITY_RECORD}`
+                : `Public security filing: ${PUBLIC_SECURITY_RECORD}`}
+            </a>
+          ) : null}
+        </div>
       </div>
     </footer>
   );

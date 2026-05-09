@@ -93,12 +93,15 @@ npm run data:check
 
 ## Environment Variables
 
-These values are public display values and can be configured in Vercel. If a value is empty, the corresponding footer line is hidden.
+These values are public display values and can be configured in Vercel. If a filing number is empty, the corresponding footer line is hidden. The ICP link defaults to `https://beian.miit.gov.cn/`; the public security link can be generated from the numeric record code or overridden with a full URL.
 
 | Variable | Required | Description |
 | --- | --- | --- |
 | `NEXT_PUBLIC_ICP_RECORD` | No | ICP filing number |
+| `NEXT_PUBLIC_ICP_RECORD_URL` | No | ICP filing link, defaults to `https://beian.miit.gov.cn/` |
 | `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD` | No | Public security filing number |
+| `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD_CODE` | No | Numeric public security record code used to build the filing link |
+| `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD_URL` | No | Full public security filing link override |
 | `NEXT_PUBLIC_POLICE_RECORD` | No | Compatible alias for public security filing number |
 
 See [.env.example](./.env.example).
@@ -139,7 +142,7 @@ npm run data:check   # Validate content integrity
 3. Select `Next.js` as the framework preset.
 4. Use `npm install` as the install command.
 5. Use `npm run build` as the build command.
-6. Configure `NEXT_PUBLIC_ICP_RECORD` and `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD` if filing numbers should be shown in the footer.
+6. Configure `NEXT_PUBLIC_ICP_RECORD`, `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD`, and optional filing URL variables if filing links should be shown in the footer.
 
 ### Self Hosting
 
