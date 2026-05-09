@@ -1,17 +1,41 @@
-.next/
-.playwright-mcp/
-.playwright-cli/
+# dependencies
 node_modules/
+
+# Next.js build output
+.next/
 out/
 dist/
 tsconfig.tsbuildinfo
-.next-dev*.log
-.translate-zh*.log
-tmp-translate-logs/
-wind-fairy-*.png
-figma-*.png
+
+# local environment
+.env
 .env*.local
+.vercel/
+
+# local browser/test artifacts
+.playwright-mcp/
+.playwright-cli/
+playwright-report/
+test-results/
+
+# local logs and caches
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+tmp-translate-logs/
+scripts/__pycache__/
+*.pyc
+
+# one-off audit screenshots and snapshots
+*-snapshot.md
+wind-*.png
+figma-*.png
+.tmp*.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
