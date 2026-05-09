@@ -343,10 +343,6 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
           </span>
           <span className="mode-chip mode-chip--future" aria-disabled="true">
             <Lock aria-hidden="true" size={15} />
-            {language === "zh" ? "插画 即将开放" : "Illustrated soon"}
-          </span>
-          <span className="mode-chip mode-chip--future" aria-disabled="true">
-            <Lock aria-hidden="true" size={15} />
             {language === "zh" ? "漫画 即将开放" : "Comic soon"}
           </span>
         </div>

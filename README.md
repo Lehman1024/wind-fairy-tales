@@ -1,33 +1,163 @@
 # Wind Fairy Tales
 
-A bilingual fairy-tale reading site for Grimm, Andersen, and Arabian Nights stories.
-Story bodies are stored as Markdown files under `content/`, while JSON files keep
-route and catalog metadata only.
+English / [简体中文](./README_CN.md)
 
-## V1 Scope
+Wind Fairy Tales is a bilingual fairy-tale reading site built with `Next.js 16 + TypeScript`. It collects Grimm, Andersen, and Arabian Nights stories, keeps Chinese as the default language, and lets readers switch to English from the top navigation.
 
-- 359 bilingual stories: 201 Grimm, 143 Andersen, and 15 Arabian Nights.
-- Chinese is the default language; English is available from the top navigation switch.
-- Text mode is implemented now. Illustrated and comic modes remain visible as future product directions.
-- The visual direction is adapted from the Figma Community reference
-  [Kids Stories Landing Page](https://www.figma.com/community/file/1547621783582357327/kids-stories-landing-page-website-designs-free-website-templates-web-design-inspiration):
-  playful story-first typography, warm kid-friendly color blocks, and simple reading-focused navigation.
+The current version focuses on text reading. Comic mode is kept as a possible future direction.
+
+## Features
+
+- Chinese / English language switch.
+- Story catalog grouped by Grimm, Andersen, and Arabian Nights.
+- Local search across titles, sources, tags, and story metadata.
+- Reading progress, recent reading history, back-to-top button, and day/night mode.
+- Markdown-based story bodies with JSON metadata indexes.
+- Static, database-free architecture suitable for Vercel deployment.
+
+## Story Collection
+
+| Collection | Count | Status |
+| --- | ---: | --- |
+| Grimm | 201 | Bilingual text |
+| Andersen | 143 | Bilingual text |
+| Arabian Nights | 15 | Bilingual text |
+| Total | 359 | Chinese / English supported |
+
+## Data Sources And Notice
+
+All story data comes from third-party sources and is not affiliated with this site. Please verify the service quality, copyright, license, attribution, and redistribution requirements of each source before public deployment or reuse.
+
+| Collection | English Source | Chinese Source |
+| --- | --- | --- |
+| Grimm | [GrimmStories](https://www.grimmstories.com/en/grimm_fairy-tales/list) | [GrimmStories Chinese](https://www.grimmstories.com/zh/grimm_tonghua/list) |
+| Andersen | [H.C. Andersen Center / SDU](https://andersen.sdu.dk/vaerk/hersholt/index_e.html) | [Yigushi Andersen](https://www.yigushi.com/baby/antusheng/) |
+| Arabian Nights | [Project Gutenberg](https://www.gutenberg.org/ebooks/128) | [Yigushi Arabian Nights](https://www.yigushi.com/baby/yiqianlingyiye/) |
+
+The application code is released under the MIT License. Third-party story text, translations, titles, and source-page content remain subject to their original rights and terms. The MIT License of this repository does not change the license status of third-party content.
+
+## Tech Stack
+
+- Framework: `Next.js App Router`
+- Language: `TypeScript`
+- Styling: global CSS variables and responsive CSS
+- Icons: `lucide-react`
+- Content: Markdown body files plus JSON metadata indexes
+- Runtime data: local files loaded at build time, no database required
+
+## Project Structure
+
+```text
+wind-fairy-tales/
+├─ app/
+│  ├─ globals.css
+│  ├─ layout.tsx
+│  ├─ page.tsx
+│  └─ stories/[source]/[slug]/page.tsx
+├─ components/
+│  ├─ HomeCatalog.tsx
+│  ├─ StoryReader.tsx
+│  ├─ SiteChrome.tsx
+│  ├─ languagePreference.ts
+│  └─ readingHistory.ts
+├─ content/
+│  ├─ fairy-tales.json
+│  ├─ stories.index.json
+│  ├─ source/{grimm,andersen,arabian}/*.md
+│  └─ translations/zh/{grimm,andersen,arabian}/*.md
+├─ lib/
+│  └─ stories.ts
+├─ public/
+│  └─ brand/
+├─ scripts/
+│  ├─ fetch-stories.mjs
+│  ├─ build-fairy-tales-json.mjs
+│  └─ check-data.mjs
+├─ .env.example
+├─ LICENSE
+├─ next.config.ts
+├─ package.json
+└─ README.md
+```
+
+## Content Workflow
+
+Story bodies are stored independently under `content/source/*/*.md` and `content/translations/zh/*/*.md`. `content/fairy-tales.json` is an index only; it stores routes, titles, stats, tags, content paths, source URLs, and mode metadata, but no story body text.
+
+After editing Markdown content or `content/stories.index.json`, run:
+
+```bash
+npm run data:bundle
+npm run data:check
+```
+
+## Environment Variables
+
+These values are public display values and can be configured in Vercel. If a value is empty, the corresponding footer line is hidden.
+
+| Variable | Required | Description |
+| --- | --- | --- |
+| `NEXT_PUBLIC_ICP_RECORD` | No | ICP filing number |
+| `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD` | No | Public security filing number |
+| `NEXT_PUBLIC_POLICE_RECORD` | No | Compatible alias for public security filing number |
+
+See [.env.example](./.env.example).
+
+## Development
+
+Node.js v24 and npm v11 have been used for local verification.
+
+```bash
+npm install
+npm run dev
+```
+
+Visit:
+
+```text
+http://localhost:3000
+```
 
 ## Scripts
 
-- `npm run data:fetch` downloads source texts, fetches matched Chinese Markdown files, regenerates the story index, and rebuilds the JSON index.
-- `npm run data:bundle` rebuilds `content/fairy-tales.json` as an index from the source content files and story index.
-- `npm run data:check` validates story counts, unique slugs, content files, source paths, and the JSON index.
-- `npm run dev` starts the website.
-- `npm run build` builds the Next.js app.
+```bash
+npm run dev          # Start local development
+npm run lint         # Run TypeScript checks
+npm run build        # Build production output
+npm run start        # Start production server
+npm run data:fetch   # Fetch and rebuild content files and indexes
+npm run data:bundle  # Rebuild content/fairy-tales.json
+npm run data:check   # Validate content integrity
+```
 
-## Data Storage
+## Deployment
 
-- `content/fairy-tales.json` is the website index. It contains story metadata, counts, tags, modes, content paths, and source URLs, but no story body text.
-- `content/source/andersen/*.md` keeps Andersen English source files from H.C. Andersen Center / SDU.
-- `content/source/grimm/*.md` keeps GrimmStories English Markdown files with frontmatter.
-- `content/source/arabian/*.md` keeps Arabian Nights English Markdown files from Project Gutenberg.
-- `content/translations/zh/{grimm,andersen,arabian}/*.md` keeps the editable Chinese Markdown files with frontmatter.
-- `content/stories.index.json` keeps the upstream catalog metadata and stable route fields.
+### Vercel
 
-After editing any `.txt`, `.md`, or `stories.index.json` file, run `npm run data:bundle` so the website index reflects the latest content.
+1. Push the repository to GitHub, GitLab, or Bitbucket.
+2. Import the repository in Vercel.
+3. Select `Next.js` as the framework preset.
+4. Use `npm install` as the install command.
+5. Use `npm run build` as the build command.
+6. Configure `NEXT_PUBLIC_ICP_RECORD` and `NEXT_PUBLIC_PUBLIC_SECURITY_RECORD` if filing numbers should be shown in the footer.
+
+### Self Hosting
+
+```bash
+npm install
+npm run build
+npm run start
+```
+
+For production self hosting, you can keep the process alive with `PM2` or `systemd`, then route traffic through `Nginx` or a CDN.
+
+## Roadmap
+
+- Current: text reading, bilingual switching, search, categories, recent reading, and day/night mode.
+- Future: comic-style story presentation.
+
+## License
+
+The application code is licensed under the [MIT License](./LICENSE).
+
+Third-party story content is not covered by this repository's MIT License. See [Data Sources And Notice](#data-sources-and-notice).

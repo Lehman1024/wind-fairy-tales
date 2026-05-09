@@ -638,7 +638,7 @@ async function fetchAndersenStories(existingIndex) {
         zh: andersenChineseSourceName
       },
       availableModes: ["text"],
-      plannedModes: ["illustrated", "comic"]
+      plannedModes: ["comic"]
     };
   });
 
@@ -733,7 +733,7 @@ async function fetchGrimmStories(existingIndex) {
         zh: grimmSourceName
       },
       availableModes: ["text"],
-      plannedModes: ["illustrated", "comic"]
+      plannedModes: ["comic"]
     };
   });
 
@@ -831,7 +831,7 @@ async function fetchArabianStories() {
         zh: arabianChineseSourceName
       },
       availableModes: ["text"],
-      plannedModes: ["illustrated", "comic"]
+      plannedModes: ["comic"]
     };
   });
 

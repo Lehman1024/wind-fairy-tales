@@ -867,7 +867,7 @@ p {
 
 .site-footer {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(220px, 0.9fr) minmax(240px, 1fr);
+  grid-template-columns: minmax(0, 1.35fr) minmax(150px, 0.7fr) minmax(220px, 0.95fr) minmax(210px, 0.8fr);
   gap: 18px;
   max-width: 1180px;
   margin: 42px auto 0;
@@ -879,6 +879,7 @@ p {
 
 .site-footer__brand,
 .site-footer__links,
+.site-footer__sources,
 .site-footer__legal {
   display: flex;
   min-width: 0;
@@ -887,9 +888,14 @@ p {
 }
 
 .site-footer strong,
-.site-footer__links > span {
+.site-footer__links > span,
+.site-footer__sources > span {
   color: var(--ink);
   font-weight: 950;
+}
+
+.site-footer__notice {
+  line-height: 1.65;
 }
 
 .site-footer a {
@@ -1024,6 +1030,7 @@ p {
 .page--night .back-link,
 .page--night .site-footer strong,
 .page--night .site-footer__links > span,
+.page--night .site-footer__sources > span,
 .page--night .site-footer a {
   color: #fff4dc;
 }

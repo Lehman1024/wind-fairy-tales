@@ -6,6 +6,10 @@ import { useEffect, useState, type MouseEvent } from "react";
 import type { LanguageMode } from "../lib/stories";
 
 const THEME_STORAGE_KEY = "wind-fairy-tales-theme";
+const ICP_RECORD = process.env.NEXT_PUBLIC_ICP_RECORD?.trim();
+const PUBLIC_SECURITY_RECORD = (
+  process.env.NEXT_PUBLIC_PUBLIC_SECURITY_RECORD ?? process.env.NEXT_PUBLIC_POLICE_RECORD
+)?.trim();
 
 type SiteNavProps = {
   homeHref: string;
@@ -107,9 +111,23 @@ export function SiteFooter({ language }: { language: LanguageMode }) {
             ? "格林、安徒生与一千零一夜的双语文本阅读站。"
             : "A bilingual reading library for Grimm, Andersen, and Arabian Nights stories."}
         </span>
+        <span className="site-footer__notice">
+          {language === "zh"
+            ? "声明：网站上的数据均来自于第三方，与本站无关。请注意甄别服务质量，避免上当受骗。"
+            : "Notice: all data on this site comes from third parties and is not affiliated with this site. Please evaluate service quality carefully and avoid fraud."}
+        </span>
       </div>
       <div className="site-footer__links" aria-label={language === "zh" ? "友情链接" : "Friendly links"}>
-        <span>{language === "zh" ? "友情链接" : "Links"}</span>
+        <span>{language === "zh" ? "友情链接" : "Friendly links"}</span>
+        <a href="https://www.lehman.top/" rel="noreferrer" target="_blank">
+          {language === "zh" ? "逐风者" : "Windseeker"}
+        </a>
+        <a href="https://www.windseeker.link/" rel="noreferrer" target="_blank">
+          {language === "zh" ? "追风导航" : "Windseeker Links"}
+        </a>
+      </div>
+      <div className="site-footer__sources" aria-label={language === "zh" ? "数据来源" : "Data sources"}>
+        <span>{language === "zh" ? "数据来源" : "Data sources"}</span>
         <a href="https://andersen.sdu.dk/vaerk/hersholt/index_e.html" rel="noreferrer" target="_blank">
           {language === "zh" ? "安徒生英文来源" : "Andersen English source"}
         </a>
@@ -125,14 +143,17 @@ export function SiteFooter({ language }: { language: LanguageMode }) {
         <a href="https://www.yigushi.com/baby/yiqianlingyiye/" rel="noreferrer" target="_blank">
           {language === "zh" ? "一千零一夜中文来源" : "Arabian Nights Chinese source"}
         </a>
-        <a href="https://www.figma.com/community/website-templates" rel="noreferrer" target="_blank">
-          Figma Templates
-        </a>
       </div>
       <div className="site-footer__legal">
         <span>© {currentYear} Wind Fairy Tales</span>
-        <span>{language === "zh" ? "ICP备案号：待补充" : "ICP filing: pending"}</span>
-        <span>{language === "zh" ? "公安备案号：待补充" : "Public security filing: pending"}</span>
+        {ICP_RECORD ? <span>{language === "zh" ? `ICP备案号：${ICP_RECORD}` : `ICP filing: ${ICP_RECORD}`}</span> : null}
+        {PUBLIC_SECURITY_RECORD ? (
+          <span>
+            {language === "zh"
+              ? `公安备案号：${PUBLIC_SECURITY_RECORD}`
+              : `Public security filing: ${PUBLIC_SECURITY_RECORD}`}
+          </span>
+        ) : null}
       </div>
     </footer>
   );
