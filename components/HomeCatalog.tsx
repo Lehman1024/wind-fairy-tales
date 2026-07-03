@@ -1,27 +1,44 @@
+/**
+ * Interactive bilingual fairy-tale catalog page with search, filters, and reading history.
+ *
+ * @author Lehman+AI
+ * @blog https://www.lehman.top
+ * @since 2026/06/11 10:36
+ */
+
 "use client";
 
 import Link from "next/link";
 import {
+  ArrowDownAZ,
+  ArrowDownNarrowWide,
   ArrowRight,
+  ArrowUpAZ,
+  ArrowUpNarrowWide,
+  BookHeart,
   BookOpen,
+  Castle,
   Clock,
+  Crown,
   Feather,
-  Languages,
-  Lock,
-  MessageSquareText,
+  ListFilter,
   Search,
   Sparkles,
   Tag,
+  WandSparkles,
   X
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import type { LanguageMode, StoryIntentTag, StorySummary } from "../lib/stories";
-import { localizedHref, readPreferredLanguage, savePreferredLanguage } from "./languagePreference";
+import { syncDocumentMetadata } from "./documentMetadata";
+import { localizedHref, readPreferredLanguage, savePreferredLanguage, syncDocumentLanguage } from "./languagePreference";
 import { readReadingHistory, type ReadingHistoryItem } from "./readingHistory";
 import { FloatingTopButton, SiteFooter, SiteNav, useSiteTheme } from "./SiteChrome";
 
 type SourceFilter = "all" | "grimm" | "andersen" | "arabian";
 type IntentFilter = "all" | StoryIntentTag;
+type SortMode = "name" | "length";
+type SortOrder = "asc" | "desc";
 
 type HomeCatalogProps = {
   stories: StorySummary[];
@@ -52,16 +69,33 @@ const intentTabs: Array<{ value: IntentFilter; zh: string; en: string }> = [
   { value: "princess", zh: "公主", en: "Princess" }
 ];
 
+const sortTabs: Array<{ value: SortMode; zh: string; en: string }> = [
+  { value: "name", zh: "名字排排坐", en: "Name parade" },
+  { value: "length", zh: "字数量身高", en: "Word-count ladder" }
+];
+
 const recommendationSlugs = [
   "the_emperors_new_clothes",
   "the_little_match_girl",
-  "the_snow_queen",
   "the_ugly_duckling",
-  "cinderella",
-  "little_red_riding_hood",
+  "aschenputtel",
+  "little_red_cap",
+  "snow-white",
+  "sleeping_beauty",
   "aladdin_and_the_wonderful_lamp",
   "the_story_of_ali_baba_and_the_forty_thieves"
 ];
+
+const pageMetadata = {
+  zh: {
+    title: "追风童话故事集",
+    description: "格林、安徒生与一千零一夜的双语文本阅读站。"
+  },
+  en: {
+    title: "Wind Fairy Tales",
+    description: "A bilingual reading library for Grimm, Andersen, and Arabian Nights stories."
+  }
+};
 
 function isSourceFilter(value: string | null): value is SourceFilter {
   return value === "all" || value === "grimm" || value === "andersen" || value === "arabian";
@@ -69,6 +103,14 @@ function isSourceFilter(value: string | null): value is SourceFilter {
 
 function isIntentFilter(value: string | null): value is IntentFilter {
   return intentTabs.some((tab) => tab.value === value);
+}
+
+function isSortMode(value: string | null): value is SortMode {
+  return value === "name" || value === "length";
+}
+
+function isSortOrder(value: string | null): value is SortOrder {
+  return value === "asc" || value === "desc";
 }
 
 function storyTitle(story: StorySummary, language: LanguageMode) {
@@ -108,9 +150,55 @@ function formatLastRead(timestamp: number, language: LanguageMode) {
   return language === "zh" ? `${days} 天前` : `${days}d ago`;
 }
 
+function tagSearchValues(tags: StoryIntentTag[]) {
+  return tags.flatMap((tag) => {
+    const label = intentTabs.find((tab) => tab.value === tag);
+    return [tag, label?.zh, label?.en];
+  });
+}
+
+function storySearchValues(story: StorySummary) {
+  return [
+    story.title.en,
+    story.title.zh,
+    story.sourceLabel,
+    sourceName(story, "zh"),
+    sourceName(story, "en"),
+    story.slug.replace(/[-_]/g, " "),
+    ...tagSearchValues(story.tags),
+    String(story.wordCount),
+    String(story.zhCharCount)
+  ].filter((value): value is string => Boolean(value));
+}
+
+function compareStoryTitles(a: StorySummary, b: StorySummary, language: LanguageMode) {
+  return storyTitle(a, language).localeCompare(storyTitle(b, language), language === "zh" ? "zh-CN" : "en-US", {
+    numeric: true,
+    sensitivity: "base"
+  });
+}
+
+function sortOrderLabel(sortMode: SortMode, sortOrder: SortOrder, language: LanguageMode) {
+  if (language === "zh") {
+    if (sortMode === "length") {
+      return sortOrder === "asc" ? "小小在前" : "大大在前";
+    }
+
+    return sortOrder === "asc" ? "A 到 Z 蹦蹦跳" : "Z 到 A 倒着溜";
+  }
+
+  if (sortMode === "length") {
+    return sortOrder === "asc" ? "Tiny tales first" : "Big tales first";
+  }
+
+  return sortOrder === "asc" ? "A to Z skip" : "Z to A twirl";
+}
+
 export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
   const [source, setSource] = useState<SourceFilter>("all");
   const [activeIntent, setActiveIntent] = useState<IntentFilter>("all");
+  const [sortMode, setSortMode] = useState<SortMode>("name");
+  const [sortOrder, setSortOrder] = useState<SortOrder>("asc");
   const [language, setLanguage] = useState<LanguageMode>("zh");
   const [query, setQuery] = useState("");
   const [recentItems, setRecentItems] = useState<ReadingHistoryItem[]>([]);
@@ -122,6 +210,8 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
     const preferredLanguage = readPreferredLanguage();
     const sourceParam = params.get("source");
     const tagParam = params.get("tag");
+    const sortParam = params.get("sort");
+    const orderParam = params.get("order");
 
     if (preferredLanguage) {
       setLanguage(preferredLanguage);
@@ -135,10 +225,23 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
       setActiveIntent(tagParam);
     }
 
+    if (isSortMode(sortParam)) {
+      setSortMode(sortParam);
+    }
+
+    if (isSortOrder(orderParam)) {
+      setSortOrder(orderParam);
+    }
+
     setQuery(params.get("q") ?? "");
     setRecentItems(readReadingHistory());
     setIsReady(true);
   }, []);
+
+  useEffect(() => {
+    syncDocumentLanguage(language);
+    syncDocumentMetadata(pageMetadata[language]);
+  }, [language]);
 
   useEffect(() => {
     if (!isReady) {
@@ -147,6 +250,8 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
 
     const params = new URLSearchParams();
     params.set("lang", language);
+    params.set("sort", sortMode);
+    params.set("order", sortOrder);
 
     if (query.trim()) {
       params.set("q", query.trim());
@@ -166,7 +271,7 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
     }
 
     savePreferredLanguage(language);
-  }, [activeIntent, isReady, language, query, source]);
+  }, [activeIntent, isReady, language, query, sortMode, sortOrder, source]);
 
   function updateLanguage(nextLanguage: LanguageMode) {
     setLanguage(nextLanguage);
@@ -181,7 +286,9 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
   const catalogParams = {
     q: query.trim() || undefined,
     source: source !== "all" ? source : undefined,
-    tag: activeIntent !== "all" ? activeIntent : undefined
+    tag: activeIntent !== "all" ? activeIntent : undefined,
+    sort: sortMode,
+    order: sortOrder
   };
 
   const recommendedStories = useMemo(
@@ -196,7 +303,8 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
   const filteredStories = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
 
-    return stories.filter((story) => {
+    const direction = sortOrder === "asc" ? 1 : -1;
+    const filtered = stories.filter((story) => {
       if (source !== "all" && story.source !== source) {
         return false;
       }
@@ -209,18 +317,43 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
         return true;
       }
 
-      return [story.title.en, story.title.zh, story.sourceLabel]
-        .filter(Boolean)
-        .some((value) => value!.toLowerCase().includes(normalizedQuery));
+      return storySearchValues(story).some((value) => value.toLowerCase().includes(normalizedQuery));
     });
-  }, [activeIntent, query, source, stories]);
+
+    return [...filtered].sort((a, b) => {
+      const titleCompare = compareStoryTitles(a, b, language);
+
+      if (sortMode === "name") {
+        return titleCompare * direction || a.id.localeCompare(b.id);
+      }
+
+      const aLength = language === "zh" ? a.zhCharCount : a.wordCount;
+      const bLength = language === "zh" ? b.zhCharCount : b.wordCount;
+      const lengthCompare = aLength - bLength;
+
+      if (lengthCompare !== 0) {
+        return lengthCompare * direction;
+      }
+
+      return titleCompare || a.id.localeCompare(b.id);
+    });
+  }, [activeIntent, language, query, sortMode, sortOrder, source, stories]);
+
+  const SortDirectionIcon =
+    sortMode === "name"
+      ? sortOrder === "asc"
+        ? ArrowUpAZ
+        : ArrowDownAZ
+      : sortOrder === "asc"
+        ? ArrowUpNarrowWide
+        : ArrowDownNarrowWide;
 
   const searchBox = (
     <div className="search-field">
       <Search aria-hidden="true" size={18} />
       <input
         aria-label="Search stories"
-        placeholder={language === "zh" ? "搜索童话标题" : "Search story titles"}
+        placeholder={language === "zh" ? "搜索标题、来源或主题" : "Search titles, sources, or moods"}
         value={query}
         onChange={(event) => setQuery(event.target.value)}
       />
@@ -245,6 +378,12 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
       <section className="catalog-hero">
         <div className="catalog-hero__visual" aria-hidden="true">
           <img src="/brand/storybook-mark.svg" alt="" />
+          <div className="hero-picture-card hero-picture-card--front">
+            <img src="/picture-books/grimm/the_frog_king_or_iron_henry/scene-01.webp" alt="" />
+          </div>
+          <div className="hero-picture-card hero-picture-card--back">
+            <img src="/picture-books/grimm/the_wolf_and_the_seven_little_goats/scene-02.webp" alt="" />
+          </div>
         </div>
         <div className="catalog-hero__content">
           <div className="eyebrow">
@@ -252,6 +391,25 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
             {language === "zh" ? "儿童故事图书馆" : "Children's Story Library"}
           </div>
           <h1>{language === "zh" ? "打开一座双语童话森林" : "A Bilingual Forest of Fairy Tales"}</h1>
+          <p>
+            {language === "zh"
+              ? "按心情、来源和长短挑一篇故事，让小小书签带你去下一座城堡。"
+              : "Pick by mood, shelf, or story size, then let a tiny bookmark lead you to the next castle."}
+          </p>
+          <div className="catalog-hero__charms" aria-hidden="true">
+            <span>
+              <Castle size={15} />
+              {language === "zh" ? "城堡入口" : "Castle gate"}
+            </span>
+            <span>
+              <Crown size={15} />
+              {language === "zh" ? "皇冠书签" : "Crown mark"}
+            </span>
+            <span>
+              <WandSparkles size={15} />
+              {language === "zh" ? "魔法排序" : "Magic sort"}
+            </span>
+          </div>
           <div className="mobile-quick-search">{searchBox}</div>
         </div>
         <div className="stat-strip" aria-label="Corpus statistics">
@@ -336,26 +494,39 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
           ))}
         </div>
 
-        <div className="mode-row" aria-label="Version modes">
-          <span className="mode-chip mode-chip--active">
-            <MessageSquareText aria-hidden="true" size={16} />
-            {language === "zh" ? "文本" : "Text"}
-          </span>
-          <span className="mode-chip mode-chip--future" aria-disabled="true">
-            <Lock aria-hidden="true" size={15} />
-            {language === "zh" ? "漫画 即将开放" : "Comic soon"}
-          </span>
-        </div>
       </section>
 
       <section className="result-header" aria-live="polite">
-        <span>
+        <span className="result-count">
+          <BookHeart aria-hidden="true" size={16} />
           {filteredStories.length.toLocaleString()} {language === "zh" ? "篇故事" : "stories"}
         </span>
-        <span>
-          <Languages aria-hidden="true" size={15} />
-          {language === "zh" ? "顶部可切换中文/英文" : "Switch Chinese/English in the top nav"}
-        </span>
+        <div className="sort-shelf" aria-label={language === "zh" ? "故事排序" : "Story sorting"}>
+          <span className="sort-shelf__label">
+            <ListFilter aria-hidden="true" size={15} />
+            {language === "zh" ? "故事小书架" : "Story shelf"}
+          </span>
+          <div className="sort-shelf__modes">
+            {sortTabs.map((tab) => (
+              <button
+                className={sortMode === tab.value ? "is-active" : ""}
+                key={tab.value}
+                onClick={() => setSortMode(tab.value)}
+                type="button"
+              >
+                {language === "zh" ? tab.zh : tab.en}
+              </button>
+            ))}
+          </div>
+          <button
+            className="sort-order-button"
+            onClick={() => setSortOrder(sortOrder === "asc" ? "desc" : "asc")}
+            type="button"
+          >
+            <SortDirectionIcon aria-hidden="true" size={15} />
+            {sortOrderLabel(sortMode, sortOrder, language)}
+          </button>
+        </div>
       </section>
 
       {filteredStories.length ? (
@@ -366,6 +537,9 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
               href={localizedHref(`/stories/${story.source}/${story.slug}`, language, catalogParams)}
               key={story.id}
             >
+              <span className="story-card__sparkle" aria-hidden="true">
+                <WandSparkles size={18} />
+              </span>
               <div>
                 <div className="story-card__source">{sourceName(story, language)}</div>
                 <h2>{storyTitle(story, language)}</h2>

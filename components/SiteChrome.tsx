@@ -1,9 +1,18 @@
+/**
+ * Shared site chrome with navigation, theme switching, footer links, and scroll controls.
+ *
+ * @author Lehman+AI
+ * @blog https://www.lehman.top
+ * @since 2026/06/16 13:42
+ */
+
 "use client";
 
 import Link from "next/link";
-import { ArrowUp, Moon, Sun } from "lucide-react";
+import { ArrowUp, BookHeart, Moon, Sparkles, Sun, WandSparkles } from "lucide-react";
 import { useEffect, useState, type MouseEvent } from "react";
 import type { LanguageMode } from "../lib/stories";
+import { readStorageItem, writeStorageItem } from "./safeStorage";
 
 const THEME_STORAGE_KEY = "wind-fairy-tales-theme";
 const ICP_RECORD = process.env.NEXT_PUBLIC_ICP_RECORD?.trim();
@@ -32,14 +41,14 @@ export function useSiteTheme() {
   const [nightMode, setNightMode] = useState(false);
 
   useEffect(() => {
-    const storedTheme = window.localStorage.getItem(THEME_STORAGE_KEY);
+    const storedTheme = readStorageItem(THEME_STORAGE_KEY);
     setNightMode(storedTheme === "night");
   }, []);
 
   function toggleTheme() {
     setNightMode((value) => {
       const nextValue = !value;
-      window.localStorage.setItem(THEME_STORAGE_KEY, nextValue ? "night" : "day");
+      writeStorageItem(THEME_STORAGE_KEY, nextValue ? "night" : "day");
       return nextValue;
     });
   }
@@ -101,7 +110,7 @@ export function FloatingTopButton({ language }: { language: LanguageMode }) {
       type="button"
     >
       <span className="top-button__mascot" aria-hidden="true" />
-      <span>{language === "zh" ? "顶部" : "Top"}</span>
+      <span>{language === "zh" ? "飞回顶部" : "Fly up"}</span>
       <ArrowUp aria-hidden="true" size={18} />
     </button>
   );
@@ -113,11 +122,18 @@ export function SiteFooter({ language }: { language: LanguageMode }) {
   return (
     <footer className="site-footer">
       <div className="site-footer__brand">
-        <strong>{language === "zh" ? "追风童话故事集" : "Wind Fairy Tales"}</strong>
+        <div className="site-footer__brand-title">
+          <BookHeart aria-hidden="true" size={20} />
+          <strong>{language === "zh" ? "追风童话故事集" : "Wind Fairy Tales"}</strong>
+        </div>
         <span>
           {language === "zh"
             ? "格林、安徒生与一千零一夜的双语文本阅读站。"
             : "A bilingual reading library for Grimm, Andersen, and Arabian Nights stories."}
+        </span>
+        <span className="site-footer__storybook-note">
+          <Sparkles aria-hidden="true" size={15} />
+          {language === "zh" ? "愿每一页都吹来一点好奇心。" : "May every page carry a little wonder."}
         </span>
         <span className="site-footer__notice">
           {language === "zh"
@@ -126,7 +142,10 @@ export function SiteFooter({ language }: { language: LanguageMode }) {
         </span>
       </div>
       <div className="site-footer__sources" aria-label={language === "zh" ? "数据来源" : "Data sources"}>
-        <span>{language === "zh" ? "数据来源" : "Data sources"}</span>
+        <span>
+          <WandSparkles aria-hidden="true" size={15} />
+          {language === "zh" ? "故事从这里飞来" : "Where the stories flew from"}
+        </span>
         <div className="site-footer__source-row">
           <strong>{language === "zh" ? "格林：" : "Grimm:"}</strong>
           <a href="https://www.grimmstories.com/zh/grimm_tonghua/list" rel="noreferrer" target="_blank">
@@ -159,7 +178,10 @@ export function SiteFooter({ language }: { language: LanguageMode }) {
         </div>
       </div>
       <div className="site-footer__links" aria-label={language === "zh" ? "友情链接" : "Friendly links"}>
-        <span>{language === "zh" ? "友情链接" : "Friendly links"}</span>
+        <span>
+          <Sparkles aria-hidden="true" size={15} />
+          {language === "zh" ? "顺风小路" : "Friendly paths"}
+        </span>
         <a href="https://www.lehman.top/" rel="noreferrer" target="_blank">
           {language === "zh" ? "逐风者" : "Windseeker"}
         </a>

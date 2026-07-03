@@ -1,3 +1,11 @@
+/**
+ * Builds the public fairy-tale metadata bundle from Markdown source and translation files.
+ *
+ * @author Lehman+AI
+ * @blog https://www.lehman.top
+ * @since 2026/06/16 13:42
+ */
+
 import { access, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -7,23 +15,19 @@ const indexPath = path.join(contentDir, "stories.index.json");
 const outputPath = path.join(contentDir, "fairy-tales.json");
 
 const classicSlugs = new Set([
-  "cinderella",
+  "aschenputtel",
   "hansel_and_gretel",
-  "little_red_riding_hood",
   "little_red_cap",
   "rapunzel",
   "rumpelstiltskin",
-  "sleeping_beauty_little_briar_rose",
+  "sleeping_beauty",
   "snow-white",
-  "snowwhite",
   "the_bremen_town_musicians",
   "the_emperors_new_clothes",
   "the_frog_king_or_iron_henry",
   "the_little_match_girl",
-  "the_little_mermaid",
   "the_nightingale",
   "the_princess_on_the_pea",
-  "the_snow_queen",
   "the_story_of_ali_baba_and_the_forty_thieves",
   "the_story_of_sinbad_the_voyager",
   "the_steadfast_tin_soldier",
@@ -226,8 +230,6 @@ async function main() {
           paragraphCount: english.body.length
         },
         tags: getIntentTags(titleAwareStory, englishText, translation.body),
-        availableModes: story.availableModes,
-        plannedModes: story.plannedModes,
         paths: story.paths,
         sourceUrls: story.sourceUrls ?? {
           en: english.data.sourceUrl ?? null,

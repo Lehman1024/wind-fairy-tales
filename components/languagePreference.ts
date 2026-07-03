@@ -1,6 +1,25 @@
+/**
+ * Language preference helpers for URL, document, and browser storage synchronization.
+ *
+ * @author Lehman+AI
+ * @blog https://www.lehman.top
+ * @since 2026/06/16 13:42
+ */
+
 import type { LanguageMode } from "../lib/stories";
+import { readStorageItem, writeStorageItem } from "./safeStorage";
 
 const LANGUAGE_STORAGE_KEY = "wind-fairy-tales-language";
+
+export function htmlLanguageCode(language: LanguageMode) {
+  return language === "zh" ? "zh-CN" : "en-US";
+}
+
+export function syncDocumentLanguage(language: LanguageMode) {
+  if (typeof document !== "undefined") {
+    document.documentElement.lang = htmlLanguageCode(language);
+  }
+}
 
 export function readPreferredLanguage(): LanguageMode | null {
   if (typeof window === "undefined") {
@@ -12,7 +31,7 @@ export function readPreferredLanguage(): LanguageMode | null {
     return urlLanguage;
   }
 
-  const storedLanguage = window.localStorage.getItem(LANGUAGE_STORAGE_KEY);
+  const storedLanguage = readStorageItem(LANGUAGE_STORAGE_KEY);
   if (storedLanguage === "zh" || storedLanguage === "en") {
     return storedLanguage;
   }
@@ -21,9 +40,7 @@ export function readPreferredLanguage(): LanguageMode | null {
 }
 
 export function savePreferredLanguage(language: LanguageMode) {
-  if (typeof window !== "undefined") {
-    window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language);
-  }
+  writeStorageItem(LANGUAGE_STORAGE_KEY, language);
 }
 
 export function localizedHref(path: string, language: LanguageMode, params: Record<string, string | null | undefined> = {}) {

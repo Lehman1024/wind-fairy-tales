@@ -1,3 +1,11 @@
+/**
+ * Story detail reader with bilingual text, progress tracking, and source navigation.
+ *
+ * @author Lehman+AI
+ * @blog https://www.lehman.top
+ * @since 2026/06/11 14:57
+ */
+
 "use client";
 
 import Link from "next/link";
@@ -10,13 +18,17 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState, type MouseEvent } from "react";
 import type { LanguageMode, StoryDetail } from "../lib/stories";
-import { localizedHref, readPreferredLanguage, savePreferredLanguage } from "./languagePreference";
+import { syncDocumentMetadata } from "./documentMetadata";
+import { localizedHref, readPreferredLanguage, savePreferredLanguage, syncDocumentLanguage } from "./languagePreference";
 import { readReadingHistory, saveReadingProgress } from "./readingHistory";
 import { FloatingTopButton, SiteFooter, SiteNav, useSiteTheme } from "./SiteChrome";
 
 type StoryReaderProps = {
   story: StoryDetail;
 };
+
+type PictureBookScene = NonNullable<StoryDetail["pictureBook"]>["scenes"][number];
+type PictureBookTextRange = NonNullable<PictureBookScene["textRanges"]>[number];
 
 function sourceName(story: StoryDetail, language: LanguageMode) {
   if (language === "en") return story.sourceLabel;
@@ -51,6 +63,118 @@ function readCatalogParams() {
   return retainedParams;
 }
 
+function textWeight(text: string) {
+  return Array.from(text).length;
+}
+
+function distributeTextItems(items: string[], groupCount: number) {
+  const groups: string[][] = Array.from({ length: groupCount }, () => []);
+  let cursor = 0;
+  let remainingWeight = items.reduce((total, item) => total + textWeight(item), 0);
+
+  for (let index = 0; index < groupCount; index += 1) {
+    const remainingGroups = groupCount - index;
+    const targetWeight = remainingGroups > 0 ? remainingWeight / remainingGroups : 0;
+    let groupWeight = 0;
+
+    while (cursor < items.length) {
+      const remainingItems = items.length - cursor;
+      if (groups[index].length > 0 && remainingItems <= remainingGroups - 1) {
+        break;
+      }
+
+      const nextItem = items[cursor];
+      const nextWeight = textWeight(nextItem);
+      if (remainingGroups > 1 && groups[index].length > 0 && groupWeight + nextWeight > targetWeight * 1.18) {
+        break;
+      }
+
+      groups[index].push(nextItem);
+      groupWeight += nextWeight;
+      remainingWeight -= nextWeight;
+      cursor += 1;
+    }
+  }
+
+  return groups;
+}
+
+function splitSentences(paragraph: string) {
+  const sentencePattern = /[^\u3002\uff01\uff1f.!?]+[\u3002\uff01\uff1f.!?'"”’）)]*|[^\u3002\uff01\uff1f.!?]+$/g;
+  const matches = paragraph.match(sentencePattern);
+  return matches?.map((sentence) => sentence.trim()).filter(Boolean) ?? [paragraph];
+}
+
+function sliceSentences(paragraph: string, sentenceStart = 0, sentenceEnd?: number) {
+  const sentencePattern = /[^\u3002\uff01\uff1f.!?]+[\u3002\uff01\uff1f.!?'"鈥濃€欙級)]*|[^\u3002\uff01\uff1f.!?]+$/g;
+  const matches = [...paragraph.matchAll(sentencePattern)];
+
+  if (!matches.length) {
+    return paragraph;
+  }
+
+  const selectedMatches = matches.slice(sentenceStart, sentenceEnd ?? matches.length);
+  const firstMatch = selectedMatches[0];
+  const lastMatch = selectedMatches[selectedMatches.length - 1];
+
+  if (!firstMatch || !lastMatch) {
+    return "";
+  }
+
+  const startIndex = firstMatch.index ?? 0;
+  const endIndex = (lastMatch.index ?? 0) + lastMatch[0].length;
+
+  return paragraph.slice(startIndex, endIndex).trim();
+}
+
+function groupStoryTextForScenes(paragraphs: string[], sceneCount: number) {
+  if (sceneCount <= 0) {
+    return [];
+  }
+
+  const units = paragraphs.flatMap((paragraph) => (textWeight(paragraph) > 260 ? splitSentences(paragraph) : [paragraph]));
+  if (units.length >= sceneCount) {
+    return distributeTextItems(units, sceneCount);
+  }
+
+  return distributeTextItems(paragraphs, sceneCount);
+}
+
+function textFromRange(paragraphs: string[], range: PictureBookTextRange) {
+  const paragraph = paragraphs[range.paragraphIndex];
+  if (!paragraph) {
+    return null;
+  }
+
+  if (range.paragraphEnd !== undefined && range.sentenceStart === undefined && range.sentenceEnd === undefined) {
+    return paragraphs.slice(range.paragraphIndex, range.paragraphEnd).join(" ");
+  }
+
+  if (range.sentenceStart === undefined && range.sentenceEnd === undefined) {
+    return paragraph;
+  }
+
+  return sliceSentences(paragraph, range.sentenceStart ?? 0, range.sentenceEnd);
+}
+
+function textRangesForScene(scene: PictureBookScene, language: LanguageMode) {
+  return scene.textRangesByLanguage?.[language] ?? scene.textRanges ?? [];
+}
+
+function groupPictureBookText(paragraphs: string[], pictureBook: NonNullable<StoryDetail["pictureBook"]>, language: LanguageMode) {
+  const configuredGroups = pictureBook.scenes.map((scene) =>
+    textRangesForScene(scene, language)
+      .map((range) => textFromRange(paragraphs, range))
+      .filter((item): item is string => Boolean(item))
+  );
+
+  if (configuredGroups.every((group) => group.length > 0)) {
+    return configuredGroups;
+  }
+
+  return groupStoryTextForScenes(paragraphs, pictureBook.scenes.length);
+}
+
 export function StoryReader({ story }: StoryReaderProps) {
   const [language, setLanguage] = useState<LanguageMode>("zh");
   const [catalogParams, setCatalogParams] = useState<Record<string, string>>({});
@@ -60,6 +184,20 @@ export function StoryReader({ story }: StoryReaderProps) {
   const paragraphs = language === "zh" && story.body.zh.length ? story.body.zh : story.body.en;
   const sourceUrl = sourceUrlFor(story, language);
   const sourceCredit = sourceNameFor(story, language);
+  const pictureBook = story.pictureBook;
+  const pictureBookTextGroups = pictureBook ? groupPictureBookText(paragraphs, pictureBook, language) : [];
+
+  useEffect(() => {
+    const title = titleFor(story, language);
+    syncDocumentLanguage(language);
+    syncDocumentMetadata({
+      title: `${title} | ${language === "zh" ? "追风童话故事集" : "Wind Fairy Tales"}`,
+      description:
+        language === "zh"
+          ? `${sourceName(story, language)}《${title}》，支持中文和英文阅读。`
+          : `${title} from ${sourceName(story, language)}, available for Chinese and English reading.`
+    });
+  }, [language, story]);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -138,6 +276,21 @@ export function StoryReader({ story }: StoryReaderProps) {
     window.location.assign(localizedHref("/", language, readCatalogParams()));
   }
 
+  const sourceFooter = (
+    <footer className="reader-source">
+      <span>{language === "zh" ? "原文链接：" : "Original source: "}</span>
+      {sourceUrl ? (
+        <a href={sourceUrl} rel="noreferrer" target="_blank">
+          {sourceUrl}
+        </a>
+      ) : sourceCredit ? (
+        <span>{sourceCredit}</span>
+      ) : (
+        <span>{language === "zh" ? "暂无" : "Unavailable"}</span>
+      )}
+    </footer>
+  );
+
   return (
     <main className={`page story-page ${nightMode ? "page--night" : ""}`}>
       <div className="reading-progress" aria-label={language === "zh" ? "阅读进度" : "Reading progress"}>
@@ -175,9 +328,13 @@ export function StoryReader({ story }: StoryReaderProps) {
                 : `${story.wordCount.toLocaleString()} English words`}
             </span>
             <span>
-              {language === "zh"
-                ? `${story.body.zh.length.toLocaleString()} 段中文内容`
-                : `${story.paragraphCount.toLocaleString()} source paragraphs`}
+              {pictureBook
+                ? language === "zh"
+                  ? `${pictureBook.scenes.length.toLocaleString()} 个插图场景`
+                  : `${pictureBook.scenes.length.toLocaleString()} illustrated scenes`
+                : language === "zh"
+                  ? `${story.body.zh.length.toLocaleString()} 段中文内容`
+                  : `${story.paragraphCount.toLocaleString()} source paragraphs`}
             </span>
             <span>
               <Languages aria-hidden="true" size={15} />
@@ -187,25 +344,44 @@ export function StoryReader({ story }: StoryReaderProps) {
         </div>
       </section>
 
-      <section className="reader-shell">
-        <article className={`reader ${language === "zh" ? "reader--zh" : "reader--en"}`}>
-          {paragraphs.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
-          <footer className="reader-source">
-            <span>{language === "zh" ? "原文链接：" : "Original source: "}</span>
-            {sourceUrl ? (
-              <a href={sourceUrl} rel="noreferrer" target="_blank">
-                {sourceUrl}
-              </a>
-            ) : sourceCredit ? (
-              <span>{sourceCredit}</span>
-            ) : (
-              <span>{language === "zh" ? "暂无" : "Unavailable"}</span>
-            )}
-          </footer>
-        </article>
-      </section>
+      {pictureBook ? (
+        <section className="picture-book-shell" aria-label={language === "zh" ? "绘本阅读" : "Picture-book reading"}>
+          <article className="picture-book">
+            {pictureBook.scenes.map((scene, index) => (
+              <section className={`picture-book-scene ${index % 2 ? "picture-book-scene--reverse" : ""}`} key={scene.imageSrc}>
+                <figure className="picture-book-scene__art">
+                  <img
+                    alt={language === "zh" ? scene.alt.zh : scene.alt.en}
+                    height={1086}
+                    loading={index === 0 ? "eager" : "lazy"}
+                    src={scene.imageSrc}
+                    width={1448}
+                  />
+                </figure>
+                <div className={`picture-book-scene__text ${language === "zh" ? "picture-book-scene__text--zh" : ""}`}>
+                  {(pictureBookTextGroups[index] ?? []).map((paragraph, paragraphIndex) => (
+                    <p key={`${index}-${paragraphIndex}`}>
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              </section>
+            ))}
+            {sourceFooter}
+          </article>
+        </section>
+      ) : (
+        <section className="reader-shell">
+          <article className={`reader ${language === "zh" ? "reader--zh" : "reader--en"}`}>
+            {paragraphs.map((paragraph, index) => (
+              <p key={index}>
+                {paragraph}
+              </p>
+            ))}
+            {sourceFooter}
+          </article>
+        </section>
+      )}
 
       <nav className="story-nav" aria-label="Story navigation">
         {story.previous ? (

@@ -1,3 +1,11 @@
+/**
+ * Validates generated fairy-tale metadata against source files and curated slug lists.
+ *
+ * @author Lehman+AI
+ * @blog https://www.lehman.top
+ * @since 2026/06/16 13:42
+ */
+
 import { access, readFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -5,6 +13,8 @@ const rootDir = process.cwd();
 const contentDir = path.join(rootDir, "content");
 const indexPath = path.join(contentDir, "stories.index.json");
 const bundlePath = path.join(contentDir, "fairy-tales.json");
+const homeCatalogPath = path.join(rootDir, "components", "HomeCatalog.tsx");
+const buildScriptPath = path.join(rootDir, "scripts", "build-fairy-tales-json.mjs");
 
 function parseFrontmatter(markdown) {
   markdown = markdown.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
@@ -81,12 +91,25 @@ async function readContent(relativePath) {
   };
 }
 
+async function readCuratedSlugList(filePath, constName) {
+  const source = await readFile(filePath, "utf8");
+  const pattern = new RegExp(`const\\s+${constName}\\s*=\\s*(?:new\\s+Set\\s*\\()?\\s*\\[([\\s\\S]*?)\\]\\s*\\)?;`);
+  const match = source.match(pattern);
+
+  if (!match) {
+    throw new Error(`Unable to find ${constName} in ${path.relative(rootDir, filePath)}.`);
+  }
+
+  return Array.from(match[1].matchAll(/["']([^"']+)["']/g), (item) => item[1]);
+}
+
 async function main() {
   const index = JSON.parse(await readFile(indexPath, "utf8"));
   const bundle = JSON.parse(await readFile(bundlePath, "utf8"));
   const indexStories = index.stories ?? [];
   const bundledStories = bundle.stories ?? [];
   const bundleById = new Map(bundledStories.map((story) => [story.id, story]));
+  const storySlugs = new Set(indexStories.map((story) => story.slug));
   const counts = { total: 0 };
   const errors = [];
   const ids = new Set();
@@ -110,6 +133,32 @@ async function main() {
   }
   if (bundledStories.length !== indexStories.length) {
     errors.push("Bundle story count mismatch. Run npm run data:bundle.");
+  }
+
+  const curatedSlugLists = [
+    {
+      name: "Home recommendation",
+      slugs: await readCuratedSlugList(homeCatalogPath, "recommendationSlugs")
+    },
+    {
+      name: "Classic tag",
+      slugs: await readCuratedSlugList(buildScriptPath, "classicSlugs")
+    }
+  ];
+
+  for (const list of curatedSlugLists) {
+    const seenSlugs = new Set();
+
+    for (const slug of list.slugs) {
+      if (seenSlugs.has(slug)) {
+        errors.push(`${list.name} slug is duplicated: ${slug}.`);
+      }
+      seenSlugs.add(slug);
+
+      if (!storySlugs.has(slug)) {
+        errors.push(`${list.name} slug does not exist in content/stories.index.json: ${slug}.`);
+      }
+    }
   }
 
   for (const story of indexStories) {

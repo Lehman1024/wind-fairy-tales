@@ -1,5 +1,14 @@
+/**
+ * Story metadata and body loading helpers for the bilingual fairy-tale library.
+ *
+ * @author Lehman+AI
+ * @blog https://www.lehman.top
+ * @since 2026/06/21 09:03
+ */
+
 import { readFileSync } from "node:fs";
 import path from "node:path";
+import { getPictureBook, type PictureBook } from "./pictureBooks";
 
 export type StorySource = "grimm" | "andersen" | "arabian";
 export type TranslationStatus = "missing" | "complete";
@@ -32,8 +41,6 @@ type IndexedStory = {
     paragraphCount: number;
   };
   tags: StoryIntentTag[];
-  availableModes: string[];
-  plannedModes: string[];
   paths: {
     en: string;
     zh: string;
@@ -60,8 +67,6 @@ export type StorySummary = {
   zhCharCount: number;
   paragraphCount: number;
   tags: StoryIntentTag[];
-  availableModes: string[];
-  plannedModes: string[];
 };
 
 export type StoryDetail = StorySummary & {
@@ -71,6 +76,7 @@ export type StoryDetail = StorySummary & {
   };
   sourceUrls?: StorySourceUrls;
   sourceNames?: StorySourceNames;
+  pictureBook: PictureBook | null;
   previous: StorySummary | null;
   next: StorySummary | null;
 };
@@ -148,9 +154,7 @@ function toSummary(story: IndexedStory): StorySummary {
     wordCount: story.stats.wordCount,
     zhCharCount: story.stats.zhCharCount,
     paragraphCount: story.stats.paragraphCount,
-    tags: story.tags,
-    availableModes: story.availableModes,
-    plannedModes: story.plannedModes
+    tags: story.tags
   };
 }
 
@@ -192,6 +196,7 @@ export function getStory(source: StorySource, slug: string): StoryDetail | null 
     },
     sourceUrls: story.sourceUrls,
     sourceNames: story.sourceNames,
+    pictureBook: getPictureBook(story.source, story.slug),
     previous: currentIndex > 0 ? summaries[currentIndex - 1] : null,
     next: currentIndex < summaries.length - 1 ? summaries[currentIndex + 1] : null
   };

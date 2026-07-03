@@ -1,3 +1,11 @@
+/**
+ * Fetches public-domain fairy-tale sources and prepares bilingual story content data.
+ *
+ * @author Lehman+AI
+ * @blog https://www.lehman.top
+ * @since 2026/06/21 09:03
+ */
+
 import { access, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -636,9 +644,7 @@ async function fetchAndersenStories(existingIndex) {
       sourceNames: {
         en: andersenSourceName,
         zh: andersenChineseSourceName
-      },
-      availableModes: ["text"],
-      plannedModes: ["comic"]
+      }
     };
   });
 
@@ -731,9 +737,7 @@ async function fetchGrimmStories(existingIndex) {
       sourceNames: {
         en: grimmSourceName,
         zh: grimmSourceName
-      },
-      availableModes: ["text"],
-      plannedModes: ["comic"]
+      }
     };
   });
 
@@ -829,9 +833,7 @@ async function fetchArabianStories() {
       sourceNames: {
         en: arabianSourceName,
         zh: arabianChineseSourceName
-      },
-      availableModes: ["text"],
-      plannedModes: ["comic"]
+      }
     };
   });
 
