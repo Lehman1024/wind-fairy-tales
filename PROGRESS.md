@@ -43,6 +43,7 @@ The current loop is:
 | 2026/07/03 04:07 | Sub-agent split restarted. | Launched queue audit agent `019f2706-70d9-7e50-bf80-77c8ee122fee`, pipeline audit agent `019f2706-9a9b-72f2-b6f3-40885ed3c425`, and metadata draft worker `019f2706-ec6c-7ec2-b381-05136d8daa56`. Main thread owns ImageGen, final asset selection, `lib/pictureBooks.ts`, and validation. |
 | 2026/07/03 04:14 | `grimm/the_goose_girl` image generation started. | Scene 1 candidate was usable; the first Scene 2 candidate was rejected for overly detailed generic-painted drift and regenerated with stricter thick-line flat-cel constraints. |
 | 2026/07/03 04:15 | Sub-agent results received. | Pipeline audit reconfirmed 1448 x 1086 WebP final assets, `lib/pictureBooks.ts` metadata, stale-port cleanup before verification, and UTF-8-safe edits for Chinese strings. Queue audit identified the next 12 active targets after `grimm/the_goose_girl`; metadata worker created `tmp/goose-girl-picturebook-metadata-draft.ts` with exact zh/en text reconstruction. |
+| 2026/07/03 05:05 | `grimm/the_goose_girl` final image assets created. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_goose_girl/scene-01.webp` through `scene-12.webp` at 1448 x 1086. Rejected candidates: Scene 2 first pass for generic-painted drift, Scene 7 first pass for prince-like Conrad, and Scene 12 first pass for overly ornate/tall anime drift. |
 
 ## Completed Stories
 
