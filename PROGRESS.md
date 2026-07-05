@@ -10,9 +10,9 @@
 
 ## Current Stage
 
-Batch continuation in progress. Latest completed story: `grimm/the_singing_springing_lark`.
+Batch continuation in progress. Latest completed story: `grimm/the_poor_millers_boy_and_the_cat`.
 
-Remaining without picture-book metadata after the latest completion: 271 active stories total (`grimm`: 113, `andersen`: 143, `arabian`: 15). `grimm/hansel_and_gretel`, `grimm/the_elves`, `grimm/godfather_death`, `grimm/snow-white`, `grimm/rumpelstiltskin`, and `grimm/frederick_and_catherine` remain intentionally skipped until their bilingual source mismatches are corrected. The next implementation target is `grimm/the_goose_girl`, confirmed by scanning story order for the next active story without picture-book metadata.
+Remaining without picture-book metadata after the latest completion: 253 active stories total (`grimm`: 95, `andersen`: 143, `arabian`: 15). `grimm/hansel_and_gretel`, `grimm/the_elves`, `grimm/godfather_death`, `grimm/snow-white`, `grimm/rumpelstiltskin`, and `grimm/frederick_and_catherine` remain intentionally skipped until their bilingual source mismatches are corrected. The next implementation target is `grimm/the_two_travellers`, confirmed by the 2026/07/05 16:35 queue audit as the next active story without picture-book metadata.
 
 The current loop is:
 
@@ -44,6 +44,82 @@ The current loop is:
 | 2026/07/03 04:14 | `grimm/the_goose_girl` image generation started. | Scene 1 candidate was usable; the first Scene 2 candidate was rejected for overly detailed generic-painted drift and regenerated with stricter thick-line flat-cel constraints. |
 | 2026/07/03 04:15 | Sub-agent results received. | Pipeline audit reconfirmed 1448 x 1086 WebP final assets, `lib/pictureBooks.ts` metadata, stale-port cleanup before verification, and UTF-8-safe edits for Chinese strings. Queue audit identified the next 12 active targets after `grimm/the_goose_girl`; metadata worker created `tmp/goose-girl-picturebook-metadata-draft.ts` with exact zh/en text reconstruction. |
 | 2026/07/03 05:05 | `grimm/the_goose_girl` final image assets created. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_goose_girl/scene-01.webp` through `scene-12.webp` at 1448 x 1086. Rejected candidates: Scene 2 first pass for generic-painted drift, Scene 7 first pass for prince-like Conrad, and Scene 12 first pass for overly ornate/tall anime drift. |
+| 2026/07/03 05:07 | `grimm/the_goose_girl` metadata connected. | Added the 12-scene `lib/pictureBooks.ts` entry using `textRangesByLanguage`, preserving the English iron-oven confession and Chinese direct-confession split while keeping Falada and punishment imagery symbolic/offscreen. |
+| 2026/07/03 05:10 | `grimm/the_goose_girl` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_goose_girl --scenes 12` all passed; zh/en desktop and mobile checks loaded 12 images, reconstructed full text, and found no overflow. |
+| 2026/07/03 05:12 | `grimm/the_young_giant` started. | Scene plan added with 12 child-safe beats; metadata draft worker `019f2746-8332-7ac2-ae86-b71946565f12` launched with write scope limited to `tmp/young-giant-picturebook-metadata-draft.ts`. |
+| 2026/07/03 06:04 | `grimm/the_young_giant` final image assets created and metadata connected. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_young_giant/scene-01.webp` through `scene-12.webp` at 1448 x 1086, rejected Scene 11 first pass for visible paper marks and Scene 12 first pass for punctuation-like symbols, then added the 12-scene `lib/pictureBooks.ts` entry with final image-aligned `textRangesByLanguage`. |
+| 2026/07/03 06:08 | `grimm/the_young_giant` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_young_giant --scenes 12` all passed; zh/en desktop and mobile checks loaded 12 images, reconstructed full text, and found no overflow. |
+| 2026/07/03 06:12 | `grimm/the_gnome` started locally. | Metadata worker `019f2789-646d-7570-b213-6081d778f656` hit the external usage limit before producing a draft, so the main thread is continuing locally; no project files were produced by that worker. |
+| 2026/07/03 12:58 | `grimm/the_gnome` final image assets created. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_gnome/scene-01.webp` through `scene-09.webp` at 1448 x 1086. Rejected candidates: Scene 4 first pass for question-mark symbols, Scene 6 first pass for ornate/dense treasure-and-sword drift, and Scene 8 first pass for visible music-note symbols. |
+| 2026/07/03 13:01 | `grimm/the_gnome` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_gnome --scenes 9` all passed; zh/en desktop and mobile checks loaded 9 images, reconstructed full text, and found no overflow. |
+| 2026/07/03 13:01 | `grimm/the_king_of_the_golden_mountain` started. | Queue audit refreshed remaining total to 268 active stories and selected this as the next target; planned 14 scenes with symbolic magic for the bargain, night trials, betrayal, magic inheritance, and final offscreen justice. |
+| 2026/07/03 13:02 | `grimm/the_king_of_the_golden_mountain` metadata sidecar started. | Launched read-only explorer sub-agent `019f28ee-ca1f-7c12-9ac8-2324a3a2efc1` to draft exact bilingual `textRangesByLanguage`; main thread continues ImageGen and final integration. |
+| 2026/07/03 13:46 | `grimm/the_king_of_the_golden_mountain` final image assets created. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_king_of_the_golden_mountain/scene-01.webp` through `scene-14.webp` at 1448 x 1086. Rejected candidates: Scene 2 first pass for arrow-like symbols, Scene 5 first pass for ornate/tall drift, and Scene 14 first pass for painterly ornate drift. |
+| 2026/07/03 13:48 | `grimm/the_king_of_the_golden_mountain` metadata connected. | Added the 14-scene `lib/pictureBooks.ts` entry using exact bilingual `textRangesByLanguage`; the English final sentence is carried by Scene 14 because the runtime slicer cannot split one sentence between the symbolic justice and restoration beats. |
+| 2026/07/03 13:54 | `grimm/the_king_of_the_golden_mountain` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_king_of_the_golden_mountain --scenes 14` all passed; zh/en desktop and mobile checks loaded 14 images, reconstructed full text, and found no overflow. |
+| 2026/07/03 13:54 | `grimm/the_raven` started. | Queue audit refreshed remaining total to 267 active stories and selected this as the next target; planned 12 scenes with child-safe transformation, sleep-magic, friendly giants, symbolic robber conflict, and glass-mountain rescue. |
+| 2026/07/03 14:54 | `grimm/the_raven` final image assets created. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_raven/scene-01.webp` through `scene-12.webp` at 1448 x 1086. Rejected candidates: Scene 1 first pass for ornate/tall drift, Scene 10 first and second passes for ornate/tall-anime drift, and Scene 12 first pass for ornate fantasy drift. |
+| 2026/07/03 14:59 | `grimm/the_raven` metadata connected. | Added the 12-scene `lib/pictureBooks.ts` entry with exact bilingual `textRangesByLanguage`, preserving the repeated sleep-magic failures, giant-map quest, glass mountain, magic items, and wedding promise. |
+| 2026/07/03 15:09 | `grimm/the_raven` repair attempt 1. | First production smoke passed zh desktop but failed en desktop full-text reconstruction by one inserted space before the source's final `* Then` sentence; adjusted Scene 11/12 English ranges so the asterisk sentence remains attached to the preceding sentence. |
+| 2026/07/03 15:24 | `grimm/the_raven` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_raven --scenes 12` all passed after repair; zh/en desktop and mobile checks loaded 12 images, reconstructed full text, and found no overflow. |
+| 2026/07/03 15:24 | `grimm/the_peasants_wise_daughter` started. | Queue audit refreshed remaining total to 266 active stories and selected this as the next target; source review and scene planning are in progress. |
+| 2026/07/03 16:15 | `grimm/the_peasants_wise_daughter` final image assets created. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_peasants_wise_daughter/scene-01.webp` through `scene-08.webp` at 1448 x 1086. Rejected candidates: Scene 1 first pass for including the missing pestle, Scene 5 first pass for showing fish on dry land and second pass for wrong peasant gender, Scene 6 first pass for ornate/tall drift, and Scene 7 first pass for visible `Z` sleep letters. |
+| 2026/07/03 16:22 | `grimm/the_peasants_wise_daughter` metadata connected. | Added the 8-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`, covering the golden mortar, prison warning, net riddle, foal dispute, dry-road fishing, sleep-magic plan, cottage reveal, and reconciliation. |
+| 2026/07/03 16:45 | `grimm/the_peasants_wise_daughter` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_peasants_wise_daughter --scenes 8` all passed; zh/en desktop and mobile checks loaded 8 images, reconstructed full text, and found no overflow. |
+| 2026/07/03 16:45 | `grimm/old_hildebrand` started. | Queue audit refreshed remaining total to 265 active stories and selected this as the next target; source review completed, and the adult deception beat will be rendered as a child-safe comic trick with no explicit romance. |
+| 2026/07/04 00:45 | `grimm/old_hildebrand` continuation resumed. | Reconfirmed 265 active stories remain (`grimm`: 107, `andersen`: 143, `arabian`: 15), `grimm/old_hildebrand` still has no picture-book metadata, and `public/picture-books/grimm/old_hildebrand/` is absent. |
+| 2026/07/04 00:45 | `grimm/old_hildebrand` sub-agent sidecar closed. | Metadata sidecar `019f29bb-8505-7792-b3e7-24a267e73aef` hit the external usage limit before producing a draft; main thread is continuing local range planning, ImageGen, integration, and verification. |
+| 2026/07/04 13:01 | `grimm/old_hildebrand` final image assets created. | Copied accepted ImageGen candidates into `public/picture-books/grimm/old_hildebrand/scene-01.webp` through `scene-07.webp` at 1448 x 1086 and created `tmp/old_hildebrand-contact.webp`; adult deception and final chase are rendered as child-safe slapstick with no watercolor drift. |
+| 2026/07/04 13:01 | `grimm/old_hildebrand` metadata connected. | Added the 7-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`, preserving the fake pilgrimage, egg-basket return, pancake-and-fiddle party, song reveal, and harmless slapstick chase. |
+| 2026/07/04 13:05 | `grimm/old_hildebrand` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug old_hildebrand --scenes 7` all passed; zh/en desktop and mobile checks loaded 7 images, reconstructed full text, and found no overflow. |
+| 2026/07/04 13:05 | `grimm/the_three_little_birds` started. | Queue audit refreshed remaining total to 264 active stories and selected this as the next target; source review and scene planning are next. |
+| 2026/07/04 13:45 | `grimm/the_three_little_birds` final image assets created. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_three_little_birds/scene-01.webp` through `scene-12.webp` at 1448 x 1086 and created `tmp/the_three_little_birds-contact.webp`. Rejected candidates: Scene 8 first pass for ornate fantasy drift and Scene 12 first pass for tall/ornate palace drift. |
+| 2026/07/04 13:45 | `grimm/the_three_little_birds` metadata connected. | Added the 12-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`, covering the Keuterberg marriages, three river rescues, sibling quests, caged-bird revelation, queen's healing, and offscreen justice scroll. |
+| 2026/07/04 13:53 | `grimm/the_three_little_birds` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_three_little_birds --scenes 12` all passed; zh/en desktop and mobile checks loaded 12 images, reconstructed full text, and found no overflow. |
+| 2026/07/04 13:53 | `grimm/the_water_of_life` started. | Queue audit refreshed remaining total to 263 active stories and selected this as the next target; source review and scene planning are next. |
+| 2026/07/04 14:44 | `grimm/the_water_of_life` final image assets created. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_water_of_life/scene-01.webp` through `scene-14.webp` at 1448 x 1086 and created `tmp/the_water_of_life-contact.webp`. Rejected candidates: Scene 13 first pass for tall/ornate palace drift. |
+| 2026/07/04 14:44 | `grimm/the_water_of_life` metadata connected. | Added the 14-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`, covering the sick king, dwarf tests, enchanted castle, water of life, brother betrayal, forest escape, golden road, and final reconciliation. |
+| 2026/07/04 14:58 | `grimm/the_water_of_life` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_water_of_life --scenes 14` all passed; zh/en desktop and mobile checks loaded 14 images, reconstructed full text, and found no overflow. |
+| 2026/07/04 14:58 | `grimm/doctor_know-all` started. | Queue audit refreshed remaining total to 262 active stories and selected this as the next target; source review and scene planning are next. |
+| 2026/07/04 15:32 | `grimm/doctor_know-all` final image assets created. | Copied accepted ImageGen candidates into `public/picture-books/grimm/doctor_know-all/scene-01.webp` through `scene-06.webp` at 1448 x 1086 and created `tmp/doctor_know-all-contact.webp`. Rejected candidates: Scene 3 first pass and Scene 4 first pass for comic-symbol clutter. |
+| 2026/07/04 15:32 | `grimm/doctor_know-all` metadata connected. | Added the 6-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`, covering Crabb's doctor costume, the stolen-money errand, banquet misunderstandings, crab dish, servant confession, stove reveal, and recovered money. |
+| 2026/07/04 15:50 | `grimm/doctor_know-all` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug doctor_know-all --scenes 6` all passed; zh/en desktop and mobile checks loaded 6 images, reconstructed full text, and found no overflow. |
+| 2026/07/04 15:50 | `grimm/the_spirit_in_the_bottle` started. | Queue audit refreshed remaining total to 261 active stories and selected this as the next target; source review and scene planning are next. |
+| 2026/07/04 21:08 | `grimm/the_spirit_in_the_bottle` source review completed. | Planned 9 child-safe scenes with language-specific text ranges for the English 6-paragraph source and the Chinese 44-paragraph translation; the bottle spirit will be rendered as a comic blue-green chibi magic figure with no horror or neck-breaking imagery. |
+| 2026/07/04 21:08 | Upcoming-story sidecar results recorded. | Explorer `019f2c24-caae-7452-a439-8c8081f0ecdd` completed a read-only brief for `grimm/the_devils_sooty_brother`; explorer `019f2c24-f61a-70d2-b663-a5dded2ab04e` hit the external usage limit before briefing `grimm/bearskin` and `grimm/the_willow-wren_and_the_bear`, so the main thread will continue locally when those stories come up. |
+| 2026/07/04 21:33 | `grimm/the_spirit_in_the_bottle` assets and metadata connected. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_spirit_in_the_bottle/scene-01.webp` through `scene-09.webp` at 1448 x 1086 and created `tmp/the_spirit_in_the_bottle-contact.webp`; rejected the first Scene 8 candidate for visible comic punctuation marks, then added the 9-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`. |
+| 2026/07/04 21:35 | `grimm/the_spirit_in_the_bottle` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_spirit_in_the_bottle --scenes 9` all passed; zh/en desktop and mobile checks loaded 9 images, reconstructed full text, and found no overflow. |
+| 2026/07/04 21:35 | `grimm/the_devils_sooty_brother` started. | Queue audit refreshed remaining total to 260 active stories and selected this as the next target; sidecar source review recommends 8 scenes with a warm magical kitchen treatment and no horror imagery. |
+| 2026/07/04 22:03 | `grimm/the_devils_sooty_brother` assets and metadata connected. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_devils_sooty_brother/scene-01.webp` through `scene-08.webp` at 1448 x 1086 and created `tmp/the_devils_sooty_brother-contact.webp`; rejected the first Scene 8 candidate for ornate/tall palace drift, then added the 8-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`. |
+| 2026/07/04 22:09 | `grimm/the_devils_sooty_brother` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_devils_sooty_brother --scenes 8` all passed; zh/en desktop and mobile checks loaded 8 images, reconstructed full text, and found no overflow. |
+| 2026/07/04 22:09 | `grimm/bearskin` started. | Queue audit refreshed remaining total to 259 active stories and selected this as the next target; source review and scene planning are next. |
+| 2026/07/04 22:11 | `grimm/bearskin` source review completed. | Planned 12 child-safe scenes; war, gun, bear death, demonic bargain, grimy appearance, arranged marriage pressure, sister suicide, and soul-claiming will be preserved in source text but rendered as non-graphic symbols, comedy, offscreen exits, and warm fairy-tale staging. |
+| 2026/07/04 23:10 | `grimm/bearskin` assets and metadata connected. | Copied accepted ImageGen candidates into `public/picture-books/grimm/bearskin/scene-01.webp` through `scene-12.webp` at 1448 x 1086 and created `tmp/bearskin-contact.webp`; rejected Scene 8 first pass for tall/harsh teasing drift, Scene 10 first and second passes for tall/ornate drift, and Scene 11 first pass for tall/detailed interior drift, then added the 12-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`. |
+| 2026/07/04 23:19 | `grimm/bearskin` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug bearskin --scenes 12` all passed; zh/en desktop and mobile checks loaded 12 images, reconstructed full text, and found no overflow. |
+| 2026/07/04 23:19 | `grimm/the_willow-wren_and_the_bear` started. | Queue audit refreshed remaining total to 258 active stories and selected this as the next target; source review and scene planning are next. |
+| 2026/07/04 23:24 | `grimm/the_willow-wren_and_the_bear` source review completed. | Planned 7 child-safe scenes; insults, bloody-war wording, stings, fleeing animals, and threats to the bear will be preserved in source text but rendered as comic forest pageantry, tickle-like hornet action, and a harmless apology feast. |
+| 2026/07/04 23:51 | `grimm/the_willow-wren_and_the_bear` assets and metadata connected. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_willow-wren_and_the_bear/scene-01.webp` through `scene-07.webp` at 1448 x 1086 and created `tmp/the_willow-wren_and_the_bear-contact.webp`; added the 7-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`. |
+| 2026/07/05 12:52 | `grimm/the_willow-wren_and_the_bear` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_willow-wren_and_the_bear --scenes 7` all passed; zh/en desktop and mobile checks loaded 7 images, reconstructed full text, and found no overflow. |
+| 2026/07/05 12:52 | `grimm/sweet_porridge` started. | Queue audit refreshed remaining total to 257 active stories and selected this as the next target; source review and scene planning are next. |
+| 2026/07/05 12:52 | `grimm/sweet_porridge` source review completed. | Planned 4 child-safe scenes for the magic porridge pot; the overflowing town will be rendered as soft creamy porridge comedy with no fear, drowning, or disaster imagery. |
+| 2026/07/05 13:19 | `grimm/sweet_porridge` assets and metadata connected. | Copied accepted ImageGen candidates into `public/picture-books/grimm/sweet_porridge/scene-01.webp` through `scene-04.webp` at 1448 x 1086 and created `tmp/sweet_porridge-contact.webp`; rejected the first Scene 3 candidate for an unwanted anthropomorphic pot face, then added the 4-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`. |
+| 2026/07/05 13:35 | `grimm/sweet_porridge` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug sweet_porridge --scenes 4` all passed; zh/en desktop and mobile checks loaded 4 images, reconstructed full text, and found no overflow. |
+| 2026/07/05 13:35 | `grimm/wise_folks` started. | Queue audit refreshed remaining total to 256 active stories and selected this as the next target; source review and scene planning are next. |
+| 2026/07/05 13:42 | `grimm/wise_folks` source review completed. | Planned 8 child-safe comic-farce scenes; domestic beating threats and deception will be preserved in source text but rendered as harmless slapstick, lowered walking-stick props, exaggerated misunderstandings, and no physical punishment. |
+| 2026/07/05 14:20 | `grimm/wise_folks` assets and metadata connected. | Copied accepted ImageGen candidates into `public/picture-books/grimm/wise_folks/scene-01.webp` through `scene-08.webp` at 1448 x 1086 and created `tmp/wise_folks-contact.webp`; added the 8-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`. |
+| 2026/07/05 14:37 | `grimm/wise_folks` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug wise_folks --scenes 8` all passed; zh/en desktop and mobile checks loaded 8 images, reconstructed full text, and found no overflow. |
+| 2026/07/05 14:37 | `grimm/stories_about_snakes` started. | Queue audit refreshed remaining total to 255 active stories and selected this as the next target; source review and scene planning are next. |
+| 2026/07/05 14:47 | `grimm/stories_about_snakes` source review completed. | Planned 5 child-safe scenes with language-specific ranges; English has three snake stories while Chinese has two toad-worded stories, so visuals will use friendly small green wall-creatures and the final scene will bridge the English third mini-story without breaking Chinese full-text reconstruction. |
+| 2026/07/05 15:31 | `grimm/stories_about_snakes` assets and metadata connected. | Copied accepted ImageGen candidates into `public/picture-books/grimm/stories_about_snakes/scene-01.webp` through `scene-05.webp` at 1448 x 1086 and created `tmp/stories_about_snakes-contact.webp`; rejected Scene 1 first pass for wrong child gender, Scene 4 first pass for humanoid creature drift, and Scene 5 first pass for painterly/tall drift, then added the 5-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`. |
+| 2026/07/05 15:55 | `grimm/stories_about_snakes` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug stories_about_snakes --scenes 5` all passed; zh/en desktop and mobile checks loaded 5 images, reconstructed full text, and found no overflow. |
+| 2026/07/05 15:55 | `grimm/the_poor_millers_boy_and_the_cat` started. | Queue audit refreshed remaining total to 254 active stories and selected this as the next target; source review and scene planning are next. |
+| 2026/07/05 16:06 | Sub-agent queue preflight dispatched. | Explorer `Newton` is reviewing the next five Grimm targets after `grimm/the_poor_millers_boy_and_the_cat` for bilingual mismatch, child-safety risks, and scene-count planning while the main loop continues this story. |
+| 2026/07/05 16:06 | `grimm/the_poor_millers_boy_and_the_cat` source review completed. | Planned 10 child-safe scenes; the cat/princess transformation remains warm and magical, the unfair treatment of Hans is rendered as mild social exclusion rather than cruelty, and the blind/lame horses are shown gently without distress. |
+| 2026/07/05 16:32 | `grimm/the_poor_millers_boy_and_the_cat` assets and metadata connected. | Copied accepted ImageGen candidates into `public/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-01.webp` through `scene-10.webp` at 1448 x 1086 and created `tmp/the_poor_millers_boy_and_the_cat-contact.webp`; added the 10-scene `lib/pictureBooks.ts` entry with bilingual `textRangesByLanguage`. |
+| 2026/07/05 16:35 | `grimm/the_poor_millers_boy_and_the_cat` verification passed. | `npm run lint`, `npm run data:check`, `npm run build`, and `python tmp\verify-picture-book.py --source grimm --slug the_poor_millers_boy_and_the_cat --scenes 10` all passed; zh/en desktop and mobile checks loaded 10 images, reconstructed full text, and found no overflow. |
+| 2026/07/05 16:35 | Sub-agent queue preflight completed. | Explorer `Newton` confirmed no metadata for `grimm/the_two_travellers`, `grimm/hans_the_hedgehog`, `grimm/the_shroud`, `grimm/the_jew_among_thorns`, and `grimm/the_skilful_huntsman`; it flagged `the_jew_among_thorns` as high-sensitivity and recommended treating it as a non-ethnic miser adaptation when reached. |
+| 2026/07/05 16:35 | `grimm/the_two_travellers` started. | Queue audit refreshed remaining total to 253 active stories and selected this as the next target; source review and scene planning are next, with preflight warnings for eye injury, gallows, starvation, and animal repayment scenes requiring symbolic child-safe staging. |
+| 2026/07/05 16:38 | `grimm/the_two_travellers` source review completed. | Planned 10 scenes across 24 aligned English and Chinese paragraphs; eye injury, gallows, crows, and final punishment will be represented only through bandages, dew, distant silhouettes, regret, and forest departure, with no gore or graphic death. |
 
 ## Completed Stories
 
@@ -131,13 +207,255 @@ The current loop is:
 | `grimm/the_fox_and_the_geese` | 3 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 3 image-load checks, and desktop/mobile overflow checks |
 | `grimm/the_poor_man_and_the_rich_man` | 8 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 8 image-load checks, and desktop/mobile overflow checks |
 | `grimm/the_singing_springing_lark` | 12 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 12 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_goose_girl` | 12 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 12 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_young_giant` | 12 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 12 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_gnome` | 9 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 9 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_king_of_the_golden_mountain` | 14 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 14 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_raven` | 12 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 12 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_peasants_wise_daughter` | 8 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 8 image-load checks, and desktop/mobile overflow checks |
+| `grimm/old_hildebrand` | 7 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 7 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_three_little_birds` | 12 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 12 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_water_of_life` | 14 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 14 image-load checks, and desktop/mobile overflow checks |
+| `grimm/doctor_know-all` | 6 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 6 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_spirit_in_the_bottle` | 9 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 9 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_devils_sooty_brother` | 8 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 8 image-load checks, and desktop/mobile overflow checks |
+| `grimm/bearskin` | 12 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 12 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_willow-wren_and_the_bear` | 7 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 7 image-load checks, and desktop/mobile overflow checks |
+| `grimm/sweet_porridge` | 4 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 4 image-load checks, and desktop/mobile overflow checks |
+| `grimm/wise_folks` | 8 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 8 image-load checks, and desktop/mobile overflow checks |
+| `grimm/stories_about_snakes` | 5 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 5 image-load checks, and desktop/mobile overflow checks |
+| `grimm/the_poor_millers_boy_and_the_cat` | 10 | `npm run lint`, `npm run data:check`, `npm run build`, Playwright production smoke on `127.0.0.1:3001` with zh/en full-text reconstruction, 10 image-load checks, and desktop/mobile overflow checks |
 
 ## In Progress
 
 | Story | Planned Scenes | Repair Attempts | Status |
 | --- | ---: | ---: | --- |
-| `grimm/the_goose_girl` | 12 | 0 | Bilingual audit complete; English includes an iron-oven confession absent from Chinese, and Falada/punishment beats must be staged symbolically with no gore. Image generation resumed in the 2026/07/03 04:07 run because the built-in `image_gen` tool is now available; do not connect metadata until 12 accepted assets exist. |
+| `grimm/the_two_travellers` | 10 | 0 | Source review complete; ImageGen scene generation pending. |
 
+## Scene Plan: `grimm/the_two_travellers`
+
+1. A cheerful chibi tailor and a grumpy shoemaker meet on the road, trade a harmless teasing song, share a drink, and decide to travel together.
+2. The tailor finds work and shares his earnings, then the two travellers debate bread for the long or short forest road beneath an oak.
+3. In the silent forest, hunger and unfairness grow; the cruel bargain is shown symbolically with the tailor sitting weakly with bandaged eyes and a bread piece, with no blade or injury shown.
+4. Near dawn outside the forest, magical dew restores the tailor's sight; gallows imagery stays as far-off symbolic wooden silhouettes behind mist and sunrise.
+5. The grateful tailor spares a foal, a stork, ducklings, and bees, then reaches the city and becomes court tailor.
+6. The shoemaker falsely boasts for him, but the ducks repay kindness by retrieving the lost golden crown from the pond.
+7. The bees repay kindness by building a tiny wax model of the royal palace, sweet and white as snow.
+8. The grown horse repays kindness by circling the castle courtyard and bringing up a sparkling crystal fountain.
+9. The stork repays kindness by bringing a baby prince to the royal family; the tailor receives a joyful reward.
+10. The tailor celebrates a gentle wedding festival while the shoemaker is banished toward the forest in a regretful, non-graphic scene.
+
+## Scene Plan: `grimm/the_poor_millers_boy_and_the_cat`
+
+1. The old miller announces the horse challenge to three apprentices beside the warm mill hearth, while humble Hans stands apart.
+2. The two apprentices abandon sleeping Hans in a cave; at sunrise he climbs out into the forest and meets a kind little tabby cat.
+3. The tabby cat leads Hans into an enchanted cat castle where cheerful cat servants play dinner music and prepare his bed.
+4. Hans faithfully chops wood each day with silver tools while the tabby cat and cat servants watch approvingly.
+5. Hans mows and dries the meadow with a silver scythe and golden whetstone, then asks politely whether his reward is ready.
+6. With silver lumber and tools Hans builds a small house, and the cat reveals twelve shining horses inside.
+7. Hans returns to the mill in his old too-small smock; the other apprentices show one blind horse and one lame horse while mocking him.
+8. After Hans sleeps on straw in the goose-house, a splendid coach with six bright horses arrives and the tabby cat is revealed as a princess.
+9. Servants wash and dress Hans in fine garments; the princess presents the seventh horse and leads faithful Hans into the coach.
+10. The little silver house has become a gold-and-silver palace, where Hans and the princess celebrate a gentle happily-ever-after.
+
+## Scene Plan: `grimm/stories_about_snakes`
+
+1. A little child shares milk and bread in the yard with a friendly small green creature from a wall crevice, singing a gentle invitation.
+2. The grateful creature brings bright stones, pearls, and golden playthings, while the child gently taps its head with a spoon to invite it to eat crumbs too.
+3. The mother misunderstands and rushes out with a log; the friendship ends in a symbolic, non-graphic scene of regret, an empty dish, and a fading garland.
+4. In the second tale, an orphan girl spreads a blue silk handkerchief by the town wall, and the small creature leaves a delicate golden crown on it.
+5. The girl takes the crown and the little creature grieves beside the wall; a small background vignette shows the English-only third tale's child and snake calling to each other.
+
+## Scene Plan: `grimm/wise_folks`
+
+1. Hans leaves home for three days with his hazel walking stick, warning Trina about selling the three cows for two hundred thalers, with the stick staged only as a walking prop.
+2. The cattle-dealer takes two cows away and leaves the smallest cow as a supposed pledge, while Trina proudly thinks she has managed cleverly.
+3. Hans returns, learns there is no money, lowers the stick without striking, and decides to search the road for people even less wise.
+4. On the highway, Hans meets a woman standing upright in an ox wagon and pretends he has fallen from heaven, while she asks about her late husband.
+5. The woman fetches her money purse and gives it to Hans to carry to heaven, thanking him for the absurd favor.
+6. The woman's son hears the story, saddles his horse, and rides off to find the supposed messenger from heaven.
+7. The son finds Hans under a willow tree, asks after the heavenly messenger, and lends Hans his horse to chase him down.
+8. Hans rides home with the horse and money, puts the horse beside the remaining cow, and tells Trina she is spared because he found two even sillier people.
+
+## Scene Plan: `grimm/sweet_porridge`
+
+1. A poor but kind little girl and her mother sit in a humble cottage with an empty table, and the girl walks into the forest where an old woman gives her a little magic pot.
+2. The girl brings the pot home, says the magic cooking words, and she and her mother happily eat sweet porridge together.
+3. While the girl is away, the mother starts the pot but forgets the stopping words; porridge gently bubbles over the pot, filling the kitchen and street like a soft comic wave.
+4. The girl returns just in time, says the stopping words, the pot rests, and townspeople happily eat paths through the harmless sweet porridge.
+
+## Scene Plan: `grimm/the_willow-wren_and_the_bear`
+
+1. The bear and wolf walk through the summer forest, hear the tiny willow-wren singing, and learn that the bird is treated like the king of birds.
+2. The willow-wren king and queen feed their nestlings, but the impatient bear later peeps into the nest and rudely insults the little birds.
+3. The angry nestlings refuse to eat until the insult is answered; the willow-wren parents announce a comic forest challenge and summon birds, insects, and four-footed animals.
+4. A clever gnat spies under a leaf while the bear appoints the fox as general and the fox explains the tail signal.
+5. The animal and bird armies gather in a noisy but playful meadow battle, and the hornet tickles the fox's tail until the tail drops.
+6. The four-footed animals flee when they see the fox's tail go down, and the willow-wrens return home victorious.
+7. The bear comes to the nest to apologize, the nestlings accept, and the willow-wren family finally eats and celebrates together.
+
+## Scene Plan: `grimm/bearskin`
+
+1. A brave young soldier is dismissed after peace, loses his home, and is turned away by hard-hearted brothers before walking sadly into the wide world.
+2. On the lonely heath beneath a circle of trees, a green-coated stranger tests the soldier's courage with a large bear, shown as a harmless magical challenge with no wound detail.
+3. The stranger gives the soldier the magic green coat and bear-skin cloak, and explains the seven-year bargain with endless pocket money.
+4. Bearskin wanders through the world as his hair and cloak grow shaggy, giving money to the poor and finally persuading an innkeeper to give him a hidden room.
+5. In the inn, Bearskin hears a grieving old man, gently calms him, pays the inn debt, and gives him a full purse of gold.
+6. The grateful old man brings Bearskin to his daughters; the two older sisters recoil, while the youngest sees his kindness and agrees to keep her father's promise.
+7. Bearskin breaks a ring in two, gives one half to the youngest daughter, and leaves for three more years of wandering.
+8. The young bride wears black and endures her sisters' mocking while Bearskin travels on, doing good and giving generously to the poor.
+9. On the final day, Bearskin returns to the heath, makes the green-coated stranger wash and comb him, and becomes a handsome clean soldier again.
+10. Clean Bearskin arrives in a carriage at his bride's house; no one recognizes him, the older sisters flatter him, and the faithful bride sits quietly in black.
+11. Alone with the bride, Bearskin drops his half-ring into the cup, she matches it with her own half, and the couple recognizes each other joyfully.
+12. The jealous sisters storm out in anger, and later the green-coated stranger knocks at the door with a symbolic shadow swirl, with all punishment kept offscreen.
+
+## Scene Plan: `grimm/the_devils_sooty_brother`
+
+1. A hungry discharged soldier meets a small mischievous devil in the forest and agrees to seven years of underground service.
+2. In a warm magical underground kitchen, Hans tends fires, kettles, and sweeping chores while remembering the forbidden doors.
+3. Hans peeks into three kettles and sees grumpy former military superiors as comic steam-bath silhouettes, with no pain or horror.
+4. Seven years pass; the devil checks the kitchen, gives Hans sweepings in a knapsack, and teaches him the strange answer to give outside.
+5. Back in the forest, the sweepings turn into gold, and soot-smudged Hans is admitted to an inn after showing the treasure.
+6. The landlord steals the gold while Hans sleeps; Hans returns to the devil, is cleaned up, and receives a refilled sack.
+7. Hans confronts the landlord, who returns the stolen money with extra in a safe comic comeuppance.
+8. Hans becomes a traveling musician, plays before the king, marries the willing younger princess, and later inherits the kingdom.
+
+## Scene Plan: `grimm/the_spirit_in_the_bottle`
+
+1. The poor woodcutter saves money for his only son's education, the son studies diligently, and he returns home when the savings run out.
+2. Father and son borrow a neighbor's ax, enter the forest at daybreak, and pause for their noon meal while the student cheerfully wanders toward birds' nests.
+3. Beneath an enormous old oak, the student hears a muffled voice, digs among the roots, and finds a glass bottle with a tiny frog-shaped spirit inside.
+4. The released spirit grows into a huge comic figure and threatens the student, who calmly asks it to prove it can fit back into the bottle and corks it safely.
+5. The spirit pleads from the bottle and promises treasure; the student takes a cautious second chance, releases it again, and receives a two-ended healing-and-silver bandage.
+6. The student tests the gift on a scratched tree, healing the bark, then thanks the spirit and returns to his father.
+7. The father scolds the student for wandering; the student rubs the borrowed ax, tries to chop a tree, and accidentally bends the silver-softened edge.
+8. Back home, the father sends the damaged ax to be sold; the goldsmith weighs the silver ax and pays most of its four-hundred-taler value.
+9. The student repays the neighbor double, gives his father money for a comfortable life, returns to university, and becomes a famous doctor with the magic bandage.
+
+## Scene Plan: `grimm/doctor_know-all`
+
+1. Poor peasant Crabb sells a cart of wood to a doctor, watches the fine meal, and receives comic instructions with a rooster book, new clothes, and a blank house sign for becoming Doctor Know-all.
+2. A rich lord whose money is stolen arrives by carriage, asks for Doctor Know-all, and takes Crabb and his wife Grethe to the castle feast.
+3. At the banquet table, Crabb nudges Grethe and counts the first, second, and third dishes while three guilty servants panic, thinking he is counting thieves.
+4. The fourth servant brings a covered dish with a crab beneath it; Crabb sighs over his own name, and the lord mistakenly believes he has guessed the secret.
+5. Outside the hall, four worried servants confess the hidden money and lead Crabb to it; he returns to the table pretending to search in his rooster book.
+6. The fifth servant hiding in the stove hears Crabb say he knows someone is there, leaps out in slapstick terror, and Doctor Know-all reveals the money's hiding place without naming the thieves.
+
+## Scene Plan: `grimm/the_water_of_life`
+
+1. The sick king rests in a warm palace room while his three sons weep in the garden and an old man tells them about the hard-to-find water of life.
+2. The eldest and second princes rudely ignore the roadside dwarf and are trapped by narrowing magical mountain walls, shown as comic stone corridors with no crushing harm.
+3. The youngest prince politely explains his quest to the dwarf and receives the iron wand, two small loaves, and instructions for the enchanted castle.
+4. At the enchanted castle, the prince taps the iron door open and feeds bread to two round, calm lions before entering the hall with sleepy enchanted princes, rings, sword, and loaf.
+5. The rescued princess welcomes the prince in the castle chamber, promises her kingdom and wedding after a year, and points him toward the spring of the water of life.
+6. The prince oversleeps on the tempting bed, wakes at quarter to twelve, fills the cup at the fountain, and slips through the iron door as it snaps shut and clips only his shoe heel.
+7. On the road home, the dwarf praises the sword and endless bread, reveals the trapped brothers, releases them after the youngest pleads, and warns him about their hearts.
+8. The youngest prince helps three troubled kingdoms with the endless bread and magic sword, shown as food relief, lowered banners, and restored peaceful towns rather than battle.
+9. On the ship home, the older brothers steal the water of life while the youngest sleeps, swap in sea water, then falsely cure the king and threaten the youngest into silence.
+10. In the forest, the sorrowful huntsman admits the king's secret command; the prince and huntsman exchange clothes so the prince can escape unharmed.
+11. Three wagons of gifts arrive from grateful kingdoms, the huntsman reveals the prince still lives, and the old king sends out a joyful proclamation of forgiveness.
+12. The princess builds a shining golden road to her palace; the two older brothers ride beside it to avoid touching it and are turned away at the gate.
+13. The youngest prince, thinking only of the princess, rides straight along the golden road; the gate opens, the princess recognizes him, and their wedding is celebrated.
+14. The prince returns to his father, tells the truth about the betrayal, the king reconciles with him, and the two older brothers sail away forever on a small distant ship.
+
+## Scene Plan: `grimm/the_three_little_birds`
+
+1. On Keuterberg, the small king rides out hunting with two ministers while three cowherd girls watch from the mountain; the later triple wedding is suggested with tiny ribbons and flowers.
+2. The queen's first star-marked baby boy is born, the jealous sisters set a cradle adrift on a calm river, a little bird sings above it, and a fisherman safely rescues him.
+3. The second baby boy follows the same magical river rescue, and the fisherman's warm home now has two boys growing together.
+4. The baby girl is set afloat with the bird singing again; the king is misled, and the queen is shown in a gentle locked tower room rather than a harsh prison.
+5. The eldest boy grows up, is called a foundling by other boys near the fishing bank, learns the truth from the old fisherman, and sets out to find his father.
+6. At the great water, the first boy greets an old woman fishing, she carries him across, and his long search fades into a misty road.
+7. The second boy leaves to find his brother, and the lonely sister politely greets the old woman and receives a wand with instructions for the black dog, castle, fountain, water, and caged bird.
+8. The sister bravely passes the big black dog, crosses the open castle, and collects the caged bird and a glass of fountain water from the tree-filled well.
+9. The sister finds her two brothers, taps the black dog with the wand in a bright nonviolent sparkle, and the dog becomes a friendly prince while the old woman ferries everyone home.
+10. The restless second son plays a flute while hunting, the king hears him, questions him, and follows him back to the fisherman.
+11. In the fisherman's cottage, the little bird on the wall sings the truth to the astonished king, revealing the queen and the three children.
+12. Back at the castle, the queen drinks the fountain water and recovers, the family reunites, the false sisters' punishment is only a sealed royal judgment scroll, and the daughter stands peacefully with the prince.
+
+## Scene Plan: `grimm/old_hildebrand`
+
+1. A village parson whispers a sneaky plan to the peasant wife while she sits beside the cottage bed, shown as harmless comic plotting with folded blankets and no romance.
+2. The wife pretends to be sick through the week, and kind old Hildebrand listens carefully before going to the Sunday sermon.
+3. In the small village church, the parson preaches the fake cure: a pilgrimage to the far Gockerli hill with a sack and a coin for laurel leaves.
+4. Hildebrand rushes home, joyfully takes the sack and coin, and starts the road toward the distant hill while the wife suddenly looks lively again.
+5. On the road, the egg merchant friend warns Hildebrand about the trick and hides him inside a giant egg basket to carry him back home.
+6. At the cottage that evening, pancakes, fiddle, and a suspiciously merry party fill the room while the egg basket rests by the warm stove.
+7. The song game reveals Hildebrand in the basket, he pops out in comic surprise, and the parson flees through the open door in a harmless slapstick chase.
+
+
+## Scene Plan: `grimm/the_peasants_wise_daughter`
+
+1. The poor peasant and his wise daughter receive a small field from the king, dig it together, and discover a golden mortar in the soil.
+2. The father gives the mortar to the king, is asked for the missing pestle, and sits in a gentle prison scene wishing he had listened to his daughter.
+3. The daughter answers the king's riddle by arriving modestly wrapped in a fishing net, gently dragged by a donkey along the road ruts; the father is freed and the wedding follows.
+4. Years later, wood sellers stop by the palace, a foal lies between two oxen, and the peasants argue while the king gives the mistaken verdict.
+5. The queen advises the wronged peasant, who fishes with a net on dry ground and answers the king with the ox-and-foal comparison.
+6. After the peasant reveals the queen's advice, the king dismisses her but allows her to take the dearest thing; she prepares a magical farewell sleep drink.
+7. The queen wraps the sleeping king safely in white linen, carries him by carriage to her little cottage, and lays him in her own small bed.
+8. The king wakes in the cottage, the queen explains that he is dearest to her, and they reconcile and return peacefully to the palace.
+
+
+## Scene Plan: `grimm/the_raven`
+
+1. The queen opens the palace window after losing patience, and the little princess changes into a raven in a soft swirl of feathers and moonlit magic.
+2. In the dark but friendly forest, a traveler hears the raven princess and receives the warning about the old woman's food and the three afternoon carriages.
+3. At the forest house, the old woman offers a harmless sleep-magic drink; the traveler waits on the tan heap but falls asleep as the white-horse carriage arrives.
+4. The second and third afternoons repeat the failed wait with chestnut and black horses, ending with the raven princess leaving endless bread, meat, wine, a ring, and a letter.
+5. The traveler wakes, reads the letter, and wanders through the dark forest for many days until he sees a candlelit tiny house beneath a huge friendly giant.
+6. The traveler shares the endless food with the giant, and two giant brothers search oversized maps until they find the golden castle of Stromberg.
+7. The giant carries the traveler near the golden castle; the traveler reaches the glass mountain, sees the raven princess circling in her carriage, slips, and builds a hut below.
+8. After a year of waiting, the traveler finds three comic robbers arguing over a door-opening stick, an invisibility mantle, and a horse that can climb the glass mountain.
+9. The traveler tests the mantle, horse, and stick, gives the robbers a harmless slapstick comeuppance, and rides up the glass mountain.
+10. At the golden castle, the invisible traveler opens the door with the stick, reaches the princess's hall, and drops her ring into the golden wine cup.
+11. The princess recognizes the ring, everyone searches, and finally they see the traveler outside on the magic horse with the mantle removed.
+12. The traveler embraces the freed princess at the castle gate, and the golden castle prepares for a joyful wedding.
+
+
+## Scene Plan: `grimm/the_king_of_the_golden_mountain`
+
+1. The merchant learns his ships are lost at sea and meets a tiny charcoal-cloaked dwarf in the field where the dangerous bargain is made.
+2. The little son happily hugs his father at home, the hidden gold appears in the attic, and the father grows worried as twelve years pass.
+3. Father and son face the dwarf inside a protective circle, then the son is set adrift in a small boat as the father mourns from shore.
+4. The boat carries the boy safely to an enchanted castle where he finds a white snake princess waiting in the empty final room.
+5. The silent night trials are shown as chained shadow sprites and sparkling protection; the water of life restores him and the princess becomes human.
+6. The rescued princess and boy marry at the Golden Mountain, then years later the king, queen, and little son part with the wishing ring promise.
+7. The king returns home in borrowed shepherd clothes, reveals his raspberry birthmark, and rashly summons the queen and child despite his promise.
+8. At the old river field, the queen removes the ring while he sleeps, leaves a slipper as a token, and returns with the child to her kingdom.
+9. The deserted king wanders to three toy-like giants arguing over their inheritance: an invisible cloak, magic sword, and travel boots.
+10. The king tests the cloak, sword, and boots with playful magic, then uses them to return to the Golden Mountain.
+11. At the wedding feast, the invisible king quietly steals the queen's food and drink from her plate and cup while guests stare in confusion.
+12. The queen retreats in fear and sorrow; the king reveals himself sternly but without physical violence, and the wedding spell begins to break.
+13. The true king enters the hall with the magic sword; the challengers' crowns and helmets tumble away in a bright symbolic justice flash.
+14. The Golden Mountain is restored under warm sunlight, with the king standing peacefully beside the closed magic cloak, sword, boots, and ring.
+
+
+## Scene Plan: `grimm/the_gnome`
+
+1. The three princesses walk in the palace garden beneath the beloved apple tree, whose fruit glows as harmless magical red apples.
+2. The youngest princess shares the enchanted apple with her sisters, and all three sink gently underground in a sparkling earth-magic swirl.
+3. The worried king announces the search, and three huntsmen discover the empty castle with a warm magical feast.
+4. The tiny earth mannikin tests the older huntsmen with the dropped bread trick, while Hans later refuses the trick and earns the secret of the well.
+5. Hans is lowered in the basket with bell and sword after the older brothers lose courage at the well.
+6. In the underground rooms, Hans rescues the three princesses from toy-like many-headed dragons, using bright magic flashes instead of gore.
+7. Hans sends the princesses up in the basket, tests the brothers with a stone, and the false brothers cut the rope and run off with the princesses.
+8. Hans plays the magic flute; many tiny earth folk lift him back to daylight by his hair in a comic, painless flight.
+9. Hans reaches the palace, the princesses reveal the truth, the false brothers' punishment stays offscreen as a closed royal judgment scroll, and the youngest princess is safely reunited with Hans; the English-only glass-shoes coda is represented by tiny broken glass slippers as a whimsical narrator prop.
+
+## Scene Plan: `grimm/the_young_giant`
+
+1. Tiny Thumbling begs to join his father ploughing; the father sets him safely in a furrow as a gentle giant appears over the hill.
+2. The old giant raises Thumbling kindly in a forest cottage and tests his growing strength with young and old trees.
+3. The young giant returns to the field, shows his frightened father his grown strength, and presses the plough too deeply into the soil.
+4. At home, the mother is astonished, the young giant eats enormous meals, breaks the iron staffs, and decides to go into the world.
+5. In the smithy, the greedy smith hires the young giant for comic "blow" wages, and the first hammer strike sinks the anvil.
+6. The smith tries to dismiss him, and the young giant sends him flying harmlessly over soft hay before taking an iron bar as a walking stick.
+7. As a farm head-servant, the young giant sleeps late, eats pea broth, blocks the ravine, and still brings home a huge tree and cart before the others.
+8. At the year's end, the worried bailiff and clerks plan the well trick while the young giant calmly agrees to clean the well.
+9. The millstone falls into the well, but the young giant emerges unharmed wearing it like a comic necktie.
+10. In the haunted mill, invisible hands serve a feast, candles go dark, and the young giant answers spooky ear-boxes with slapstick courage.
+11. After the haunted mill is freed, the panicked bailiff and wife are blown out of windows in soft comic arcs and hover harmlessly in the sky.
+12. The young giant takes his iron bar and walks onward down a bright road, leaving the village behind with a playful, open-ended finish.
 
 ## Scene Plan: `grimm/the_goose_girl`
 

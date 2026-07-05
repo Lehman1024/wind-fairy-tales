@@ -12437,6 +12437,2746 @@ const pictureBooks: Record<string, PictureBook> = {
         }
       }
     ]
+  },
+  "grimm/the_goose_girl": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0 }],
+          zh: [{ paragraphIndex: 0, paragraphEnd: 2 }]
+        },
+        alt: {
+          en: "The old queen prepares her chibi princess for a distant wedding journey while Falada waits nearby.",
+          zh: "老王后为大头卡通公主准备远行婚礼，法拉达在旁边等待。"
+        },
+        caption: {
+          en: "The old queen sends her beloved daughter away with treasures, a speaking horse, and a protective token for the road.",
+          zh: "老王后把珍宝、会说话的马和护身符交给心爱的女儿，让她启程去远方成婚。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 8 }],
+          zh: [{ paragraphIndex: 2, paragraphEnd: 7 }]
+        },
+        alt: {
+          en: "At the first brook, the proud waiting-woman stays on horseback while the princess kneels to drink.",
+          zh: "第一条小溪旁，傲慢侍女留在马上，公主跪在水边喝水。"
+        },
+        caption: {
+          en: "When the waiting-woman refuses to serve her, the princess drinks humbly and the little token answers her sorrow.",
+          zh: "侍女拒绝服侍她，公主只好低头饮水，怀里的护身符回应了她的悲伤。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 8 }],
+          zh: [{ paragraphIndex: 7, paragraphEnd: 12 }]
+        },
+        alt: {
+          en: "The protective token drifts away as the waiting-woman takes Falada and the princess's royal clothes.",
+          zh: "护身符顺水漂走，侍女夺走法拉达和公主的王室衣裙。"
+        },
+        caption: {
+          en: "At the second stream, the token is lost, the horses and clothes are exchanged, and Falada silently remembers the truth.",
+          zh: "第二条河边，护身符遗失，马匹和衣服被调换，法拉达默默记住了真相。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, paragraphEnd: 4 }],
+          zh: [{ paragraphIndex: 12, paragraphEnd: 14 }]
+        },
+        alt: {
+          en: "The prince welcomes the false bride while the old king notices the real princess in the courtyard.",
+          zh: "王子迎接假新娘，老国王从窗边注意到院子里的真公主。"
+        },
+        caption: {
+          en: "The false bride enters the castle in triumph, but the old king sees the gentle girl below and sends her to tend geese with Conrad.",
+          zh: "假新娘被迎进王宫，老国王却看见下方温柔的姑娘，安排她和柯德金一起放鹅。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4 }],
+          zh: [{ paragraphIndex: 14 }]
+        },
+        alt: {
+          en: "The princess looks up at a glowing Falada memory sign in the dark city gate.",
+          zh: "公主在黑暗城门下仰望发光的法拉达纪念标记。"
+        },
+        caption: {
+          en: "The false bride tries to silence Falada, but the princess keeps his memory at the gate she passes every day.",
+          zh: "假新娘想让法拉达沉默，公主却把它的记忆留在每天经过的城门边。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5, paragraphEnd: 18 }],
+          zh: [{ paragraphIndex: 15, paragraphEnd: 34 }]
+        },
+        alt: {
+          en: "The goose girl speaks to Falada's memory as wind blows Conrad's hat across the sunny meadow.",
+          zh: "牧鹅姑娘对法拉达的记忆说话，风把柯德金的帽子吹过阳光草地。"
+        },
+        caption: {
+          en: "On the first morning with the geese, Falada answers at the gate and the wind gives the princess time to comb her shining hair.",
+          zh: "第一次清晨放鹅时，法拉达在城门回应她，风也帮公主争取时间梳理闪亮的长发。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 18, paragraphEnd: 31 }],
+          zh: [{ paragraphIndex: 34, paragraphEnd: 53 }]
+        },
+        alt: {
+          en: "Conrad chases his hat again while the princess pins up her shining hair beside the geese.",
+          zh: "柯德金再次追着帽子跑，公主在鹅群旁盘起闪亮的头发。"
+        },
+        caption: {
+          en: "The gate and meadow magic repeat, and Conrad grows so vexed that he tells the old king everything he has seen.",
+          zh: "城门和草地上的魔法再次发生，柯德金十分恼火，便把看到的一切告诉老国王。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-08.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 31, paragraphEnd: 44 },
+            { paragraphIndex: 44, sentenceStart: 0, sentenceEnd: 1 }
+          ],
+          zh: [{ paragraphIndex: 53, paragraphEnd: 74 }]
+        },
+        alt: {
+          en: "The old king secretly watches the goose girl, Falada's memory, the geese, and the wind magic.",
+          zh: "老国王暗中观察牧鹅姑娘、法拉达的记忆、鹅群和风的魔法。"
+        },
+        caption: {
+          en: "The old king follows the pair, listens at the gate, and sees the wind carry Conrad's hat away with his own eyes.",
+          zh: "老国王跟着他们，躲在城门和树丛后，亲眼看见风卷走柯德金的帽子。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-09.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 44, sentenceStart: 1, sentenceEnd: 8 }],
+          zh: [
+            { paragraphIndex: 74 },
+            { paragraphIndex: 75, sentenceStart: 0, sentenceEnd: 2 }
+          ]
+        },
+        alt: {
+          en: "Beside a warm unlit iron oven, the tearful princess tells her sorrow while the old king listens kindly.",
+          zh: "公主含泪说出苦难，老国王在旁边温和倾听。"
+        },
+        caption: {
+          en: "The princess cannot speak openly at first, but her sorrow finally comes out and the old king learns who she truly is.",
+          zh: "公主起初不敢开口，最终说出全部苦难，老国王也知道了她真正的身份。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-10.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 44, sentenceStart: 8, sentenceEnd: 11 }],
+          zh: [{ paragraphIndex: 75, sentenceStart: 2, sentenceEnd: 5 }]
+        },
+        alt: {
+          en: "The restored princess stands in royal clothing as the old king reveals the truth to the prince.",
+          zh: "恢复身份的公主穿上王室礼服，老国王向王子揭开真相。"
+        },
+        caption: {
+          en: "Royal clothing is brought to the true princess, and the prince learns that the goose girl was his real bride all along.",
+          zh: "真正的公主换上王室礼服，王子得知牧鹅姑娘才是他真正的新娘。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-11.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 44, sentenceStart: 11, sentenceEnd: 15 }],
+          zh: [
+            { paragraphIndex: 75, sentenceStart: 5 },
+            { paragraphIndex: 76 }
+          ]
+        },
+        alt: {
+          en: "At the royal feast, the old king poses a riddle while a tiny closed barrel and two white horses sit as symbolic props.",
+          zh: "王宫宴会上，老国王提出谜题，小小木桶和两匹白马作为象征道具摆在一旁。"
+        },
+        caption: {
+          en: "At the feast, the old king retells the deception as a riddle, and the false bride unknowingly judges her own wrongdoing.",
+          zh: "宴会上，老国王把骗局讲成谜题，假新娘在不知情中说出了对自己罪行的判决。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_goose_girl/scene-12.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 44, sentenceStart: 15 }],
+          zh: [{ paragraphIndex: 77 }]
+        },
+        alt: {
+          en: "The true couple rules peacefully as geese gather in the palace garden beneath Falada's gentle glow.",
+          zh: "真正的夫妻和平治理国家，鹅群聚在王宫花园，法拉达的柔光守护在旁。"
+        },
+        caption: {
+          en: "The prince marries the true bride, and their kingdom closes the long journey in peace and blessedness.",
+          zh: "王子和真正的新娘结婚，漫长旅程终于以和平幸福的王国生活收束。"
+        }
+      }
+    ]
+  },
+  "grimm/the_young_giant": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0 }],
+          zh: [{ paragraphIndex: 0, paragraphEnd: 3 }]
+        },
+        alt: {
+          en: "A tiny chibi boy sits safely in a fresh furrow as a friendly giant reaches down from the hill.",
+          zh: "大头卡通小男孩安全地坐在新犁出的田沟里，友善的巨人从山坡上俯身伸手。"
+        },
+        caption: {
+          en: "Tiny Thumbling joins his father in the field, and a curious giant gently carries him away like a surprising treasure.",
+          zh: "小小的大拇指儿跟着父亲来到田里，好奇的巨人把他当成奇妙的小宝贝，轻轻带走。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 6 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 8 }]
+        },
+        alt: {
+          en: "The old giant cheers while the young giant lifts a tree like a walking stick in the forest.",
+          zh: "森林里，老巨人为年轻巨人欢呼，年轻巨人把大树像手杖一样举起来。"
+        },
+        caption: {
+          en: "After years with the old giant, Thumbling grows tall and strong enough to pull up trees in playful tests of strength.",
+          zh: "跟着老巨人生活多年后，大拇指儿长成高大有力的年轻巨人，能在有趣的试炼里拔起大树。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-03.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 1, sentenceStart: 6 },
+            { paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 9 }
+          ],
+          zh: [
+            { paragraphIndex: 3, sentenceStart: 8 },
+            { paragraphIndex: 4, sentenceStart: 0, sentenceEnd: 15 }
+          ]
+        },
+        alt: {
+          en: "The young giant pushes the plough with one hand while his father watches safely from the field edge.",
+          zh: "年轻巨人一只手推着犁，父亲安全地站在田边惊讶观看。"
+        },
+        caption: {
+          en: "Back in his father's field, the young giant ploughs with astonishing force and carries the farm gear home as if it were straw.",
+          zh: "回到父亲的田里，年轻巨人用惊人的力气犁地，又把农具像麦秸一样轻松带回家。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 9 }],
+          zh: [{ paragraphIndex: 4, sentenceStart: 15 }]
+        },
+        alt: {
+          en: "At the kitchen table, the hungry young giant smiles beside empty bowls and bent iron staffs.",
+          zh: "厨房长桌旁，年轻巨人笑着坐在空碗和弯折铁手杖旁边。"
+        },
+        caption: {
+          en: "His supper is only a taste, and every iron staff snaps too easily, so the young giant sets out to seek his fortune.",
+          zh: "一大桌饭菜对他来说只是尝味道，铁手杖也太容易折断，于是年轻巨人决定出门闯荡。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3 }],
+          zh: [
+            { paragraphIndex: 5 },
+            { paragraphIndex: 6, sentenceStart: 0, sentenceEnd: 3 }
+          ]
+        },
+        alt: {
+          en: "In the smithy, the young giant's hammer blow sinks the anvil while the greedy smith gasps safely aside.",
+          zh: "铁匠铺里，年轻巨人的锤击让铁砧陷进地面，贪心铁匠在一旁安全地瞪大眼睛。"
+        },
+        caption: {
+          en: "The greedy smith thinks he has hired cheap strength, but one mighty hammer stroke proves the new helper is far too powerful.",
+          zh: "贪心铁匠以为雇到了便宜的力气，可一记重锤就证明这位新伙计实在太有劲了。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4 }],
+          zh: [{ paragraphIndex: 6, sentenceStart: 3 }]
+        },
+        alt: {
+          en: "The greedy smith sails in a harmless comic arc toward soft hay as the young giant leaves with an iron bar.",
+          zh: "贪心铁匠沿着安全滑稽的弧线飞向软干草，年轻巨人拿着铁棒离开。"
+        },
+        caption: {
+          en: "The promised blow becomes harmless slapstick, and the young giant takes an iron bar as a walking stick for the road.",
+          zh: "约好的那一下被画成无害的滑稽场面，年轻巨人拿起铁棒当手杖继续上路。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5, sentenceStart: 0, sentenceEnd: 21 }],
+          zh: [{ paragraphIndex: 7 }]
+        },
+        alt: {
+          en: "The farm head-servant carries a huge tree and cart over a brushwood barricade like light toys.",
+          zh: "农庄工头把大树和马车像轻巧玩具一样扛过柴枝路障。"
+        },
+        caption: {
+          en: "At the farm, he sleeps late, gathers a huge load of wood, and still gets home before the other workers.",
+          zh: "到了农庄，他睡了个懒觉，却搬回一大车木柴，还比其他工人更早到家。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5, sentenceStart: 21, sentenceEnd: 30 }],
+          zh: [{ paragraphIndex: 8 }]
+        },
+        alt: {
+          en: "The nervous bailiff and clerks whisper by the well while the young giant calmly holds a bucket.",
+          zh: "紧张的庄主和伙伴们在井边低声商量，年轻巨人平静地拿着水桶。"
+        },
+        caption: {
+          en: "When the year's bargain comes due, the frightened bailiff plans an unkind trick with the well and a millstone.",
+          zh: "一年期满后，害怕的庄主想出井和磨盘石的坏主意，年轻巨人却仍然镇定。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-09.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5, sentenceStart: 30, sentenceEnd: 34 }],
+          zh: [{ paragraphIndex: 9 }]
+        },
+        alt: {
+          en: "The young giant climbs from the well wearing the millstone like a silly oversized necktie.",
+          zh: "年轻巨人从井里爬出来，把磨盘石像夸张的大围巾一样套在脖子上。"
+        },
+        caption: {
+          en: "The well trick turns into a joke: the millstone does not hurt him at all, and it becomes a funny necktie.",
+          zh: "井里的把戏变成笑话：磨盘石没有伤到他，反倒像给他添了一条滑稽围巾。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-10.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5, sentenceStart: 34, sentenceEnd: 55 }],
+          zh: [{ paragraphIndex: 10, paragraphEnd: 14 }]
+        },
+        alt: {
+          en: "Inside the haunted mill, a feast table glides in by magic while invisible hands set out plates.",
+          zh: "闹鬼磨坊里，魔法餐桌自己滑进房间，看不见的手摆好了盘子。"
+        },
+        caption: {
+          en: "Sent to the haunted mill at night, the young giant calmly grinds grain, eats a magical feast, and turns the bumps into comedy.",
+          zh: "夜里被派去闹鬼磨坊后，年轻巨人镇定地磨麦子、享用魔法宴席，还把怪声怪动变成了笑闹。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-11.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5, sentenceStart: 55, sentenceEnd: 61 }],
+          zh: [{ paragraphIndex: 14, sentenceStart: 0, sentenceEnd: 4 }]
+        },
+        alt: {
+          en: "The bailiff and his wife float like surprised balloons from open windows while the young giant smiles below.",
+          zh: "庄主和妻子像惊讶的气球一样从敞开的窗边飘起，年轻巨人在屋里微笑。"
+        },
+        caption: {
+          en: "The final blows become airy window-flight slapstick, sending the schemers drifting harmlessly into the sky.",
+          zh: "最后的动作被画成轻飘飘的窗边飞行闹剧，两个算计者安全地飘向天空。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_young_giant/scene-12.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5, sentenceStart: 61 }],
+          zh: [{ paragraphIndex: 14, sentenceStart: 4 }]
+        },
+        alt: {
+          en: "The young giant walks down a sunny road with his iron bar while tiny villagers wave behind him.",
+          zh: "年轻巨人拿着铁棒走上阳光道路，身后小小的村民们向他挥手。"
+        },
+        caption: {
+          en: "With his iron bar in hand, the young giant leaves the village behind and continues cheerfully into the wide world.",
+          zh: "年轻巨人拿着铁拐杖离开村庄，精神饱满地继续走向广阔世界。"
+        }
+      }
+    ]
+  },
+  "grimm/the_gnome": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_gnome/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 3 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 3 }]
+        },
+        alt: {
+          en: "Three chibi princesses walk beneath a palace apple tree glowing with magical red fruit.",
+          zh: "三位大头卡通公主走在王宫苹果树下，树上红苹果闪着温暖的魔法光。"
+        },
+        caption: {
+          en: "The king loves one apple tree above all others, and his three daughters visit its bright red fruit every day.",
+          zh: "国王最喜欢花园里的一棵苹果树，三位公主每天都去看那些鲜红发亮的苹果。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_gnome/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 3 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 3 }]
+        },
+        alt: {
+          en: "The youngest princess shares the glowing apple as all three sisters sink gently through sparkling earth magic.",
+          zh: "小公主把发光的苹果分给姐姐们，三姐妹在闪亮的土地魔法中轻轻沉入地下。"
+        },
+        caption: {
+          en: "The youngest princess tastes the forbidden apple with her sisters, and the magic carries all three deep underground.",
+          zh: "小公主和姐姐们尝了那颗苹果，魔法便把三姐妹一起带到深深的地下。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_gnome/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 6 }],
+          zh: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 6 }]
+        },
+        alt: {
+          en: "The worried king sends searchers across the land while three huntsmen find a warm feast in an empty castle.",
+          zh: "忧心的国王派人四处寻找，三位猎人在空城堡里发现一桌热腾腾的宴席。"
+        },
+        caption: {
+          en: "The king promises a reward to whoever brings his daughters home, and three huntsmen discover a mysterious castle.",
+          zh: "国王悬赏寻找女儿，三位猎人来到一座神秘城堡，里面摆着热气腾腾的饭菜。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_gnome/scene-04.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 1, sentenceStart: 6 },
+            { paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 12 }
+          ],
+          zh: [
+            { paragraphIndex: 1, sentenceStart: 6 },
+            { paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 11 }
+          ]
+        },
+        alt: {
+          en: "Hans stands firm beside a tiny earth mannikin, a fallen bread slice, and a glowing secret well.",
+          zh: "汉斯站在掉落的面包片和发光深井旁，勇敢面对小小的土地神。"
+        },
+        caption: {
+          en: "The older huntsmen fail the bread test, but Hans refuses the trick and learns where the princesses are hidden.",
+          zh: "两位哥哥没通过面包考验，汉斯却没有上当，并得知了公主们被藏在何处。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_gnome/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 12, sentenceEnd: 21 }],
+          zh: [{ paragraphIndex: 2, sentenceStart: 11, sentenceEnd: 22 }]
+        },
+        alt: {
+          en: "Hans sits in a sturdy basket with a bell and little sword while his nervous brothers hold the well rope.",
+          zh: "汉斯带着铃铛和小刀坐进结实的篮子里，紧张的哥哥们拉着井绳。"
+        },
+        caption: {
+          en: "The older brothers lose courage near the well, so Hans takes the bell, the basket, and the task himself.",
+          zh: "哥哥们在井边害怕退缩，汉斯便带着铃铛和篮子，自己下到井底去。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_gnome/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 21, sentenceEnd: 27 }],
+          zh: [{ paragraphIndex: 2, sentenceStart: 22, sentenceEnd: 26 }]
+        },
+        alt: {
+          en: "In bright underground rooms, Hans rescues the princesses from toy-like many-headed dragons with sparkling magic.",
+          zh: "明亮的地下房间里，汉斯用闪亮魔法从玩具般的多头龙身边救出公主们。"
+        },
+        caption: {
+          en: "Hans opens the underground rooms, breaks the dragon enchantment, and frees each princess safely.",
+          zh: "汉斯打开地下房间，解除多头龙的魔法，平安救出了三位公主。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_gnome/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 27 }],
+          zh: [{ paragraphIndex: 2, sentenceStart: 26 }]
+        },
+        alt: {
+          en: "Hans tests the basket with a stone while his false brothers cut the rope far above the glowing well.",
+          zh: "汉斯把石头放进篮子试探，上方不诚实的哥哥们在发光井口割断绳子。"
+        },
+        caption: {
+          en: "Hans sends the princesses up first, but his false brothers cut the rope and try to steal the rescue for themselves.",
+          zh: "汉斯先把公主们送上去，两个不诚实的哥哥却割断绳子，想把功劳据为己有。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_gnome/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 6 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 9 }]
+        },
+        alt: {
+          en: "Hans plays a tiny magic flute as cheerful earth folk lift him upward through a sparkling tunnel.",
+          zh: "汉斯吹起小小的魔法笛，快乐的土地小人们带他穿过闪光通道回到地面。"
+        },
+        caption: {
+          en: "Trapped below, Hans finds a flute, calls the earth folk, and asks them to carry him back to daylight.",
+          zh: "被困地下的汉斯找到笛子，召来土地小人，请他们把自己带回阳光下。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_gnome/scene-09.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 6 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 9 }]
+        },
+        alt: {
+          en: "At the palace, Hans and the youngest princess stand beside a closed judgment scroll and tiny broken glass slippers.",
+          zh: "王宫里，汉斯和小公主站在合上的判决卷轴与小小玻璃鞋碎片旁。"
+        },
+        caption: {
+          en: "Hans returns before the wedding, the truth is revealed, and the tale closes with justice, reunion, and a glass-shoe coda.",
+          zh: "汉斯在婚礼前回到王宫，真相终于揭开，故事以公正与团圆收束。"
+        }
+      }
+    ]
+  },
+  "grimm/the_king_of_the_golden_mountain": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0 }],
+          zh: [{ paragraphIndex: 0, paragraphEnd: 2 }]
+        },
+        alt: {
+          en: "A worried chibi merchant meets a tiny charcoal-cloaked dwarf in a field while lost ships appear in a memory cloud.",
+          zh: "忧心的卡通商人在田地里遇见披着炭色斗篷的小矮人，远处云影中浮现失事的船。"
+        },
+        caption: {
+          en: "After his ships are lost, the merchant makes a dangerous bargain with the tiny dwarf who appears beside him.",
+          zh: "商人的船失事后，一个小矮人出现在他身边，引他许下一个危险的约定。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 11 }],
+          zh: [{ paragraphIndex: 2, paragraphEnd: 4 }]
+        },
+        alt: {
+          en: "The little son hugs his father's leg in a warm home while magical gold sparkles in the attic above.",
+          zh: "小儿子在温暖的家里抱住父亲的腿，阁楼上闪着魔法般的金光。"
+        },
+        caption: {
+          en: "The first thing to greet the merchant is his own child, and the sudden gold only makes the old promise more troubling.",
+          zh: "最先迎接商人的竟是自己的孩子，随后出现的金子让那个约定变得更加沉重。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 11 }],
+          zh: [{ paragraphIndex: 4 }]
+        },
+        alt: {
+          en: "Father and son stand inside a glowing circle near the river as a small boat waits by the shore.",
+          zh: "父子俩站在河边发光的圆圈里，一只小船静静停在岸旁。"
+        },
+        caption: {
+          en: "When the twelve years end, the son faces the dwarf bravely and is set adrift in a little boat.",
+          zh: "十二年期满时，儿子勇敢面对小矮人，随后坐进小船顺水漂去。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 6 }],
+          zh: [
+            { paragraphIndex: 5 },
+            { paragraphIndex: 6, sentenceStart: 0, sentenceEnd: 3 }
+          ]
+        },
+        alt: {
+          en: "The boy reaches an enchanted empty castle and finds a gentle white snake princess glowing on a cushion.",
+          zh: "少年来到一座被施魔法的空城堡，在软垫上发现一条温柔发光的白蛇公主。"
+        },
+        caption: {
+          en: "The boat carries him safely to a strange castle, where an enchanted princess waits in the form of a white snake.",
+          zh: "小船把他平安带到陌生城堡，那里有一位化作白蛇的公主等待救援。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 6, sentenceEnd: 15 }],
+          zh: [{ paragraphIndex: 6, sentenceStart: 3, sentenceEnd: 10 }]
+        },
+        alt: {
+          en: "A brave chibi boy stands silently in a golden circle while friendly shadow sprites swirl around a transforming princess.",
+          zh: "勇敢的卡通少年安静站在金色圆圈里，友善的影子精灵围着正在变回人形的公主旋转。"
+        },
+        caption: {
+          en: "He keeps silent through the magical trials, and the princess is freed with the help of the water of life.",
+          zh: "他在魔法考验中始终沉默，公主也借生命之水恢复了自由。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-06.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 2, sentenceStart: 15 },
+            { paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 4 }
+          ],
+          zh: [
+            { paragraphIndex: 6, sentenceStart: 10 },
+            { paragraphIndex: 7, sentenceStart: 0, sentenceEnd: 5 }
+          ]
+        },
+        alt: {
+          en: "On the Golden Mountain terrace, the queen gives the king a glowing wishing ring beside their small son.",
+          zh: "金山露台上，王后在小儿子身旁把发光的如意戒指交给国王。"
+        },
+        caption: {
+          en: "The rescued princess marries him, and years later she lends him a wishing ring for his visit home.",
+          zh: "获救的公主与他成婚，多年后又把如意戒指借给他回乡探亲。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 4 }],
+          zh: [
+            { paragraphIndex: 7, sentenceStart: 5 },
+            { paragraphIndex: 8 }
+          ]
+        },
+        alt: {
+          en: "Wearing shepherd clothes, the king shows his birthmark to his parents as the queen and child appear in ring magic.",
+          zh: "国王穿着牧羊人的旧外套向父母展示胎记，王后和孩子在戒指魔法中出现。"
+        },
+        caption: {
+          en: "His parents recognize him at last, but he forgets his promise and calls the queen and child to him.",
+          zh: "父母终于认出了他，可他一时忘记承诺，把王后和孩子也召到了身边。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4, sentenceStart: 0, sentenceEnd: 4 }],
+          zh: [{ paragraphIndex: 9 }]
+        },
+        alt: {
+          en: "At sunset by the river field, the queen slips the glowing ring away while the sleeping king rests beside one tiny slipper.",
+          zh: "黄昏的河边田地里，王后取走发光的戒指，熟睡的国王身旁只留下小小一只鞋。"
+        },
+        caption: {
+          en: "While he sleeps, the queen takes the ring and returns with their child to her own kingdom.",
+          zh: "趁他熟睡，王后取下戒指，带着孩子回到了自己的王国。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-09.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4, sentenceStart: 4, sentenceEnd: 8 }],
+          zh: [{ paragraphIndex: 10, sentenceStart: 0, sentenceEnd: 9 }]
+        },
+        alt: {
+          en: "Three toy-like giants argue over a starry cloak, short magic sword, and winged travel boots on a hill.",
+          zh: "三个玩具般的巨人在山坡上争分一件星光披风、一把魔法短剑和一双飞行靴。"
+        },
+        caption: {
+          en: "The lonely king meets three giants and is asked to divide their strange magical inheritance.",
+          zh: "孤身前行的国王遇见三个巨人，他们请他分配奇妙的魔法遗产。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-10.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4, sentenceStart: 8, sentenceEnd: 21 }],
+          zh: [{ paragraphIndex: 10, sentenceStart: 9 }]
+        },
+        alt: {
+          en: "The king tests the cloak, sword, and boots as a golden portal opens toward the distant Golden Mountain castle.",
+          zh: "国王试用披风、宝剑和靴子，一道金色传送门通向远处的金山城堡。"
+        },
+        caption: {
+          en: "By cleverly testing the three magic gifts, he gains the cloak, sword, and boots that can carry him home.",
+          zh: "他机智地试过三件宝物，得到了披风、宝剑和能带他回家的靴子。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-11.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4, sentenceStart: 21, sentenceEnd: 26 }],
+          zh: [{ paragraphIndex: 11 }]
+        },
+        alt: {
+          en: "At a royal feast, the queen's plate and goblet float away while a translucent star cloak hints at the invisible king.",
+          zh: "王宫宴会上，王后的盘子和酒杯飘了起来，半透明星光披风暗示隐身的国王就在旁边。"
+        },
+        caption: {
+          en: "Invisible under the cloak, the true king reaches the feast and makes the queen's food and drink disappear.",
+          zh: "真正的国王披着隐身披风来到宴会，让王后的食物和饮品接连消失。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-12.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4, sentenceStart: 26, sentenceEnd: 31 }],
+          zh: [
+            { paragraphIndex: 12, paragraphEnd: 14 },
+            { paragraphIndex: 14, sentenceStart: 0, sentenceEnd: 3 }
+          ]
+        },
+        alt: {
+          en: "In the queen's chamber, the king removes the starry cloak and reveals himself calmly beside the tearful queen.",
+          zh: "王后的房间里，国王摘下星光披风，在含泪的王后身旁平静现身。"
+        },
+        caption: {
+          en: "The queen wonders whether her deliverer ever came, and he reveals that he has been beside her all along.",
+          zh: "王后疑惑救她的人是否到来，国王便现身说明自己一直就在她身边。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-13.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4, sentenceStart: 31, sentenceEnd: 33 }],
+          zh: [{ paragraphIndex: 14, sentenceStart: 3, sentenceEnd: 6 }]
+        },
+        alt: {
+          en: "The true king stands in the hall with a glowing sword as crowns, helmets, and masks tumble harmlessly onto cushions.",
+          zh: "真正的国王手持发光宝剑站在大厅里，王冠、头盔和面具安全地落在软垫上。"
+        },
+        caption: {
+          en: "The wedding is stopped, and the hall learns that the true king has returned.",
+          zh: "婚礼被中止，大厅里的人终于知道真正的国王已经归来。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_king_of_the_golden_mountain/scene-14.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4, sentenceStart: 33 }],
+          zh: [{ paragraphIndex: 14, sentenceStart: 6 }]
+        },
+        alt: {
+          en: "At sunrise, the king stands peacefully on the Golden Mountain terrace beside the folded cloak, sword, boots, and ring.",
+          zh: "日出时，国王平静站在金山露台上，身旁放着折好的披风、宝剑、靴子和戒指。"
+        },
+        caption: {
+          en: "After justice is settled in storybook symbols, the Golden Mountain is restored and the king rules there once more.",
+          zh: "童话式的公正落定后，金山王国恢复安宁，国王重新治理那里。"
+        }
+      }
+    ]
+  },
+  "grimm/the_raven": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 5 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 5 }]
+        },
+        alt: {
+          en: "A chibi queen opens the nursery window as the little princess changes gently into a cute raven.",
+          zh: "卡通王后打开育儿室窗户，小公主在柔和魔法中轻轻变成一只可爱的乌鸦。"
+        },
+        caption: {
+          en: "An impatient wish turns the little princess into a raven, and she flies from the palace into the forest.",
+          zh: "一句急躁的愿望让小公主变成乌鸦，她从王宫飞进了森林。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 5, sentenceEnd: 13 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 5, sentenceEnd: 17 }]
+        },
+        alt: {
+          en: "In a friendly dark forest, a traveler listens as the raven princess explains the cottage, tan heap, and three carriages.",
+          zh: "在友善的暗色森林里，旅人听乌鸦公主说明小屋、树皮堆和三辆马车的约定。"
+        },
+        caption: {
+          en: "The raven princess tells the traveler how to wait for her and warns him not to accept the old woman's food or drink.",
+          zh: "乌鸦公主告诉旅人如何等待她，并提醒他不要接受老妇人的吃喝。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 13, sentenceEnd: 23 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 17, sentenceEnd: 27 }]
+        },
+        alt: {
+          en: "The traveler sleeps on the tan-bark heap while the raven princess arrives sadly in a white-horse carriage.",
+          zh: "旅人在树皮堆上睡着了，乌鸦公主忧伤地乘着白马车来到花园。"
+        },
+        caption: {
+          en: "The old woman's sleepy drink overcomes him, and the first carriage arrives while he cannot wake.",
+          zh: "老妇人的睡意魔法让他沉沉睡去，第一辆马车到来时他却醒不过来。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 23 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 27 }]
+        },
+        alt: {
+          en: "Under moonlight, the sleeping traveler lies beside endless provisions, a gold ring, and a sealed letter as the black carriage leaves.",
+          zh: "月光下，熟睡的旅人身旁放着取之不尽的食物、金戒指和封好的信，黑马车渐渐离去。"
+        },
+        caption: {
+          en: "After three failed afternoons, the raven princess leaves him gifts, a ring, and a letter pointing to Stromberg.",
+          zh: "三次等待都失败后，乌鸦公主留下礼物、戒指和一封指向斯特朗堡的信。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1 }],
+          zh: [{ paragraphIndex: 1 }]
+        },
+        alt: {
+          en: "The traveler reads the letter beside magical provisions, then follows a forest path toward a tiny candlelit house and a huge gentle giant.",
+          zh: "旅人在魔法食物旁读信，又沿着森林小路走向一间烛光小屋和一个温和的巨人。"
+        },
+        caption: {
+          en: "He wakes too late, reads the letter, and wanders through the forest until he finds the giant's little house.",
+          zh: "他醒来后悔已晚，读完信便走进森林，最后找到了巨人的小屋。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 20 }],
+          zh: [{ paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 21 }]
+        },
+        alt: {
+          en: "Two friendly giant brothers and the traveler search oversized blank maps over a cozy table of endless food.",
+          zh: "两个友善的巨人兄弟和旅人围着取之不尽的食物，在巨大的空白地图上寻找路线。"
+        },
+        caption: {
+          en: "The traveler shares his magical food, and the giant brothers search map after map for the golden castle.",
+          zh: "旅人分享魔法食物，巨人兄弟便一张接一张地查看地图，寻找金宫。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 20, sentenceEnd: 26 }],
+          zh: [{ paragraphIndex: 2, sentenceStart: 21 }]
+        },
+        alt: {
+          en: "A gentle giant sets the traveler near a glass mountain where the golden castle and the princess's carriage shine above.",
+          zh: "温和的巨人把旅人送到玻璃山附近，金宫和公主的马车在山顶闪闪发亮。"
+        },
+        caption: {
+          en: "The giant carries him close to Stromberg, but the glass mountain is too slippery to climb, so he waits below.",
+          zh: "巨人把他带到斯特朗堡附近，可玻璃山太滑，他只好在山脚下等待。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 26, sentenceEnd: 36 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 13 }]
+        },
+        alt: {
+          en: "Three comic robbers argue outside the hut over a magic stick, invisibility mantle, and horse while the traveler steps in calmly.",
+          zh: "三个滑稽强盗在棚屋外争夺魔法棍、隐身斗篷和神马，旅人平静地走上前。"
+        },
+        caption: {
+          en: "After a year of waiting, the traveler finds three robbers quarreling over exactly the magic items he needs.",
+          zh: "等了一年后，旅人发现三个强盗正在争夺他正需要的三件魔法宝物。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-09.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 36, sentenceEnd: 39 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 13, sentenceEnd: 16 }]
+        },
+        alt: {
+          en: "Wearing the starry mantle, the traveler rides the magic horse up the glass mountain while the robbers spin in harmless slapstick dust.",
+          zh: "旅人披上星光斗篷骑着神马登上玻璃山，强盗们在无害的滑稽尘云里打转。"
+        },
+        caption: {
+          en: "He tests the items, becomes invisible, gives the robbers a comic comeuppance, and rides up the glass mountain.",
+          zh: "他试过宝物后隐身成功，给强盗们一个滑稽教训，骑马登上玻璃山。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-10.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 39, sentenceEnd: 44 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 16, sentenceEnd: 21 }]
+        },
+        alt: {
+          en: "In a simple golden hall, a translucent starry cloak drops the princess's ring into a golden cup.",
+          zh: "简洁的金色大厅里，半透明星光斗篷把公主的戒指投入金杯。"
+        },
+        caption: {
+          en: "Inside the castle, the invisible traveler opens the door and drops the ring into the princess's cup.",
+          zh: "旅人隐身进入城堡，用魔法棍开门，又把戒指投进公主的金杯。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-11.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 44, sentenceEnd: 45 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 21, sentenceEnd: 23 }]
+        },
+        alt: {
+          en: "Outside the golden castle, the traveler removes the mantle on the magic horse as the princess and attendants run to him joyfully.",
+          zh: "金宫外，旅人在神马背上摘下斗篷，公主和侍从们高兴地奔向他。"
+        },
+        caption: {
+          en: "The castle searches for him, and then everyone sees him outside with the mantle removed.",
+          zh: "大家在金宫里寻找他，最后终于在门外看见了摘下斗篷的旅人。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_raven/scene-12.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 45 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 23 }]
+        },
+        alt: {
+          en: "At sunrise by the golden castle gate, the traveler and freed princess hold hands as black feathers float away.",
+          zh: "日出时的金宫门前，旅人与获救的公主手牵手，黑色羽毛轻轻飘向天空。"
+        },
+        caption: {
+          en: "The princess is freed at last, and the golden castle prepares for a joyful wedding.",
+          zh: "公主终于获得自由，金宫也开始准备一场快乐的婚礼。"
+        }
+      }
+    ]
+  },
+  "grimm/the_peasants_wise_daughter": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_peasants_wise_daughter/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 6 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 10 }]
+        },
+        alt: {
+          en: "A poor chibi peasant and his clever daughter dig a little field and discover an empty golden mortar.",
+          zh: "贫穷的卡通农民和聪明女儿在小田里翻土，发现一个空的金臼。"
+        },
+        caption: {
+          en: "The king gives the poor family a field, and while digging it they find a golden mortar without a pestle.",
+          zh: "国王给了贫穷父女一块地，他们翻地时发现了一个没有杵的金臼。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_peasants_wise_daughter/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 6, sentenceEnd: 20 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 10 }]
+        },
+        alt: {
+          en: "The peasant offers the golden mortar to the king while a gentle side scene shows him wishing he had listened to his daughter.",
+          zh: "农民把金臼献给国王，旁边温和地呈现他后悔没有听女儿劝告的场景。"
+        },
+        caption: {
+          en: "The father brings the mortar to the king, who demands the missing pestle and learns that the daughter foresaw the trouble.",
+          zh: "父亲把金臼送给国王，国王又要他找来金杵，才知道女儿早已预见麻烦。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_peasants_wise_daughter/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 20 }],
+          zh: [{ paragraphIndex: 1 }]
+        },
+        alt: {
+          en: "The wise daughter arrives before the king wrapped modestly in a fishing net while a donkey gently drags her along the ruts.",
+          zh: "聪明女儿全身裹着鱼网来到国王面前，一头友好的驴子沿着车辙轻轻拖着她。"
+        },
+        caption: {
+          en: "She solves the king's riddle by arriving neither clothed nor naked, neither riding nor walking, and neither on nor off the road.",
+          zh: "她用鱼网和驴子巧妙破解了国王的谜题，既不穿衣也不赤身，既不骑也不走。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_peasants_wise_daughter/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 5 }],
+          zh: [{ paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 8 }]
+        },
+        alt: {
+          en: "Outside the palace parade, two peasants argue comically over a newborn foal lying safely between calm oxen.",
+          zh: "王宫检阅队伍旁，两个农民围着卧在温顺牛中间的小马驹滑稽争执。"
+        },
+        caption: {
+          en: "A foal lies between the oxen, and the king's mistaken verdict gives it to the wrong peasant.",
+          zh: "小马驹卧在两头牛之间，国王误判把它给了不该得到它的人。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_peasants_wise_daughter/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 5 }],
+          zh: [{ paragraphIndex: 2, sentenceStart: 8 }]
+        },
+        alt: {
+          en: "The wronged peasant casts an empty fishing net on a dry palace road while the king and messenger stare in surprise.",
+          zh: "受冤的农民在干燥的王宫道路上撒开空鱼网，国王和传令兵惊讶地看着。"
+        },
+        caption: {
+          en: "The queen's clever dry-road fishing trick shows the king how impossible the ox-and-foal verdict was.",
+          zh: "王后的干地打鱼妙计，让国王明白牛生小马驹的判决同样荒唐。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_peasants_wise_daughter/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 5 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 8 }]
+        },
+        alt: {
+          en: "In a simple palace room, the wise queen offers a glowing farewell sleep-magic cup as the stern king points toward her cottage.",
+          zh: "朴素的王宫房间里，聪明王后端起发光的告别安睡茶，国王指向远处小屋。"
+        },
+        caption: {
+          en: "The king sends the queen away but allows her to take the dearest thing, so she prepares a clever farewell cup.",
+          zh: "国王让王后离开，却准她带走最心爱的东西，于是她准备了巧妙的告别茶。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_peasants_wise_daughter/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 5, sentenceEnd: 9 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 8, sentenceEnd: 13 }]
+        },
+        alt: {
+          en: "Servants gently carry the sleeping king wrapped in white linen from a carriage to the queen's little cottage.",
+          zh: "侍从们把裹在白麻布里的熟睡国王轻轻从马车抬到王后的小屋。"
+        },
+        caption: {
+          en: "The queen safely brings the sleeping king to her humble cottage and lets him rest in her own little bed.",
+          zh: "王后平安地把熟睡的国王带回简朴小屋，让他躺在自己的小床上休息。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_peasants_wise_daughter/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 9 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 13 }]
+        },
+        alt: {
+          en: "Morning in the little cottage, the king wakes in the small bed while the wise queen explains with a gentle smile.",
+          zh: "清晨的小屋里，国王在小床上醒来，聪明王后温柔微笑着解释一切。"
+        },
+        caption: {
+          en: "She explains that he is dearest to her, and the moved king reconciles with her and returns to the palace.",
+          zh: "她说明国王就是自己最珍贵的人，感动的国王与她和好并一同回宫。"
+        }
+      }
+    ]
+  },
+  "grimm/old_hildebrand": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/old_hildebrand/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0 }],
+          zh: [{ paragraphIndex: 0 }]
+        },
+        alt: {
+          en: "A chibi village parson whispers a sneaky plan to a modest peasant wife beside a tidy cottage bed.",
+          zh: "卡通村牧师在整洁的农舍床边悄悄对端坐的农妇说出一个狡猾计划。"
+        },
+        caption: {
+          en: "The parson invents a silly scheme so he and the peasant wife can trick old Hildebrand.",
+          zh: "牧师想出一个滑稽诡计，打算和农妇一起骗过老希尔德布朗。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/old_hildebrand/scene-02.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 1 },
+            { paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 1 }
+          ],
+          zh: [
+            { paragraphIndex: 1 },
+            { paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 1 }
+          ]
+        },
+        alt: {
+          en: "Old Hildebrand worries beside his wife, who theatrically pretends to be sick under a green blanket.",
+          zh: "老希尔德布朗担心地站在床边，农妇盖着绿毯子夸张地假装生病。"
+        },
+        caption: {
+          en: "The wife pretends to be ill, and Hildebrand kindly goes to hear the Sunday sermon for her.",
+          zh: "农妇假装生病，善良的希尔德布朗便替她去仔细听礼拜天的布道。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/old_hildebrand/scene-03.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 2, sentenceStart: 1 },
+            { paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 1 }
+          ],
+          zh: [{ paragraphIndex: 2, sentenceStart: 1, sentenceEnd: 4 }]
+        },
+        alt: {
+          en: "Inside a tiny village church, the parson points to a cloth sack, copper coin, and laurel leaves as Hildebrand listens hopefully.",
+          zh: "小村教堂里，牧师指着布袋、铜板和桂树叶，希尔德布朗满怀希望地听着。"
+        },
+        caption: {
+          en: "The fake cure sends a hopeful pilgrim toward the far hill with a sack, a coin, and laurel leaves.",
+          zh: "假治病办法让满怀希望的农夫拿着口袋和铜板，准备去远山取桂树叶。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/old_hildebrand/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 1 }],
+          zh: [{ paragraphIndex: 2, sentenceStart: 4 }]
+        },
+        alt: {
+          en: "Old Hildebrand happily hurries down the road with his sack and coin while his lively wife peeks from the cottage door.",
+          zh: "老希尔德布朗拿着布袋和铜板高兴上路，精神起来的农妇从门口探头张望。"
+        },
+        caption: {
+          en: "Hildebrand sets off at once, and the supposedly sick wife suddenly becomes lively again.",
+          zh: "希尔德布朗立刻出发，而本该生病的农妇忽然又活蹦乱跳起来。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/old_hildebrand/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4, paragraphEnd: 8 }],
+          zh: [
+            { paragraphIndex: 3 },
+            { paragraphIndex: 4 }
+          ]
+        },
+        alt: {
+          en: "On a sunny village road, the egg merchant friend warns Hildebrand while the old peasant peeks from a huge basket of eggs.",
+          zh: "阳光下的乡间路上，鸡蛋贩朋友提醒希尔德布朗，老农夫从巨大的鸡蛋筐里探出头。"
+        },
+        caption: {
+          en: "The egg merchant understands the trick and carries Hildebrand home hidden inside the basket.",
+          zh: "鸡蛋贩看穿了诡计，便让希尔德布朗藏进筐里，把他背回家。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/old_hildebrand/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 8, paragraphEnd: 11 }],
+          zh: [
+            { paragraphIndex: 5 },
+            { paragraphIndex: 6 },
+            { paragraphIndex: 7 }
+          ]
+        },
+        alt: {
+          en: "A warm cottage party with pancakes and a fiddle hides Hildebrand in the egg basket by the stove.",
+          zh: "温暖农舍里摆着薄饼和提琴，希尔德布朗藏在火炉旁的鸡蛋筐中。"
+        },
+        caption: {
+          en: "The merry supper begins, with pancakes on the table and the basket quietly waiting by the stove.",
+          zh: "热闹晚餐开始了，桌上有薄饼，鸡蛋筐安静地放在火炉旁。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/old_hildebrand/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 11, paragraphEnd: 27 }],
+          zh: [{ paragraphIndex: 8, paragraphEnd: 24 }]
+        },
+        alt: {
+          en: "Hildebrand pops out of the egg basket in comic surprise while the parson runs through the open cottage door.",
+          zh: "希尔德布朗从鸡蛋筐里滑稽地冒出来，牧师慌忙跑向敞开的农舍门。"
+        },
+        caption: {
+          en: "The song reveals Hildebrand in the basket, and the parson is chased out in harmless slapstick.",
+          zh: "唱歌揭穿了筐里的希尔德布朗，牧师在无伤害的滑稽追赶中逃出门外。"
+        }
+      }
+    ]
+  },
+  "grimm/the_three_little_birds": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 9 }],
+          zh: [{ paragraphIndex: 0 }]
+        },
+        alt: {
+          en: "Three chibi cowherd girls watch the small king and two ministers ride past on Keuterberg.",
+          zh: "三个卡通牧牛少女在科特堡山上看着小国王和两位大臣骑马经过。"
+        },
+        caption: {
+          en: "The king hears the girls on the mountain, and soon the three sisters are married.",
+          zh: "国王听见山上少女们的话，不久三姐妹各自成婚。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-02.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 0, sentenceStart: 9 },
+            { paragraphIndex: 1, paragraphEnd: 5 },
+            { paragraphIndex: 5, sentenceStart: 0, sentenceEnd: 4 }
+          ],
+          zh: [
+            { paragraphIndex: 1 },
+            { paragraphIndex: 2, paragraphEnd: 6 },
+            { paragraphIndex: 6, sentenceStart: 0, sentenceEnd: 5 }
+          ]
+        },
+        alt: {
+          en: "A star-marked baby boy floats safely in a cradle among lilies as a fisherman rescues him and a little bird flies above.",
+          zh: "带着红星标记的男婴躺在百合花间的摇篮里，渔夫正把他安全救起，小鸟在上方飞翔。"
+        },
+        caption: {
+          en: "The first child is set afloat, but the little bird sings and the fisherman rescues him.",
+          zh: "第一个孩子被放到河上，小鸟唱起歌，渔夫把他救了起来。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-03.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 5, sentenceStart: 4 },
+            { paragraphIndex: 6, paragraphEnd: 11 }
+          ],
+          zh: [
+            { paragraphIndex: 6, sentenceStart: 5 },
+            { paragraphIndex: 7, paragraphEnd: 12 }
+          ]
+        },
+        alt: {
+          en: "The fisherman brings a second cradle from the river while his wife hugs the older rescued boy near their cottage.",
+          zh: "渔夫从河边抱回第二个摇篮，渔夫妻子在小屋旁抱着已经长大的哥哥。"
+        },
+        caption: {
+          en: "A second boy is saved in the same way and grows up in the fisherman's warm home.",
+          zh: "第二个男孩也同样获救，在渔夫温暖的家中长大。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 11, paragraphEnd: 17 }],
+          zh: [{ paragraphIndex: 12, paragraphEnd: 18 }]
+        },
+        alt: {
+          en: "A baby girl in a flower cradle drifts safely on the river while the queen sits sadly in a gentle tower room.",
+          zh: "小女婴坐在花环摇篮里安全漂在河上，王后在温和的塔楼房间里伤心等待。"
+        },
+        caption: {
+          en: "The little girl is protected by the bird too, but the deceived king shuts the queen away.",
+          zh: "小女孩也受到小鸟保护，但被欺骗的国王把王后关了起来。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-05.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 17 },
+            { paragraphIndex: 18, sentenceStart: 0, sentenceEnd: 5 }
+          ],
+          zh: [
+            { paragraphIndex: 18 },
+            { paragraphIndex: 19, sentenceStart: 0, sentenceEnd: 6 }
+          ]
+        },
+        alt: {
+          en: "The eldest boy hears the truth from the old fisherman and prepares to follow the road toward his real father.",
+          zh: "老渔夫告诉老大真相，男孩背起小包袱准备上路寻找亲生父亲。"
+        },
+        caption: {
+          en: "Called a foundling by other boys, the eldest child learns where he came from and begins his search.",
+          zh: "老大被别人叫作捡来的孩子，于是知道了自己的来历并踏上寻父之路。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-06.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 18, sentenceStart: 5 },
+            { paragraphIndex: 19, paragraphEnd: 24 }
+          ],
+          zh: [{ paragraphIndex: 20, paragraphEnd: 24 }]
+        },
+        alt: {
+          en: "A kind old woman carries the eldest boy across the great water while her fishing rod waits on the riverbank.",
+          zh: "善良的老太太背着老大过大河，她的钓竿静静放在河岸边。"
+        },
+        caption: {
+          en: "The old woman helps him cross the water, but his long search still does not find his father.",
+          zh: "老太太帮助他过河，可他走了很久仍然没有找到父亲。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-07.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 24 },
+            { paragraphIndex: 25 },
+            { paragraphIndex: 26, sentenceStart: 0, sentenceEnd: 6 }
+          ],
+          zh: [
+            { paragraphIndex: 24 },
+            { paragraphIndex: 25 },
+            { paragraphIndex: 26, sentenceStart: 0, sentenceEnd: 10 }
+          ]
+        },
+        alt: {
+          en: "The sister politely greets the old woman at the river and receives a glowing wand for the castle quest.",
+          zh: "妹妹在河边礼貌问候老太太，并接过一根发光魔杖去完成城堡任务。"
+        },
+        caption: {
+          en: "After both brothers vanish on their searches, the sister earns the old woman's help and instructions.",
+          zh: "两个哥哥相继离家后，妹妹凭善意得到老太太的帮助和指引。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 26, sentenceStart: 6, sentenceEnd: 7 }],
+          zh: [{ paragraphIndex: 26, sentenceStart: 10, sentenceEnd: 11 }]
+        },
+        alt: {
+          en: "The sister passes a calm black dog and reaches the simple fountain tree with the bird cage and glass of water.",
+          zh: "妹妹安静走过温顺的黑狗，来到挂着鸟笼、摆着清水杯的井边树下。"
+        },
+        caption: {
+          en: "She completes the castle test, taking the caged bird and the fountain water exactly as instructed.",
+          zh: "她照着指引完成城堡考验，取下鸟笼，也带走井中的清水。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-09.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 26, sentenceStart: 7 }],
+          zh: [{ paragraphIndex: 26, sentenceStart: 11 }]
+        },
+        alt: {
+          en: "The sister reunites with her two brothers as a gentle wand sparkle turns the black dog into a friendly prince.",
+          zh: "妹妹与两个哥哥重逢，魔杖光芒把黑狗温柔地变成友好的王子。"
+        },
+        caption: {
+          en: "The siblings find each other, free the prince, return across the water, and bring the bird home.",
+          zh: "兄妹三人重逢，救出王子，渡水回家，并把小鸟带回渔夫家。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-10.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 27, paragraphEnd: 33 }],
+          zh: [{ paragraphIndex: 27, paragraphEnd: 32 }]
+        },
+        alt: {
+          en: "The second son plays a flute in the forest as the small king approaches and asks who he belongs to.",
+          zh: "第二个儿子在森林里吹笛子，小国王走近询问他是谁家的孩子。"
+        },
+        caption: {
+          en: "The king hears the youth's flute, questions him, and follows him toward the fisherman's home.",
+          zh: "国王听见青年的笛声，询问他的来历，并跟着他去渔夫家。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-11.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 33, paragraphEnd: 42 }],
+          zh: [{ paragraphIndex: 32, paragraphEnd: 41 }]
+        },
+        alt: {
+          en: "In the fisherman's cottage, the caged little bird sings while the king and three children listen in astonishment.",
+          zh: "渔夫小屋里，笼中的小鸟唱出真相，国王和三个孩子惊讶地听着。"
+        },
+        caption: {
+          en: "The bird reveals that the three rescued children are truly the king's own children.",
+          zh: "小鸟唱出真相：这三个被救起的孩子正是国王自己的儿女。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_three_little_birds/scene-12.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 42 }],
+          zh: [{ paragraphIndex: 41 }]
+        },
+        alt: {
+          en: "The queen drinks fountain water and smiles as the king, three children, and friendly prince reunite in a simple castle room.",
+          zh: "王后喝下井水恢复笑容，国王、三个孩子和友好的王子在朴素宫室里团圆。"
+        },
+        caption: {
+          en: "The queen is healed, the family is restored, and justice stays offscreen as a sealed royal scroll.",
+          zh: "王后恢复健康，一家人终于团圆，裁决只以封好的王室卷轴表示。"
+        }
+      }
+    ]
+  },
+  "grimm/the_water_of_life": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 10 }],
+          zh: [{ paragraphIndex: 0 }]
+        },
+        alt: {
+          en: "A sick old king rests while three chibi princes meet a wise old man in the palace garden.",
+          zh: "生病的老国王休息着，三个卡通王子在王宫花园里遇见一位智慧老人。"
+        },
+        caption: {
+          en: "The old man tells the worried princes about the hard-to-find water of life.",
+          zh: "老人告诉忧心的王子们，只有难寻的生命之水才能救国王。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 10 }],
+          zh: [
+            { paragraphIndex: 1 },
+            { paragraphIndex: 2 }
+          ]
+        },
+        alt: {
+          en: "The two proud older princes ride past the dwarf and become stuck in harmless magical mountain corridors.",
+          zh: "两个骄傲的哥哥骑马越过小矮人，结果被困在无伤害的魔法山道里。"
+        },
+        caption: {
+          en: "Their rudeness traps them between the mountains, like a fairy-tale puzzle.",
+          zh: "他们的傲慢让自己被山间魔法困住，像落进童话谜题一样。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 9 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 12 }]
+        },
+        alt: {
+          en: "The polite youngest prince receives an iron wand and two loaves from the smiling dwarf on the mountain road.",
+          zh: "有礼貌的小王子在山路上从微笑的小矮人手中接过铁杖和两块面包。"
+        },
+        caption: {
+          en: "Because he is respectful, the dwarf tells him how to reach the enchanted castle.",
+          zh: "因为他谦和有礼，小矮人告诉他怎样进入被施魔法的城堡。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 9, sentenceEnd: 12 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 12 }]
+        },
+        alt: {
+          en: "The prince opens the iron castle door and feeds two round friendly lions before entering the treasure hall.",
+          zh: "王子打开铁城门，把面包喂给两头圆滚滚的友好狮子，然后进入宝物大厅。"
+        },
+        caption: {
+          en: "The wand opens the door, the bread calms the lions, and the prince finds the sword and loaf.",
+          zh: "铁杖打开城门，面包安抚狮子，王子找到了宝剑和面包。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 12, sentenceEnd: 13 }],
+          zh: [{ paragraphIndex: 4, sentenceStart: 0, sentenceEnd: 4 }]
+        },
+        alt: {
+          en: "The rescued princess welcomes the prince and points toward the glowing spring in the castle garden.",
+          zh: "获救的公主欢迎王子，并指向城堡花园中发光的生命之泉。"
+        },
+        caption: {
+          en: "The princess is freed and promises to wait one year for the prince's return.",
+          zh: "公主解除魔咒，并约定一年后等待王子归来。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 13, sentenceEnd: 19 }],
+          zh: [{ paragraphIndex: 4, sentenceStart: 4 }]
+        },
+        alt: {
+          en: "The prince rushes from the fountain with a cup of life water as the iron door snaps off only his boot heel.",
+          zh: "王子端着生命之水冲出泉边，铁门落下时只夹掉了他的鞋后跟。"
+        },
+        caption: {
+          en: "He wakes just in time, fills the cup, and escapes the door with only a harmless close call.",
+          zh: "他及时醒来取到清水，在铁门落下前逃出，只经历了一次无伤的小惊险。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 19, sentenceEnd: 26 }],
+          zh: [{ paragraphIndex: 5 }]
+        },
+        alt: {
+          en: "The dwarf points to the freed older brothers while warning the youngest prince on the mountain road.",
+          zh: "小矮人在山路上指向被释放的两个哥哥，同时提醒小王子要小心。"
+        },
+        caption: {
+          en: "The youngest prince asks mercy for his brothers, even after the dwarf warns him about them.",
+          zh: "即使小矮人提醒他要提防哥哥，小王子仍为他们求情。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 26, sentenceEnd: 30 }],
+          zh: [{ paragraphIndex: 6 }]
+        },
+        alt: {
+          en: "The youngest prince shares the endless bread and lowers battle banners to help three troubled kingdoms become peaceful.",
+          zh: "小王子分享吃不完的面包，让战旗放下，帮助三个陷入困境的王国恢复和平。"
+        },
+        caption: {
+          en: "With the bread and sword, he feeds hungry people and restores peace across three kingdoms.",
+          zh: "凭着面包和宝剑，他让饥饿的人们吃饱，也让三个王国重获和平。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-09.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 30 }],
+          zh: [
+            { paragraphIndex: 7 },
+            { paragraphIndex: 8 },
+            { paragraphIndex: 9 }
+          ]
+        },
+        alt: {
+          en: "On a moonlit ship the older brothers swap the life water, then falsely offer the true cup to the king.",
+          zh: "月夜船上，两个哥哥偷换生命之水，回宫后又假装把真正的水献给国王。"
+        },
+        caption: {
+          en: "The brothers steal the cure, take the credit, and frighten the youngest prince into silence.",
+          zh: "哥哥们偷走救命的水、抢走功劳，还威胁小王子保持沉默。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-10.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 10 }],
+          zh: [{ paragraphIndex: 10 }]
+        },
+        alt: {
+          en: "In a sunny forest, the sorrowful huntsman exchanges clothes with the youngest prince so he can escape safely.",
+          zh: "阳光森林里，忧伤的猎人与小王子交换衣服，让他平安逃走。"
+        },
+        caption: {
+          en: "The huntsman cannot harm the prince, so he helps him vanish into the forest instead.",
+          zh: "猎人不忍伤害王子，便帮他换上旧衣，安全离开森林。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-11.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 10 }],
+          zh: [{ paragraphIndex: 11 }]
+        },
+        alt: {
+          en: "Three treasure wagons arrive at the palace while the huntsman tells the relieved king that the prince is alive.",
+          zh: "三辆宝车来到王宫，猎人告诉松了一口气的国王，小王子仍然活着。"
+        },
+        caption: {
+          en: "Gifts from grateful kingdoms prove the prince's goodness, and the king calls him home.",
+          zh: "三个王国送来的礼物证明了王子的善良，国王立刻传令让他回家。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-12.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 5 }],
+          zh: [
+            { paragraphIndex: 12 },
+            { paragraphIndex: 13 }
+          ]
+        },
+        alt: {
+          en: "The princess watches as the two older princes ride beside the shining golden road and are turned away.",
+          zh: "公主看着两个哥哥骑在闪亮金路两旁，随后被城门侍从请走。"
+        },
+        caption: {
+          en: "The false rescuers avoid the golden road, so the palace knows they are not the right ones.",
+          zh: "冒名者不敢踏上金路，因此王宫知道他们并不是真正的救命人。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-13.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 5, sentenceEnd: 9 }],
+          zh: [{ paragraphIndex: 14, sentenceStart: 0, sentenceEnd: 5 }]
+        },
+        alt: {
+          en: "The youngest prince rides straight along the golden road to the open gate where the princess welcomes him.",
+          zh: "小王子径直骑上金路，来到敞开的宫门前，公主高兴地迎接他。"
+        },
+        caption: {
+          en: "Thinking only of the princess, he rides the true path and is welcomed as her deliverer.",
+          zh: "他心里只想着公主，便沿着真正的道路前进，被认作救命恩人。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_water_of_life/scene-14.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 9 }],
+          zh: [{ paragraphIndex: 14, sentenceStart: 5 }]
+        },
+        alt: {
+          en: "The old king embraces the youngest prince while the two older brothers sail away on a tiny distant ship.",
+          zh: "老国王拥抱小王子，远处的小船载着两个哥哥渐渐驶离。"
+        },
+        caption: {
+          en: "Father and son reconcile, the truth is known, and the older brothers disappear across the sea.",
+          zh: "父子终于和解，真相大白，两个哥哥从海上远远离去。"
+        }
+      }
+    ]
+  },
+  "grimm/doctor_know-all": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/doctor_know-all/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 8 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 8 }]
+        },
+        alt: {
+          en: "Peasant Crabb sells wood to a doctor and receives a rooster book, new clothes, and a blank sign.",
+          zh: "农夫螃蟹把木头卖给大夫，并得到公鸡书、新衣服和一块空白招牌。"
+        },
+        caption: {
+          en: "Crabb sees the doctor's fine life and decides to become Doctor Know-all himself.",
+          zh: "螃蟹羡慕大夫的生活，便照着指点装扮成万事通大夫。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/doctor_know-all/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 8, sentenceEnd: 17 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 8, sentenceEnd: 17 }]
+        },
+        alt: {
+          en: "A rich lord's carriage takes Doctor Know-all and Grethe from the village to the castle feast.",
+          zh: "富有老爷的马车把万事通大夫和革里特从村里接到城堡宴席。"
+        },
+        caption: {
+          en: "When money is stolen, the lord sends for Doctor Know-all and welcomes both Crabb and Grethe.",
+          zh: "钱财被偷后，老爷请来万事通大夫，也让螃蟹和革里特一起入席。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/doctor_know-all/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 17, sentenceEnd: 23 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 17, sentenceEnd: 25 }]
+        },
+        alt: {
+          en: "At the feast, Crabb counts the first three dishes while three guilty servants panic behind the table.",
+          zh: "宴席上，螃蟹数前三道菜，三个心虚仆人在桌后慌了神。"
+        },
+        caption: {
+          en: "Crabb only means the dishes, but the servants think he is naming the thieves.",
+          zh: "螃蟹只是数菜，仆人们却误以为他在点出小偷。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/doctor_know-all/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 23 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 25 }]
+        },
+        alt: {
+          en: "The covered dish reveals a red crab, making Crabb startle while the lord thinks he has guessed correctly.",
+          zh: "盖盘下露出红螃蟹，螃蟹本人吓了一跳，老爷却以为他猜中了。"
+        },
+        caption: {
+          en: "The crab dish makes the lord believe Doctor Know-all truly knows where the money is.",
+          zh: "螃蟹菜让老爷相信万事通大夫真的知道钱在哪里。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/doctor_know-all/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 4 }],
+          zh: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 4 }]
+        },
+        alt: {
+          en: "Four worried servants confess beside a hidden money chest while Crabb tries to look wise.",
+          zh: "四个担心的仆人在藏钱箱旁坦白，螃蟹努力装出聪明样子。"
+        },
+        caption: {
+          en: "The servants secretly show Crabb where the money is hidden, and he returns with his rooster book.",
+          zh: "仆人们悄悄告诉螃蟹钱藏在哪里，他便带着公鸡书回到宴厅。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/doctor_know-all/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 4 }],
+          zh: [{ paragraphIndex: 1, sentenceStart: 4 }]
+        },
+        alt: {
+          en: "A fifth servant pops from the unlit stove while Doctor Know-all holds the rooster book and the recovered money chest sits nearby.",
+          zh: "第五个仆人从未点火的炉子里跳出，万事通大夫拿着公鸡书，找回的钱箱就在旁边。"
+        },
+        caption: {
+          en: "One more lucky mistake makes everyone believe Doctor Know-all truly knows everything.",
+          zh: "又一次幸运误会让大家都相信万事通大夫真的无所不知。"
+        }
+      }
+    ]
+  },
+  "grimm/the_spirit_in_the_bottle": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_spirit_in_the_bottle/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 11 }],
+          zh: [{ paragraphIndex: 0, paragraphEnd: 3 }]
+        },
+        alt: {
+          en: "A poor woodcutter gives his chibi son saved coins for school inside their humble cottage.",
+          zh: "贫穷樵夫在简陋小屋里把攒下的学费交给大头卡通儿子。"
+        },
+        caption: {
+          en: "The father spends his hard-earned savings on his son's education, and the son returns home when the money is gone.",
+          zh: "父亲把辛苦攒下的钱都用来供儿子读书，钱用完后，儿子带着安慰和希望回到家中。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_spirit_in_the_bottle/scene-02.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 0, sentenceStart: 11 },
+            { paragraphIndex: 1 }
+          ],
+          zh: [{ paragraphIndex: 3, paragraphEnd: 8 }]
+        },
+        alt: {
+          en: "The woodcutter rests with bread while his cheerful student son points toward birds' nests in the forest.",
+          zh: "樵夫带着面包歇息，兴高采烈的学生儿子指向林中鸟窝。"
+        },
+        caption: {
+          en: "Father and son borrow an ax, work together in the woods, and the cheerful student wanders off at noon.",
+          zh: "父子俩借来斧子进森林干活，午饭时，儿子兴冲冲地想去寻找鸟窝。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_spirit_in_the_bottle/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 15 }],
+          zh: [
+            { paragraphIndex: 8, paragraphEnd: 11 },
+            { paragraphIndex: 11, sentenceStart: 0, sentenceEnd: 5 }
+          ]
+        },
+        alt: {
+          en: "The student kneels under a giant oak and lifts a glass bottle with a tiny frog-shaped spirit inside.",
+          zh: "学生跪在巨大橡树根旁，举起一只装着青蛙形小精灵的玻璃瓶。"
+        },
+        caption: {
+          en: "A muffled voice leads him to a bottle hidden among the oak roots, where a tiny spirit begs to be released.",
+          zh: "树根下传来闷闷的呼喊，他挖出玻璃瓶，看见里面的小精灵急着求他放出来。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_spirit_in_the_bottle/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 15 }],
+          zh: [
+            { paragraphIndex: 11, sentenceStart: 5 },
+            { paragraphIndex: 12, paragraphEnd: 19 }
+          ]
+        },
+        alt: {
+          en: "A huge blue-green spirit looms beside the oak while the clever student points calmly back to the bottle.",
+          zh: "巨大的蓝绿色精灵站在橡树旁，聪明的学生镇定地指向玻璃瓶。"
+        },
+        caption: {
+          en: "The spirit grows enormous, but the student tricks it into proving it can fit inside the bottle again.",
+          zh: "精灵越变越大，学生却冷静地让它证明自己能再钻回瓶中，并机灵地把瓶塞塞上。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_spirit_in_the_bottle/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 13 }],
+          zh: [{ paragraphIndex: 19, paragraphEnd: 24 }]
+        },
+        alt: {
+          en: "The friendly bottle spirit offers the student a glowing magic bandage beside the open bottle.",
+          zh: "友好的瓶中精灵在打开的玻璃瓶旁，把发光的魔法膏布递给学生。"
+        },
+        caption: {
+          en: "After promising not to harm him, the spirit rewards the student with a bandage that heals wounds and turns iron into silver.",
+          zh: "精灵承诺不再伤害他，并送给他一块神奇膏布，一头能疗伤，另一头能把钢铁变成银子。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_spirit_in_the_bottle/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 13 }],
+          zh: [{ paragraphIndex: 24, paragraphEnd: 26 }]
+        },
+        alt: {
+          en: "The student touches a tiny bark scratch with the magic bandage while the spirit watches gratefully.",
+          zh: "学生用魔法膏布轻触树皮上的小划痕，精灵在旁边感激地看着。"
+        },
+        caption: {
+          en: "He tests the gift on a tree, sees the bark heal at once, and parts from the spirit in peace.",
+          zh: "他先在树皮上试验礼物，划痕立刻愈合，随后他和精灵互相道谢告别。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_spirit_in_the_bottle/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4 }],
+          zh: [{ paragraphIndex: 26, paragraphEnd: 34 }]
+        },
+        alt: {
+          en: "The shocked woodcutter raises his hands beside a bent silver ax while the student smiles sheepishly.",
+          zh: "樵夫惊讶地举起双手，弯掉的银斧头放在树桩上，学生尴尬地笑着。"
+        },
+        caption: {
+          en: "Trying to make up for lost time, the student rubs the ax with the bandage and accidentally bends its new silver edge.",
+          zh: "学生想赶上进度，却把斧头擦成了银子，柔软的斧刃一下子卷了口。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_spirit_in_the_bottle/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5, sentenceStart: 0, sentenceEnd: 15 }],
+          zh: [{ paragraphIndex: 34, paragraphEnd: 38 }]
+        },
+        alt: {
+          en: "A goldsmith weighs the bent silver ax on a balance scale while the student waits in the shop.",
+          zh: "金匠在店里用天平称量弯掉的银斧头，学生在柜台旁等待。"
+        },
+        caption: {
+          en: "Back home, the damaged ax is taken to a goldsmith, who discovers that it is worth four hundred talers.",
+          zh: "回家后，坏斧头被拿到金店称量，金匠发现它竟值四百个银币。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_spirit_in_the_bottle/scene-09.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5, sentenceStart: 15 }],
+          zh: [{ paragraphIndex: 38, paragraphEnd: 44 }]
+        },
+        alt: {
+          en: "The student repays the neighbor, comforts his father with coins, and walks toward university with books.",
+          zh: "学生加倍赔偿邻居，又拿钱安慰父亲，然后抱着书朝大学走去。"
+        },
+        caption: {
+          en: "The student repays the ax, supports his father, returns to university, and becomes a famous doctor with the magic bandage.",
+          zh: "学生加倍赔了斧子，让父亲安心生活，自己重返大学，后来凭着魔法膏布成了闻名的医生。"
+        }
+      }
+    ]
+  },
+  "grimm/the_devils_sooty_brother": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_devils_sooty_brother/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 8 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 9 }]
+        },
+        alt: {
+          en: "Hungry Hans meets a tiny red devil-like employer on a bright forest path.",
+          zh: "饥饿的汉斯在明亮森林小路上遇见一个红色小魔鬼雇主。"
+        },
+        caption: {
+          en: "With nowhere else to go, Hans agrees to serve the little devil for seven years.",
+          zh: "无路可走的汉斯遇见小魔鬼，答应替他服务七年。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_devils_sooty_brother/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 8, sentenceEnd: 14 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 9, sentenceEnd: 14 }]
+        },
+        alt: {
+          en: "Hans cheerfully sweeps a warm magical underground kitchen beside three covered kettles.",
+          zh: "汉斯在温暖的地下魔法厨房里扫地，旁边摆着三口盖好的大锅。"
+        },
+        caption: {
+          en: "His work is to tend the kettles, keep the place clean, and sweep everything behind the doors.",
+          zh: "他的工作是烧旺锅底的火、收拾屋子，并把垃圾扫到门后。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_devils_sooty_brother/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 14, sentenceEnd: 26 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 14, sentenceEnd: 27 }]
+        },
+        alt: {
+          en: "Hans peeks under three kettle lids and sees grumpy comic officer faces in the steam.",
+          zh: "汉斯偷看三口锅，蒸汽里浮现出几个气鼓鼓的军官脸。"
+        },
+        caption: {
+          en: "Curiosity wins, and Hans peeks into the kettles, finding his old officers in a harmless comic vision.",
+          zh: "好奇心占了上风，汉斯偷看锅里，发现从前的上司变成了滑稽的蒸汽脸。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_devils_sooty_brother/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 26 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 27 }]
+        },
+        alt: {
+          en: "After seven years, shaggy soot-smudged Hans receives a sack of sweepings from the little devil.",
+          zh: "七年后，满身灰尘、头发蓬乱的汉斯从小魔鬼手中接过一袋垃圾。"
+        },
+        caption: {
+          en: "When his term is over, the devil gives Hans a knapsack of sweepings and sends him back unchanged.",
+          zh: "服役期满，小魔鬼把一袋垃圾当作报酬交给汉斯，并让他照原样回去。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_devils_sooty_brother/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 8 }],
+          zh: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 11 }]
+        },
+        alt: {
+          en: "Hans opens his knapsack of gold outside an inn while the nervous landlord peeks from the doorway.",
+          zh: "汉斯在旅店门口打开装满金子的背袋，紧张的店主从门后探出头。"
+        },
+        caption: {
+          en: "The sweepings turn to gold, and even the frightened landlord opens the door when Hans shows the treasure.",
+          zh: "垃圾变成了金子，害怕的店主看见财宝后也亲自打开了门。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_devils_sooty_brother/scene-06.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 1, sentenceStart: 8 },
+            { paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 3 }
+          ],
+          zh: [{ paragraphIndex: 1, sentenceStart: 11, sentenceEnd: 17 }]
+        },
+        alt: {
+          en: "The little devil kindly washes and combs Hans in the warm underground kitchen beside a refilled sack.",
+          zh: "小魔鬼在温暖的地下厨房里给汉斯洗脸梳头，旁边放着重新装满的背袋。"
+        },
+        caption: {
+          en: "After the landlord steals the gold, Hans returns below, is cleaned up, and receives the full knapsack again.",
+          zh: "店主偷走金子后，汉斯回去诉苦，小魔鬼准备帮他重新拿回背袋。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_devils_sooty_brother/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 3 }],
+          zh: [{ paragraphIndex: 1, sentenceStart: 17 }]
+        },
+        alt: {
+          en: "Clean Hans calmly confronts the guilty landlord, who returns gold pouches across the inn counter.",
+          zh: "整理干净的汉斯在柜台前镇定地面对店主，店主把金袋还给他。"
+        },
+        caption: {
+          en: "Hans warns the landlord, and the frightened man returns the stolen gold with extra.",
+          zh: "汉斯回到旅店警告店主，害怕的店主赶忙把金子和额外赔偿都还给他。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_devils_sooty_brother/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3 }],
+          zh: [{ paragraphIndex: 2 }]
+        },
+        alt: {
+          en: "Hans plays fiddle in a simple palace courtyard while the old king claps and the younger princess smiles.",
+          zh: "汉斯在朴素宫廷院子里拉琴，老国王鼓掌，小公主微笑着站在旁边。"
+        },
+        caption: {
+          en: "Rich and musical, Hans plays before the king, marries the willing younger princess, and later inherits the kingdom.",
+          zh: "富有又会奏乐的汉斯为国王演奏，娶了愿意的小公主，后来继承了王国。"
+        }
+      }
+    ]
+  },
+  "grimm/bearskin": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 8 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 8 }]
+        },
+        alt: {
+          en: "A dismissed young soldier walks away from his brothers' cottage with a small bundle.",
+          zh: "被遣散的年轻士兵背着小包，离开哥哥们的屋子走向远方。"
+        },
+        caption: {
+          en: "After peace arrives, the brave soldier loses his place and is turned away by his brothers.",
+          zh: "和平到来后，勇敢的士兵无家可归，又被哥哥们拒之门外。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 8, sentenceEnd: 16 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 8, sentenceEnd: 19 }]
+        },
+        alt: {
+          en: "On a heath, a green-coated stranger watches the soldier face a large round bear.",
+          zh: "荒原上，绿衣陌生人看着士兵面对一只圆滚滚的大熊。"
+        },
+        caption: {
+          en: "A green-coated stranger offers help, but first tests whether the soldier is fearless.",
+          zh: "绿衣陌生人答应给他财富，却先用一只大熊考验他的勇气。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 16 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 19 }]
+        },
+        alt: {
+          en: "The green-coated stranger gives the soldier a magic coat, gold coins, and a fluffy bear cloak.",
+          zh: "绿衣人把魔法外衣、金币和毛茸茸的熊皮斗篷交给士兵。"
+        },
+        caption: {
+          en: "The bargain gives him endless pocket money and a bear cloak, but he must wear it for seven years.",
+          zh: "这场交易给了他装满钱的魔法口袋和熊皮斗篷，也给了他七年的考验。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1 }],
+          zh: [{ paragraphIndex: 1 }]
+        },
+        alt: {
+          en: "Shaggy Bearskin gives coins to poor travelers while a nervous innkeeper opens a side room.",
+          zh: "蓬松的熊皮人把金币分给穷人，紧张的店主打开侧屋让他住宿。"
+        },
+        caption: {
+          en: "As Bearskin grows shaggy, people fear his appearance, but his generosity still wins shelter.",
+          zh: "熊皮人的外表越来越吓人，可他的慷慨让他仍能找到住处。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2 }],
+          zh: [{ paragraphIndex: 2 }]
+        },
+        alt: {
+          en: "Bearskin comforts a weeping old man and gives him a purse of gold in the inn room.",
+          zh: "熊皮人在旅店屋里安慰哭泣的老人，并把一包金币交给他。"
+        },
+        caption: {
+          en: "Hearing the old man's grief, Bearskin pays the debt and gives the family enough gold to be safe.",
+          zh: "听见老人的悲伤后，熊皮人替他付清欠款，又送上一包金币。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 10 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 9 }]
+        },
+        alt: {
+          en: "The old man introduces shaggy Bearskin to three daughters while the youngest looks kindly at him.",
+          zh: "老人把熊皮人介绍给三个女儿，小女儿用善意的眼神看着他。"
+        },
+        caption: {
+          en: "The older sisters recoil from Bearskin, but the youngest sees that he helped her father.",
+          zh: "两个姐姐被他的外表吓退，小女儿却看见了他帮助父亲的善心。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 10 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 9 }]
+        },
+        alt: {
+          en: "Bearskin and the youngest daughter hold two glowing halves of a broken ring by the doorway.",
+          zh: "熊皮人和小女儿在门口各拿着半枚发光的戒指。"
+        },
+        caption: {
+          en: "Bearskin breaks a ring in two, gives her half, and leaves to finish the last years of his wandering.",
+          zh: "熊皮人把戒指分成两半，交给她保存，然后继续完成剩下的流浪岁月。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 4 }],
+          zh: [{ paragraphIndex: 4 }]
+        },
+        alt: {
+          en: "The faithful bride in black ignores mild teasing while distant Bearskin helps poor travelers.",
+          zh: "穿黑衣的未婚妻忍受姐姐们的嘲笑，远处的熊皮人仍在帮助穷人。"
+        },
+        caption: {
+          en: "The bride waits faithfully despite her sisters' mockery, while Bearskin keeps doing good wherever he can.",
+          zh: "未婚妻在嘲笑中安静等待，熊皮人也继续四处行善、资助穷人。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-09.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5 }],
+          zh: [{ paragraphIndex: 5 }]
+        },
+        alt: {
+          en: "The green-coated stranger grumpily combs and washes Bearskin beneath the circle of trees.",
+          zh: "绿衣人不情愿地在树圈下给熊皮人洗脸、梳头。"
+        },
+        caption: {
+          en: "On the final day, Bearskin demands to be made clean before returning the green coat.",
+          zh: "七年最后一天，熊皮人要求先被清洗整洁，再归还绿外衣。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-10.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 6, sentenceStart: 0, sentenceEnd: 6 }],
+          zh: [{ paragraphIndex: 6, sentenceStart: 0, sentenceEnd: 6 }]
+        },
+        alt: {
+          en: "Clean Bearskin returns to the cottage courtyard while the sisters admire him and the bride sits quietly.",
+          zh: "干净的熊皮人回到小院，姐姐们殷勤围着他，小女儿安静坐在一旁。"
+        },
+        caption: {
+          en: "Clean and finely dressed, Bearskin returns unrecognized, while the faithful bride stays quiet in black.",
+          zh: "熊皮人变得干净体面后无人认出，守约的新娘仍穿着黑衣静静等待。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-11.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 6, sentenceStart: 6, sentenceEnd: 11 }],
+          zh: [{ paragraphIndex: 6, sentenceStart: 6, sentenceEnd: 12 }]
+        },
+        alt: {
+          en: "Bearskin and the bride smile over two matching ring halves glowing beside a cup.",
+          zh: "熊皮人与新娘在杯子旁看着合在一起的两半戒指微笑。"
+        },
+        caption: {
+          en: "The two ring halves fit together, and the bride recognizes the man she promised to wait for.",
+          zh: "两半戒指严丝合缝，新娘认出了自己一直等待的人。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/bearskin/scene-12.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 6, sentenceStart: 11 }],
+          zh: [{ paragraphIndex: 6, sentenceStart: 12 }]
+        },
+        alt: {
+          en: "The angry sisters leave the cottage path while the green-coated stranger knocks at the warm doorway.",
+          zh: "愤怒的姐姐们沿小路离开，绿衣人来到温暖的门口敲门。"
+        },
+        caption: {
+          en: "The sisters' anger is sent offscreen, and the green-coated stranger returns only as a symbolic warning.",
+          zh: "姐姐们的结局留在画外，绿衣人的再次出现只作为一个象征性的提醒。"
+        }
+      }
+    ]
+  },
+  "grimm/the_willow-wren_and_the_bear": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_willow-wren_and_the_bear/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 5 }],
+          zh: [{ paragraphIndex: 0 }]
+        },
+        alt: {
+          en: "A round bear and a gray wolf listen to a tiny willow-wren singing in the sunny forest.",
+          zh: "圆滚滚的熊和灰狼在阳光森林里听小山雀唱歌。"
+        },
+        caption: {
+          en: "The bear hears the beautiful song, and the wolf explains that the tiny bird is treated like the king of birds.",
+          zh: "熊听见甜美的歌声，狼告诉他，那只小鸟被大家当作鸟王尊重。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_willow-wren_and_the_bear/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 5 }],
+          zh: [{ paragraphIndex: 1, paragraphEnd: 3 }]
+        },
+        alt: {
+          en: "The bear peeps into the willow-wren nest while puffed-up nestlings glare from the tree hollow.",
+          zh: "熊探头看鸟巢，气鼓鼓的小山雀们从树洞里瞪着他。"
+        },
+        caption: {
+          en: "After the bird parents feed their young, the impatient bear peeps into the nest and insults the nestlings.",
+          zh: "鸟王和王后喂完孩子后，急性子的熊偷看鸟巢，还说了失礼的话。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_willow-wren_and_the_bear/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1 }],
+          zh: [{ paragraphIndex: 3, paragraphEnd: 6 }]
+        },
+        alt: {
+          en: "The willow-wren family calls birds, insects, and four-footed animals into a comic forest council.",
+          zh: "小山雀一家召集飞鸟、昆虫和四脚动物，像开森林大会一样聚在一起。"
+        },
+        caption: {
+          en: "The nestlings refuse to eat until the insult is answered, so the forest creatures gather for a comic challenge.",
+          zh: "小鸟们不肯吃饭，直到这场冒犯得到回应，于是森林里的动物们都被召集起来。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_willow-wren_and_the_bear/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 7 }],
+          zh: [{ paragraphIndex: 6 }]
+        },
+        alt: {
+          en: "A tiny gnat hides beneath a leaf while the fox proudly shows the animals his tail signal.",
+          zh: "小蚊子藏在叶子下偷听，狐狸得意地向动物们展示尾巴信号。"
+        },
+        caption: {
+          en: "The clever gnat spies on the animals and learns that the fox's tail will be their signal.",
+          zh: "聪明的蚊子偷听到狐狸的尾巴就是兽类队伍的暗号。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_willow-wren_and_the_bear/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 7, sentenceEnd: 11 }],
+          zh: [{ paragraphIndex: 7, sentenceStart: 0, sentenceEnd: 9 }]
+        },
+        alt: {
+          en: "A friendly hornet tickles the fox's fluffy tail while birds and animals gather like a meadow parade.",
+          zh: "一只友好的大黄蜂挠着狐狸毛茸茸的尾巴，鸟兽们像游行一样聚在草地上。"
+        },
+        caption: {
+          en: "In the noisy meadow contest, the hornet makes the fox drop his tail signal.",
+          zh: "热闹的草地比赛中，大黄蜂让狐狸放下了尾巴信号。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_willow-wren_and_the_bear/scene-06.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 2, sentenceStart: 11 },
+            { paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 1 }
+          ],
+          zh: [{ paragraphIndex: 7, sentenceStart: 9 }]
+        },
+        alt: {
+          en: "The fox and four-footed animals scamper toward burrows while happy wrens fly back to their nest.",
+          zh: "狐狸和四脚动物慌忙跑向洞穴，快乐的小山雀们飞回鸟巢。"
+        },
+        caption: {
+          en: "Seeing the fox's tail down, the four-footed animals run away, and the birds carry home the victory.",
+          zh: "兽类看见狐狸尾巴垂下就急忙逃走，鸟儿们赢得了这场滑稽的比赛。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_willow-wren_and_the_bear/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 1 }],
+          zh: [{ paragraphIndex: 8 }]
+        },
+        alt: {
+          en: "The bear apologizes below the willow-wren nest while the bird family enjoys a cozy sunset feast.",
+          zh: "熊在鸟巢下道歉，小山雀一家在夕阳中享用温馨晚餐。"
+        },
+        caption: {
+          en: "The bear apologizes, the nestlings are satisfied, and the willow-wren family finally celebrates together.",
+          zh: "熊诚恳道歉后，小鸟们终于满意，一家人一起吃喝庆祝到夜晚。"
+        }
+      }
+    ]
+  },
+  "grimm/sweet_porridge": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/sweet_porridge/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 2 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 4 }]
+        },
+        alt: {
+          en: "A kind little girl meets a gentle old woman who gives her a small magic pot near the forest.",
+          zh: "善良的小姑娘在森林边遇见老婆婆，得到一口小小的魔法锅。"
+        },
+        caption: {
+          en: "A poor but kind girl meets an old woman in the forest and receives a little pot that can cook sweet porridge.",
+          zh: "贫穷善良的小姑娘在森林里遇见老婆婆，得到一口能煮出香甜粥的小锅。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/sweet_porridge/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 2, sentenceEnd: 3 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 4, sentenceEnd: 5 }]
+        },
+        alt: {
+          en: "The little girl and her mother happily eat warm porridge from the plain magic pot.",
+          zh: "小姑娘和母亲开心地吃着朴素魔法锅煮出的热粥。"
+        },
+        caption: {
+          en: "The pot frees the girl and her mother from hunger, and they eat sweet porridge whenever they choose.",
+          zh: "小锅让母女俩不再挨饿，她们终于能常常喝到香甜的粥。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/sweet_porridge/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 3, sentenceEnd: 6 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 5, sentenceEnd: 9 }]
+        },
+        alt: {
+          en: "The mother stands safely on a stool while a plain little pot overflows with soft sweet porridge.",
+          zh: "母亲安全地站在凳子上，无脸小锅不停溢出软绵绵的甜粥。"
+        },
+        caption: {
+          en: "When the girl is away, her mother starts the pot but forgets the words that make it stop.",
+          zh: "小姑娘出门后，母亲让锅煮粥，却忘了让小锅停下来的话。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/sweet_porridge/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 6 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 9 }]
+        },
+        alt: {
+          en: "The girl stops the plain magic pot while cheerful townspeople eat paths through harmless porridge.",
+          zh: "小姑娘让无脸魔法锅停下，开心的镇民们在甜粥里吃出小路。"
+        },
+        caption: {
+          en: "The girl returns, says the stopping words, and everyone has to eat their way back through the sweet porridge.",
+          zh: "小姑娘回来念出停下的话，大家便在香甜的粥里吃出回城的小路。"
+        }
+      }
+    ]
+  },
+  "grimm/wise_folks": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/wise_folks/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0 }],
+          zh: [{ paragraphIndex: 0 }]
+        },
+        alt: {
+          en: "Hans leaves the farmhouse with a walking stick while Trina stands beside three gentle cows.",
+          zh: "汉斯拿着拐棍离开农舍，特日娜站在三头温顺的母牛旁边。"
+        },
+        caption: {
+          en: "Hans goes away for three days and tells Trina not to sell the cows for less than two hundred thalers.",
+          zh: "汉斯要出门三天，叮嘱特日娜卖三头母牛时不能少于二百银元。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/wise_folks/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 8 }],
+          zh: [{ paragraphIndex: 1, sentenceStart: 0, sentenceEnd: 9 }]
+        },
+        alt: {
+          en: "A cattle-dealer leads two cows away while proud Trina keeps the smallest cow as a pledge.",
+          zh: "牛贩子牵走两头牛，得意的特日娜留下最小的牛当抵押。"
+        },
+        caption: {
+          en: "The cattle-dealer promises to pay later, and Trina proudly keeps one small cow as security.",
+          zh: "牛贩子说稍后付款，特日娜自以为聪明地留下小牛作抵押。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/wise_folks/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 1, sentenceStart: 8 }],
+          zh: [{ paragraphIndex: 1, sentenceStart: 9 }]
+        },
+        alt: {
+          en: "Hans points his lowered walking stick toward the road while Trina and the little cow look sheepish.",
+          zh: "汉斯把放低的拐棍指向道路，特日娜和小牛都显得有些尴尬。"
+        },
+        caption: {
+          en: "Hans finds no money at home, lowers his stick, and decides to search for someone even less wise.",
+          zh: "汉斯回家发现没有钱，放下拐棍，决定去路上找比她还糊涂的人。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/wise_folks/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 19 }],
+          zh: [{ paragraphIndex: 2, sentenceStart: 0, sentenceEnd: 4 }]
+        },
+        alt: {
+          en: "Hans sits by a stone and talks to a woman standing upright in an ox wagon on the sunny road.",
+          zh: "汉斯坐在石头旁，和站在牛车上的农妇在阳光路上说话。"
+        },
+        caption: {
+          en: "On the highway, Hans meets a woman standing in her wagon and pretends he has fallen from heaven.",
+          zh: "在大路上，汉斯遇见站在牛车上的农妇，装作自己是从天上掉下来的。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/wise_folks/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 2, sentenceStart: 19 }],
+          zh: [{ paragraphIndex: 2, sentenceStart: 4 }]
+        },
+        alt: {
+          en: "The wagon woman places a closed money purse into Hans's pocket beside the waiting oxen.",
+          zh: "赶车的农妇在等候的牛旁，把封好的钱袋放进汉斯口袋里。"
+        },
+        caption: {
+          en: "The woman believes Hans can carry money to her husband, and hands him the purse herself.",
+          zh: "农妇相信汉斯能把钱带给丈夫，亲手把钱包交给了他。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/wise_folks/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 6 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 0, sentenceEnd: 9 }]
+        },
+        alt: {
+          en: "The woman's son saddles a friendly horse after hearing his mother's strange road story.",
+          zh: "农妇的儿子听完母亲的奇怪经历后，给温顺的马套上鞍子。"
+        },
+        caption: {
+          en: "When the son hears the story, he rides out at once to find the supposed messenger from heaven.",
+          zh: "儿子听完这件怪事，立刻骑马去找那个所谓从天上来的人。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/wise_folks/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 3, sentenceStart: 6, sentenceEnd: 15 }],
+          zh: [{ paragraphIndex: 3, sentenceStart: 9, sentenceEnd: 17 }]
+        },
+        alt: {
+          en: "The tired son hands his horse's reins to Hans beneath a willow tree on the country road.",
+          zh: "疲惫的儿子在柳树下把马缰绳交给汉斯。"
+        },
+        caption: {
+          en: "The son asks Hans to chase the messenger for him, and Hans rides away on the borrowed horse.",
+          zh: "儿子请汉斯替他去追那个信使，汉斯便骑着借来的马离开了。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/wise_folks/scene-08.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 3, sentenceStart: 15 },
+            { paragraphIndex: 4 }
+          ],
+          zh: [
+            { paragraphIndex: 3, sentenceStart: 17 },
+            { paragraphIndex: 4 }
+          ]
+        },
+        alt: {
+          en: "Hans returns to the farmhouse with a horse and purse while relieved Trina stands by the small cow.",
+          zh: "汉斯带着马和钱袋回到农舍，松了一口气的特日娜站在小牛旁边。"
+        },
+        caption: {
+          en: "Hans comes home with a horse and purse, and Trina is spared because he found two even sillier people.",
+          zh: "汉斯带回马和钱袋，因为找到了两个更糊涂的人，特日娜这次不用受罚。"
+        }
+      }
+    ]
+  },
+  "grimm/stories_about_snakes": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/stories_about_snakes/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, paragraphEnd: 5 }],
+          zh: [{ paragraphIndex: 0, paragraphEnd: 6 }]
+        },
+        alt: {
+          en: "A little girl shares milk and bread with a tiny friendly green snake-like creature by a wall.",
+          zh: "小姑娘在墙边和一只友好的绿色小生灵分享牛奶和面包。"
+        },
+        caption: {
+          en: "A child and a tiny wall creature become friends over milk and bread in the sunny yard.",
+          zh: "小姑娘每天在院子里端出牛奶和面包，和墙洞里出来的小生灵成了朋友。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/stories_about_snakes/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 5, sentenceStart: 0, sentenceEnd: 4 }],
+          zh: [{ paragraphIndex: 6, sentenceStart: 0, sentenceEnd: 3 }]
+        },
+        alt: {
+          en: "The little green creature brings gems, pearls, and golden toys while the girl offers bread crumbs.",
+          zh: "绿色小生灵带来宝石、珍珠和金玩具，小姑娘把面包屑递给它。"
+        },
+        caption: {
+          en: "The grateful creature brings treasures, though it still prefers milk to bread crumbs.",
+          zh: "小生灵为了感谢她，送来宝石、珍珠和金玩具，却还是只喜欢喝牛奶。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/stories_about_snakes/scene-03.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 5, sentenceStart: 4 },
+            { paragraphIndex: 6 }
+          ],
+          zh: [
+            { paragraphIndex: 6, sentenceStart: 3 },
+            { paragraphIndex: 7 }
+          ]
+        },
+        alt: {
+          en: "The mother stands regretfully with a lowered log while the girl sits sadly beside an empty bowl and a redbreast brings leaves.",
+          zh: "母亲放低木头懊悔地站着，小姑娘坐在空碗旁，红胸鸲叼来叶子。"
+        },
+        caption: {
+          en: "A frightened misunderstanding ends the friendship, shown only through an empty dish and a symbolic garland.",
+          zh: "一次误会让友谊消失，画面只用空碗和花叶来象征后来的悲伤。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/stories_about_snakes/scene-04.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 7 },
+            { paragraphIndex: 8, sentenceStart: 0, sentenceEnd: 4 }
+          ],
+          zh: [
+            { paragraphIndex: 8 },
+            { paragraphIndex: 9, sentenceStart: 0, sentenceEnd: 4 }
+          ]
+        },
+        alt: {
+          en: "An orphan girl spreads a blue silk handkerchief by a town wall as a tiny green creature leaves a golden crown.",
+          zh: "孤儿姑娘在城墙边铺开蓝色丝手帕，绿色小生灵把金冠放在上面。"
+        },
+        caption: {
+          en: "In the second tale, the small creature places a delicate golden crown on the blue handkerchief.",
+          zh: "第二则故事里，小生灵把一个精巧的金冠放在蓝色丝手帕上。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/stories_about_snakes/scene-05.webp",
+        textRangesByLanguage: {
+          en: [
+            { paragraphIndex: 8, sentenceStart: 4 },
+            { paragraphIndex: 9 },
+            { paragraphIndex: 10 }
+          ],
+          zh: [{ paragraphIndex: 9, sentenceStart: 4 }]
+        },
+        alt: {
+          en: "The orphan girl holds the golden crown while the tiny creature waits by the wall, with another child and tiny snake-like friend in the distance.",
+          zh: "孤儿姑娘拿着金冠，绿色小生灵守在墙洞旁，远处还有一个孩子和小蛇似的朋友。"
+        },
+        caption: {
+          en: "The final image keeps the crown tale gentle and also hints at the English-only third little call-and-answer story.",
+          zh: "结尾把金冠故事画成温和的遗憾，也用远处小片段呼应英文里的第三则小故事。"
+        }
+      }
+    ]
+  },
+  "grimm/the_poor_millers_boy_and_the_cat": {
+    scenes: [
+      {
+        imageSrc: "/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-01.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 3 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 0, sentenceEnd: 5 }]
+        },
+        alt: {
+          en: "An old miller announces a horse challenge to three apprentices while humble Hans stands apart in the mill.",
+          zh: "老磨房主在磨坊里向三个学徒宣布寻找好马的挑战，谦和的汉斯站在一旁。"
+        },
+        caption: {
+          en: "The old miller promises the mill to whichever apprentice can bring home the finest horse.",
+          zh: "老磨房主许诺，谁能带回最好的马，谁就能得到磨房。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-02.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 3, sentenceEnd: 17 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 5, sentenceEnd: 20 }]
+        },
+        alt: {
+          en: "Hans climbs from a cave at sunrise and meets a kind tabby cat on a forest path.",
+          zh: "汉斯在日出时爬出山洞，在森林小路上遇见一只亲切的小花猫。"
+        },
+        caption: {
+          en: "After the other apprentices leave him behind, Hans meets a tabby cat who knows he wishes for a beautiful horse.",
+          zh: "两个师兄把汉斯丢在山洞里，可他在森林里遇见了知道他心愿的小花猫。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-03.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 17, sentenceEnd: 29 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 20, sentenceEnd: 30 }]
+        },
+        alt: {
+          en: "Hans dines in the enchanted cat castle while cat servants play music and carry candles.",
+          zh: "汉斯在魔法猫城堡里用餐，猫仆人们演奏乐曲、点起蜡烛。"
+        },
+        caption: {
+          en: "The cat brings Hans to her enchanted castle, where merry cat servants play music and care for him.",
+          zh: "小花猫把汉斯带到被施了魔法的城堡，快乐的猫仆人们演奏乐曲，还照料他休息。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-04.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 29, sentenceEnd: 31 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 30, sentenceEnd: 32 }]
+        },
+        alt: {
+          en: "Hans carefully chops wood in the sunny castle courtyard with shining silver tools.",
+          zh: "汉斯在阳光明亮的城堡院子里，用闪亮的银工具认真劈柴。"
+        },
+        caption: {
+          en: "Hans serves faithfully, chopping wood every day with silver tools in the cat's castle.",
+          zh: "汉斯忠心地做工，每天在猫的城堡里用银工具劈柴。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-05.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 31, sentenceEnd: 34 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 32, sentenceEnd: 36 }]
+        },
+        alt: {
+          en: "Hans stands in a meadow with a silver scythe and golden whetstone while the tabby cat listens.",
+          zh: "汉斯拿着银镰刀和金磨石站在草地里，小花猫在一旁倾听。"
+        },
+        caption: {
+          en: "After mowing and drying the meadow grass, Hans politely asks whether his reward is ready.",
+          zh: "汉斯割完草又晒干草，便礼貌地问是不是该得到自己的报酬了。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-06.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 34, sentenceEnd: 41 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 36, sentenceEnd: 45 }]
+        },
+        alt: {
+          en: "The tabby cat opens a silver little house to reveal twelve bright horses inside.",
+          zh: "小花猫打开银色小房子的门，里面出现十二匹闪亮的骏马。"
+        },
+        caption: {
+          en: "When the seven years have flown by, the cat reveals twelve splendid horses in the silver little house Hans built.",
+          zh: "七年像六个月一样过去，小花猫在汉斯盖好的银色小房子里展示了十二匹骏马。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-07.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 41, sentenceEnd: 50 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 45, sentenceEnd: 55 }]
+        },
+        alt: {
+          en: "Hans returns to the mill in his old smock while the other apprentices show two unimpressive horses.",
+          zh: "汉斯穿着旧外套回到磨房，两个师兄牵着并不出色的马嘲笑他。"
+        },
+        caption: {
+          en: "Hans comes home in his old smock and waits for the horse the cat promised, though the others laugh at him.",
+          zh: "汉斯穿着旧外套回家，等待小花猫答应带来的马，旁人却嘲笑他。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-08.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 50, sentenceEnd: 57 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 55, sentenceEnd: 62 }]
+        },
+        alt: {
+          en: "A golden coach with six bright horses arrives at the mill as the tabby cat appears as a princess.",
+          zh: "六匹亮丽的马拉着金色马车来到磨房，小花猫化作公主出现。"
+        },
+        caption: {
+          en: "On the third morning, a shining coach arrives, and the faithful tabby cat is revealed as a princess.",
+          zh: "第三天清晨，闪亮的马车来到院子里，忠实的小花猫原来是一位公主。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-09.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 57, sentenceEnd: 62 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 62, sentenceEnd: 71 }]
+        },
+        alt: {
+          en: "Hans is dressed in fine clothes while the princess presents the seventh shining horse.",
+          zh: "汉斯换上华丽衣裳，公主把第七匹闪亮的骏马牵到他面前。"
+        },
+        caption: {
+          en: "The servants dress Hans beautifully, and the princess gives him the seventh horse before taking him into the coach.",
+          zh: "仆人们把汉斯打扮得英俊体面，公主把第七匹马交给他，又带他上了马车。"
+        }
+      },
+      {
+        imageSrc: "/picture-books/grimm/the_poor_millers_boy_and_the_cat/scene-10.webp",
+        textRangesByLanguage: {
+          en: [{ paragraphIndex: 0, sentenceStart: 62 }],
+          zh: [{ paragraphIndex: 0, sentenceStart: 71 }]
+        },
+        alt: {
+          en: "Hans and the princess stand happily before a gold-and-silver palace with cats and horses nearby.",
+          zh: "汉斯和公主快乐地站在金银宫殿前，猫朋友和骏马陪在身边。"
+        },
+        caption: {
+          en: "The little house becomes a palace of silver and gold, and faithful Hans finds a bright new life.",
+          zh: "那座小房子变成金银宫殿，忠厚的汉斯也迎来了明亮的新生活。"
+        }
+      }
+    ]
   }
 
 };
