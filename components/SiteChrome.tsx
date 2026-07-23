@@ -131,10 +131,6 @@ export function SiteFooter({ language }: { language: LanguageMode }) {
             ? "格林、安徒生与一千零一夜的双语文本阅读站。"
             : "A bilingual reading library for Grimm, Andersen, and Arabian Nights stories."}
         </span>
-        <span className="site-footer__storybook-note">
-          <Sparkles aria-hidden="true" size={15} />
-          {language === "zh" ? "愿每一页都吹来一点好奇心。" : "May every page carry a little wonder."}
-        </span>
         <span className="site-footer__notice">
           {language === "zh"
             ? "声明：网站上的数据均来自于第三方，与本站无关。请注意甄别服务质量，避免上当受骗。"

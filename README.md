@@ -27,6 +27,8 @@ Every story has a complete text reader and a picture-book presentation with bili
 
 All published stories have completed picture-book metadata and artwork.
 
+Picture-book illustrations are generated with ChatGPT Images 2.0.
+
 ## Data Sources And Notice
 
 All story data comes from third-party sources and is not affiliated with this site. Please verify the service quality, copyright, license, attribution, and redistribution requirements of each source before public deployment or reuse.

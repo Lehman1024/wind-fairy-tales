@@ -22,6 +22,7 @@ import { syncDocumentMetadata } from "./documentMetadata";
 import { localizedHref, readPreferredLanguage, savePreferredLanguage, syncDocumentLanguage } from "./languagePreference";
 import { readReadingHistory, saveReadingProgress } from "./readingHistory";
 import { FloatingTopButton, SiteFooter, SiteNav, useSiteTheme } from "./SiteChrome";
+import { PageLoader } from "./PageLoader";
 
 type StoryReaderProps = {
   story: StoryDetail;
@@ -39,14 +40,6 @@ function sourceName(story: StoryDetail, language: LanguageMode) {
 
 function titleFor(story: StoryDetail, language: LanguageMode) {
   return language === "zh" ? story.title.zh ?? story.title.en : story.title.en;
-}
-
-function sourceUrlFor(story: StoryDetail, language: LanguageMode) {
-  return language === "zh" ? story.sourceUrls?.zh ?? null : story.sourceUrls?.en ?? null;
-}
-
-function sourceNameFor(story: StoryDetail, language: LanguageMode) {
-  return language === "zh" ? story.sourceNames?.zh ?? null : story.sourceNames?.en ?? null;
 }
 
 function readCatalogParams() {
@@ -183,11 +176,10 @@ export function StoryReader({ story }: StoryReaderProps) {
   const [language, setLanguage] = useState<LanguageMode>("zh");
   const [catalogParams, setCatalogParams] = useState<Record<string, string>>({});
   const [progress, setProgress] = useState(0);
+  const [isReady, setIsReady] = useState(false);
   const { nightMode, toggleTheme } = useSiteTheme();
   const resumePendingRef = useRef(false);
   const paragraphs = language === "zh" && story.body.zh.length ? story.body.zh : story.body.en;
-  const sourceUrl = sourceUrlFor(story, language);
-  const sourceCredit = sourceNameFor(story, language);
   const pictureBook = story.pictureBook;
   const pictureBookTextGroups = pictureBook ? groupPictureBookText(paragraphs, pictureBook, language) : [];
 
@@ -226,6 +218,8 @@ export function StoryReader({ story }: StoryReaderProps) {
         }, 280);
       }
     }
+
+    setIsReady(true);
   }, [story.id]);
 
   useEffect(() => {
@@ -280,23 +274,9 @@ export function StoryReader({ story }: StoryReaderProps) {
     window.location.assign(localizedHref("/", language, readCatalogParams()));
   }
 
-  const sourceFooter = (
-    <footer className="reader-source">
-      <span>{language === "zh" ? "原文链接：" : "Original source: "}</span>
-      {sourceUrl ? (
-        <a href={sourceUrl} rel="noreferrer" target="_blank">
-          {sourceUrl}
-        </a>
-      ) : sourceCredit ? (
-        <span>{sourceCredit}</span>
-      ) : (
-        <span>{language === "zh" ? "暂无" : "Unavailable"}</span>
-      )}
-    </footer>
-  );
-
   return (
     <main className={`page story-page ${nightMode ? "page--night" : ""}`}>
+      {!isReady ? <PageLoader language={language} overlay /> : null}
       <div className="reading-progress" aria-label={language === "zh" ? "阅读进度" : "Reading progress"}>
         <span style={{ width: `${progress}%` }} />
       </div>
@@ -371,7 +351,6 @@ export function StoryReader({ story }: StoryReaderProps) {
                 </div>
               </section>
             ))}
-            {sourceFooter}
           </article>
         </section>
       ) : (
@@ -382,7 +361,6 @@ export function StoryReader({ story }: StoryReaderProps) {
                 {paragraph}
               </p>
             ))}
-            {sourceFooter}
           </article>
         </section>
       )}

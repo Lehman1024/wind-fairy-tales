@@ -17,9 +17,7 @@ import {
   ArrowUpNarrowWide,
   BookHeart,
   BookOpen,
-  Castle,
   Clock,
-  Crown,
   Feather,
   ListFilter,
   Search,
@@ -28,12 +26,13 @@ import {
   WandSparkles,
   X
 } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { LanguageMode, StoryIntentTag, StorySummary } from "../lib/stories";
 import { syncDocumentMetadata } from "./documentMetadata";
 import { localizedHref, readPreferredLanguage, savePreferredLanguage, syncDocumentLanguage } from "./languagePreference";
 import { readReadingHistory, type ReadingHistoryItem } from "./readingHistory";
 import { FloatingTopButton, SiteFooter, SiteNav, useSiteTheme } from "./SiteChrome";
+import { PageLoader } from "./PageLoader";
 
 type SourceFilter = "all" | "grimm" | "andersen" | "arabian";
 type IntentFilter = "all" | StoryIntentTag;
@@ -70,9 +69,11 @@ const intentTabs: Array<{ value: IntentFilter; zh: string; en: string }> = [
 ];
 
 const sortTabs: Array<{ value: SortMode; zh: string; en: string }> = [
-  { value: "name", zh: "名字排排坐", en: "Name parade" },
-  { value: "length", zh: "字数量身高", en: "Word-count ladder" }
+  { value: "name", zh: "标题", en: "Title" },
+  { value: "length", zh: "篇幅", en: "Length" }
 ];
+
+const STORIES_PER_BATCH = 24;
 
 const recommendationSlugs = [
   "the_emperors_new_clothes",
@@ -181,17 +182,17 @@ function compareStoryTitles(a: StorySummary, b: StorySummary, language: Language
 function sortOrderLabel(sortMode: SortMode, sortOrder: SortOrder, language: LanguageMode) {
   if (language === "zh") {
     if (sortMode === "length") {
-      return sortOrder === "asc" ? "小小在前" : "大大在前";
+      return sortOrder === "asc" ? "由短到长" : "由长到短";
     }
 
-    return sortOrder === "asc" ? "A 到 Z 蹦蹦跳" : "Z 到 A 倒着溜";
+    return sortOrder === "asc" ? "A 到 Z" : "Z 到 A";
   }
 
   if (sortMode === "length") {
-    return sortOrder === "asc" ? "Tiny tales first" : "Big tales first";
+    return sortOrder === "asc" ? "Shortest first" : "Longest first";
   }
 
-  return sortOrder === "asc" ? "A to Z skip" : "Z to A twirl";
+  return sortOrder === "asc" ? "A to Z" : "Z to A";
 }
 
 export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
@@ -203,6 +204,8 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
   const [query, setQuery] = useState("");
   const [recentItems, setRecentItems] = useState<ReadingHistoryItem[]>([]);
   const [isReady, setIsReady] = useState(false);
+  const [visibleCount, setVisibleCount] = useState(STORIES_PER_BATCH);
+  const loadMoreRef = useRef<HTMLDivElement>(null);
   const { nightMode, toggleTheme } = useSiteTheme();
 
   useEffect(() => {
@@ -339,6 +342,32 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
     });
   }, [activeIntent, language, query, sortMode, sortOrder, source, stories]);
 
+  useEffect(() => {
+    setVisibleCount(STORIES_PER_BATCH);
+  }, [activeIntent, language, query, sortMode, sortOrder, source]);
+
+  const visibleStories = useMemo(() => filteredStories.slice(0, visibleCount), [filteredStories, visibleCount]);
+  const hasMoreStories = visibleStories.length < filteredStories.length;
+
+  useEffect(() => {
+    const target = loadMoreRef.current;
+    if (!target || !hasMoreStories) {
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setVisibleCount((count) => Math.min(count + STORIES_PER_BATCH, filteredStories.length));
+        }
+      },
+      { rootMargin: "480px 0px" }
+    );
+
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, [filteredStories.length, hasMoreStories]);
+
   const SortDirectionIcon =
     sortMode === "name"
       ? sortOrder === "asc"
@@ -367,6 +396,7 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
 
   return (
     <main className={`page ${nightMode ? "page--night" : ""}`}>
+      {!isReady ? <PageLoader language={language} overlay /> : null}
       <SiteNav
         homeHref={localizedHref("/", language, catalogParams)}
         language={language}
@@ -378,12 +408,6 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
       <section className="catalog-hero">
         <div className="catalog-hero__visual" aria-hidden="true">
           <img src="/brand/storybook-mark.svg" alt="" />
-          <div className="hero-picture-card hero-picture-card--front">
-            <img src="/picture-books/grimm/the_frog_king_or_iron_henry/scene-01.webp" alt="" />
-          </div>
-          <div className="hero-picture-card hero-picture-card--back">
-            <img src="/picture-books/grimm/the_wolf_and_the_seven_little_goats/scene-02.webp" alt="" />
-          </div>
         </div>
         <div className="catalog-hero__content">
           <div className="eyebrow">
@@ -391,25 +415,6 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
             {language === "zh" ? "儿童故事图书馆" : "Children's Story Library"}
           </div>
           <h1>{language === "zh" ? "打开一座双语童话森林" : "A Bilingual Forest of Fairy Tales"}</h1>
-          <p>
-            {language === "zh"
-              ? "按心情、来源和长短挑一篇故事，让小小书签带你去下一座城堡。"
-              : "Pick by mood, shelf, or story size, then let a tiny bookmark lead you to the next castle."}
-          </p>
-          <div className="catalog-hero__charms" aria-hidden="true">
-            <span>
-              <Castle size={15} />
-              {language === "zh" ? "城堡入口" : "Castle gate"}
-            </span>
-            <span>
-              <Crown size={15} />
-              {language === "zh" ? "皇冠书签" : "Crown mark"}
-            </span>
-            <span>
-              <WandSparkles size={15} />
-              {language === "zh" ? "魔法排序" : "Magic sort"}
-            </span>
-          </div>
           <div className="mobile-quick-search">{searchBox}</div>
         </div>
         <div className="stat-strip" aria-label="Corpus statistics">
@@ -504,7 +509,7 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
         <div className="sort-shelf" aria-label={language === "zh" ? "故事排序" : "Story sorting"}>
           <span className="sort-shelf__label">
             <ListFilter aria-hidden="true" size={15} />
-            {language === "zh" ? "故事小书架" : "Story shelf"}
+            {language === "zh" ? "排序" : "Sort by"}
           </span>
           <div className="sort-shelf__modes">
             {sortTabs.map((tab) => (
@@ -519,6 +524,7 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
             ))}
           </div>
           <button
+            aria-label={language === "zh" ? `切换排序方向，当前${sortOrderLabel(sortMode, sortOrder, language)}` : `Change sort direction, currently ${sortOrderLabel(sortMode, sortOrder, language)}`}
             className="sort-order-button"
             onClick={() => setSortOrder(sortOrder === "asc" ? "desc" : "asc")}
             type="button"
@@ -526,12 +532,17 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
             <SortDirectionIcon aria-hidden="true" size={15} />
             {sortOrderLabel(sortMode, sortOrder, language)}
           </button>
+          <span className="sort-shelf__hint">
+            {language === "zh"
+              ? `当前按${sortMode === "name" ? "标题" : "篇幅"}${sortOrder === "asc" ? "升序" : "降序"}排列`
+              : `Now sorting by ${sortMode === "name" ? "title" : "length"}, ${sortOrder === "asc" ? "ascending" : "descending"}`}
+          </span>
         </div>
       </section>
 
       {filteredStories.length ? (
         <section className="story-grid" aria-label="Story list">
-          {filteredStories.map((story) => (
+          {visibleStories.map((story) => (
             <Link
               className="story-card"
               href={localizedHref(`/stories/${story.source}/${story.slug}`, language, catalogParams)}
@@ -554,6 +565,14 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
               </div>
             </Link>
           ))}
+          {hasMoreStories ? (
+            <div className="story-grid__load-more" ref={loadMoreRef} aria-live="polite">
+              <span className="story-grid__spinner" aria-hidden="true" />
+              {language === "zh"
+                ? `正在加载更多故事（已显示 ${visibleStories.length}/${filteredStories.length}）`
+                : `Loading more stories (${visibleStories.length}/${filteredStories.length} shown)`}
+            </div>
+          ) : null}
         </section>
       ) : (
         <section className="empty-state" aria-label={language === "zh" ? "没有搜索结果" : "No results"}>
