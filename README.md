@@ -4,25 +4,28 @@ English / [简体中文](./README_CN.md)
 
 Wind Fairy Tales is a bilingual fairy-tale reading site built with `Next.js 16 + TypeScript`. It collects Grimm, Andersen, and Arabian Nights stories, keeps Chinese as the default language, and lets readers switch to English from the top navigation.
 
-The current version focuses on text reading. Comic mode is kept as a possible future direction.
+Every story has a complete text reader and a picture-book presentation with bilingual scene text ranges and illustration assets.
 
 ## Features
 
 - Chinese / English language switch.
 - Story catalog grouped by Grimm, Andersen, and Arabian Nights.
+- Picture-book rendering for curated stories, with bilingual scene text ranges and responsive illustration spreads.
 - Local search across titles, sources, tags, and story metadata.
 - Reading progress, recent reading history, back-to-top button, and day/night mode.
-- Markdown-based story bodies with JSON metadata indexes.
+- Markdown-based story bodies, JSON metadata indexes, and TypeScript picture-book metadata.
 - Static, database-free architecture suitable for Vercel deployment.
 
 ## Story Collection
 
 | Collection | Count | Status |
 | --- | ---: | --- |
-| Grimm | 201 | Bilingual text |
-| Andersen | 143 | Bilingual text |
-| Arabian Nights | 15 | Bilingual text |
-| Total | 359 | Chinese / English supported |
+| Grimm | 196 | Complete bilingual picture books |
+| Andersen | 135 | Complete bilingual picture books |
+| Arabian Nights | 15 | Complete bilingual picture books |
+| Total | 346 | Chinese / English supported |
+
+All published stories have completed picture-book metadata and artwork.
 
 ## Data Sources And Notice
 
@@ -43,6 +46,7 @@ The application code is released under the MIT License. Third-party story text, 
 - Styling: global CSS variables and responsive CSS
 - Icons: `lucide-react`
 - Content: Markdown body files plus JSON metadata indexes
+- Picture books: TypeScript scene metadata plus static WebP assets
 - Runtime data: local files loaded at build time, no database required
 
 ## Project Structure
@@ -58,21 +62,28 @@ wind-fairy-tales/
 │  ├─ HomeCatalog.tsx
 │  ├─ StoryReader.tsx
 │  ├─ SiteChrome.tsx
+│  ├─ documentMetadata.ts
 │  ├─ languagePreference.ts
-│  └─ readingHistory.ts
+│  ├─ readingHistory.ts
+│  └─ safeStorage.ts
 ├─ content/
 │  ├─ fairy-tales.json
 │  ├─ stories.index.json
 │  ├─ source/{grimm,andersen,arabian}/*.md
 │  └─ translations/zh/{grimm,andersen,arabian}/*.md
 ├─ lib/
+│  ├─ arabianPictureBooks.ts
+│  ├─ pictureBookMetadata/
+│  ├─ pictureBooks.ts
 │  └─ stories.ts
 ├─ public/
-│  └─ brand/
+│  ├─ brand/
+│  └─ picture-books/{source}/{slug}/scene-XX.webp
 ├─ scripts/
 │  ├─ fetch-stories.mjs
 │  ├─ build-fairy-tales-json.mjs
-│  └─ check-data.mjs
+│  ├─ check-data.mjs
+│  └─ check-picture-books.mjs
 ├─ .env.example
 ├─ LICENSE
 ├─ next.config.ts
@@ -89,6 +100,20 @@ After editing Markdown content or `content/stories.index.json`, run:
 ```bash
 npm run data:bundle
 npm run data:check
+```
+
+Picture-book stories use a separate layer:
+
+- Final artwork lives under `public/picture-books/{source}/{slug}/scene-XX.webp`.
+- Scene metadata lives in `lib/pictureBooks.ts`, `lib/arabianPictureBooks.ts`, and `lib/pictureBookMetadata/`.
+- Each scene can define bilingual alt text, captions, and exact text ranges through `textRanges` or `textRangesByLanguage`.
+
+After changing content or picture-book metadata, run:
+
+```bash
+npm run lint
+npm run data:check
+npm run build
 ```
 
 ## Environment Variables
@@ -130,7 +155,7 @@ npm run build        # Build production output
 npm run start        # Start production server
 npm run data:fetch   # Fetch and rebuild content files and indexes
 npm run data:bundle  # Rebuild content/fairy-tales.json
-npm run data:check   # Validate content integrity
+npm run data:check   # Validate all content, picture-book metadata, and assets
 ```
 
 ## Deployment
@@ -156,8 +181,7 @@ For production self hosting, you can keep the process alive with `PM2` or `syste
 
 ## Roadmap
 
-- Current: text reading, bilingual switching, search, categories, recent reading, and day/night mode.
-- Future: comic-style story presentation.
+- Complete: bilingual reading, search, categories, recent reading, day/night mode, and picture-book presentation for every published story.
 
 ## License
 

@@ -168,7 +168,11 @@ function groupPictureBookText(paragraphs: string[], pictureBook: NonNullable<Sto
       .filter((item): item is string => Boolean(item))
   );
 
-  if (configuredGroups.every((group) => group.length > 0)) {
+  const normalizeText = (items: string[]) => items.join(" ").replace(/\s+/g, "");
+  const configuredText = normalizeText(configuredGroups.flat());
+  const sourceText = normalizeText(paragraphs);
+
+  if (configuredGroups.every((group) => group.length > 0) && configuredText === sourceText) {
     return configuredGroups;
   }
 

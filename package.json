@@ -10,7 +10,7 @@
     "lint": "tsc --noEmit",
     "data:fetch": "node scripts/fetch-stories.mjs && node scripts/build-fairy-tales-json.mjs",
     "data:bundle": "node scripts/build-fairy-tales-json.mjs",
-    "data:check": "node scripts/check-data.mjs"
+    "data:check": "node scripts/check-data.mjs && node scripts/check-picture-books.mjs"
   },
   "dependencies": {
     "lucide-react": "1.14.0",

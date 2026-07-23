@@ -241,4 +241,11 @@ And soon the winter was over, too.
 "Away! Away!" barked the Watchdog. But the
 little girls in the house sang:
 
+Oh, woodruff, spring up, fresh and proud, round about!
+And, willow tree, hang your woolen mitts out!
+Come, cuckoo and lark, come and sing!
+At February's close we already have spring.
+Tweet-tweet, cuckoo! I am singing with you.
+Come out, dear sun! Come often, skies of blue!
+
 And nobody thought any more about the Snow Man.

@@ -412,4 +412,4 @@ encircles the earth. Fishes and other sea creatures clash with
 it; they do not understand that thing from above. People's
 thoughts rush noiselessly, in all languages, through the serpent
 of science, for both good and evil; the most wondrous of the
-ocean's wonders is our time's -
+ocean's wonders is our time's great sea serpent.

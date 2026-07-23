@@ -16,10 +16,8 @@ const outputPath = path.join(contentDir, "fairy-tales.json");
 
 const classicSlugs = new Set([
   "aschenputtel",
-  "hansel_and_gretel",
   "little_red_cap",
   "rapunzel",
-  "rumpelstiltskin",
   "sleeping_beauty",
   "snow-white",
   "the_bremen_town_musicians",

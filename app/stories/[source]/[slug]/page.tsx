@@ -15,7 +15,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: StoryPageProps) {
   const { source, slug } = await params;
-  const story = getStory(source as StorySource, slug);
+  const story = getStory(source as StorySource, decodeURIComponent(slug));
 
   if (!story) {
     return {};
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: StoryPageProps) {
 
 export default async function StoryPage({ params }: StoryPageProps) {
   const { source, slug } = await params;
-  const story = getStory(source as StorySource, slug);
+  const story = getStory(source as StorySource, decodeURIComponent(slug));
 
   if (!story) {
     notFound();

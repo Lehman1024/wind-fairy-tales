@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "expectedCounts": {
-    "grimm": 201,
-    "andersen": 143,
+    "grimm": 196,
+    "andersen": 135,
     "arabian": 15,
-    "total": 359
+    "total": 346
   },
   "languages": [
     "zh",
@@ -426,37 +426,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_three_spinners",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/san_ge_fang_sha_nu"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/hansel_and_gretel",
-      "slug": "hansel_and_gretel",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Hansel and Gretel",
-        "zh": "汉赛尔与格莱特"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 2870,
-        "zhCharCount": 6694,
-        "paragraphCount": 35
-      },
-      "tags": [
-        "classic"
-      ],
-      "paths": {
-        "en": "content/source/grimm/hansel_and_gretel.md",
-        "zh": "content/translations/zh/grimm/hansel_and_gretel.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/hansel_and_gretel",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/han_sai_er_yu_ge_laite"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -1156,37 +1125,6 @@
       }
     },
     {
-      "id": "grimm/the_elves",
-      "slug": "the_elves",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The elves",
-        "zh": "两个神秘的小鞋匠"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 1173,
-        "zhCharCount": 998,
-        "paragraphCount": 10
-      },
-      "tags": [
-        "short"
-      ],
-      "paths": {
-        "en": "content/source/grimm/the_elves.md",
-        "zh": "content/translations/zh/grimm/the_elves.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_elves",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/liang_ge_shenmi_de_xiao_xiejiang"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/the_robber_bridegroom",
       "slug": "the_robber_bridegroom",
       "source": "grimm",
@@ -1302,37 +1240,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/frau_trude",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/te_lu_de_taitai"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/godfather_death",
-      "slug": "godfather_death",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Godfather Death",
-        "zh": "死神教父"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 1201,
-        "zhCharCount": 411,
-        "paragraphCount": 5
-      },
-      "tags": [
-        "short"
-      ],
-      "paths": {
-        "en": "content/source/grimm/godfather_death.md",
-        "zh": "content/translations/zh/grimm/godfather_death.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/godfather_death",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/sishen_jiaofu"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -1643,37 +1550,6 @@
       }
     },
     {
-      "id": "grimm/rumpelstiltskin",
-      "slug": "rumpelstiltskin",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Rumpelstiltskin",
-        "zh": "侏儒妖"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 1127,
-        "zhCharCount": 1666,
-        "paragraphCount": 15
-      },
-      "tags": [
-        "classic"
-      ],
-      "paths": {
-        "en": "content/source/grimm/rumpelstiltskin.md",
-        "zh": "content/translations/zh/grimm/rumpelstiltskin.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/rumpelstiltskin",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/zhuru_yao"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/roland",
       "slug": "roland",
       "source": "grimm",
@@ -1754,35 +1630,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_dog_and_the_sparrow",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/gou_he_maque"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/frederick_and_catherine",
-      "slug": "frederick_and_catherine",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Frederick and Catherine",
-        "zh": "弗雷德里克和凯瑟琳"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 2604,
-        "zhCharCount": 3376,
-        "paragraphCount": 8
-      },
-      "tags": [],
-      "paths": {
-        "en": "content/source/grimm/frederick_and_catherine.md",
-        "zh": "content/translations/zh/grimm/frederick_and_catherine.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/frederick_and_catherine",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/fu_lei_deli_ke_he_kaiselin"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -6144,35 +5991,6 @@
       }
     },
     {
-      "id": "andersen/a_story_from_the_sand_dunes",
-      "slug": "a_story_from_the_sand_dunes",
-      "source": "andersen",
-      "sourceLabel": "Andersen",
-      "title": {
-        "en": "A Story from the Sand Dunes",
-        "zh": "沙丘的故事"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 13314,
-        "zhCharCount": 7599,
-        "paragraphCount": 1281
-      },
-      "tags": [],
-      "paths": {
-        "en": "content/source/andersen/a_story_from_the_sand_dunes.md",
-        "zh": "content/translations/zh/andersen/a_story_from_the_sand_dunes.md"
-      },
-      "sourceUrls": {
-        "en": "https://andersen.sdu.dk/vaerk/hersholt/AStoryFromTheSandDunes_e.html",
-        "zh": null
-      },
-      "sourceNames": {
-        "en": "H.C. Andersen Center / SDU",
-        "zh": "来源于网络"
-      }
-    },
-    {
       "id": "andersen/a_string_of_pearls",
       "slug": "a_string_of_pearls",
       "source": "andersen",
@@ -6244,7 +6062,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4076,
-        "zhCharCount": 7184,
+        "zhCharCount": 7148,
         "paragraphCount": 379
       },
       "tags": [],
@@ -6419,12 +6237,12 @@
       "sourceLabel": "Andersen",
       "title": {
         "en": "Croak!",
-        "zh": "安徒生童话《谎报夏》"
+        "zh": "呱！"
       },
       "translationStatus": "complete",
       "stats": {
         "wordCount": 701,
-        "zhCharCount": 3331,
+        "zhCharCount": 1143,
         "paragraphCount": 71
       },
       "tags": [
@@ -6574,9 +6392,9 @@
       },
       "translationStatus": "complete",
       "stats": {
-        "wordCount": 1816,
-        "zhCharCount": 11603,
-        "paragraphCount": 175
+        "wordCount": 8339,
+        "zhCharCount": 14917,
+        "paragraphCount": 353
       },
       "tags": [],
       "paths": {
@@ -6751,12 +6569,11 @@
       },
       "translationStatus": "complete",
       "stats": {
-        "wordCount": 637,
+        "wordCount": 1139,
         "zhCharCount": 2232,
-        "paragraphCount": 71
+        "paragraphCount": 141
       },
       "tags": [
-        "short",
         "gentle"
       ],
       "paths": {
@@ -6920,37 +6737,6 @@
       }
     },
     {
-      "id": "andersen/lucky_peer",
-      "slug": "lucky_peer",
-      "source": "andersen",
-      "sourceLabel": "Andersen",
-      "title": {
-        "en": "Lucky Peer",
-        "zh": "幸运的贝儿"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 27617,
-        "zhCharCount": 1220,
-        "paragraphCount": 2761
-      },
-      "tags": [
-        "short"
-      ],
-      "paths": {
-        "en": "content/source/andersen/lucky_peer.md",
-        "zh": "content/translations/zh/andersen/lucky_peer.md"
-      },
-      "sourceUrls": {
-        "en": "https://andersen.sdu.dk/vaerk/hersholt/LuckyPeer_e.html",
-        "zh": null
-      },
-      "sourceNames": {
-        "en": "H.C. Andersen Center / SDU",
-        "zh": "来源于网络"
-      }
-    },
-    {
       "id": "andersen/moving_day",
       "slug": "moving_day",
       "source": "andersen",
@@ -6972,35 +6758,6 @@
       },
       "sourceUrls": {
         "en": "https://andersen.sdu.dk/vaerk/hersholt/MovingDay_e.html",
-        "zh": null
-      },
-      "sourceNames": {
-        "en": "H.C. Andersen Center / SDU",
-        "zh": "来源于网络"
-      }
-    },
-    {
-      "id": "andersen/ole_lukoie",
-      "slug": "ole_lukoie",
-      "source": "andersen",
-      "sourceLabel": "Andersen",
-      "title": {
-        "en": "Ole Lukoie",
-        "zh": "梦神"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 3746,
-        "zhCharCount": 6599,
-        "paragraphCount": 369
-      },
-      "tags": [],
-      "paths": {
-        "en": "content/source/andersen/ole_lukoie.md",
-        "zh": "content/translations/zh/andersen/ole_lukoie.md"
-      },
-      "sourceUrls": {
-        "en": "https://andersen.sdu.dk/vaerk/hersholt/OleLukoie_e.html",
         "zh": null
       },
       "sourceNames": {
@@ -7138,7 +6895,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 13083,
-        "zhCharCount": 8149,
+        "zhCharCount": 20566,
         "paragraphCount": 814
       },
       "tags": [],
@@ -7409,35 +7166,6 @@
       },
       "sourceUrls": {
         "en": "https://andersen.sdu.dk/vaerk/hersholt/TheBirdOfFolklore_e.html",
-        "zh": null
-      },
-      "sourceNames": {
-        "en": "H.C. Andersen Center / SDU",
-        "zh": "来源于网络"
-      }
-    },
-    {
-      "id": "andersen/the_bishop_of_börglum_and_his_men",
-      "slug": "the_bishop_of_börglum_and_his_men",
-      "source": "andersen",
-      "sourceLabel": "Andersen",
-      "title": {
-        "en": "The Bishop of Börglum and his Men",
-        "zh": "安徒生童话《伯尔厄隆的主教和他的亲眷》"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 2318,
-        "zhCharCount": 4399,
-        "paragraphCount": 221
-      },
-      "tags": [],
-      "paths": {
-        "en": "content/source/andersen/the_bishop_of_börglum_and_his_men.md",
-        "zh": "content/translations/zh/andersen/the_bishop_of_börglum_and_his_men.md"
-      },
-      "sourceUrls": {
-        "en": "https://andersen.sdu.dk/vaerk/hersholt/TheBishopOfBorglumAndHisM_e.html",
         "zh": null
       },
       "sourceNames": {
@@ -7961,9 +7689,9 @@
       },
       "translationStatus": "complete",
       "stats": {
-        "wordCount": 1533,
+        "wordCount": 1564,
         "zhCharCount": 2786,
-        "paragraphCount": 146
+        "paragraphCount": 154
       },
       "tags": [],
       "paths": {
@@ -8030,35 +7758,6 @@
       },
       "sourceUrls": {
         "en": "https://andersen.sdu.dk/vaerk/hersholt/TheFlyingTrunk_e.html",
-        "zh": null
-      },
-      "sourceNames": {
-        "en": "H.C. Andersen Center / SDU",
-        "zh": "来源于网络"
-      }
-    },
-    {
-      "id": "andersen/the_galoshes_of_fortune",
-      "slug": "the_galoshes_of_fortune",
-      "source": "andersen",
-      "sourceLabel": "Andersen",
-      "title": {
-        "en": "The Galoshes of Fortune",
-        "zh": "幸运的套鞋"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 10046,
-        "zhCharCount": 6783,
-        "paragraphCount": 981
-      },
-      "tags": [],
-      "paths": {
-        "en": "content/source/andersen/the_galoshes_of_fortune.md",
-        "zh": "content/translations/zh/andersen/the_galoshes_of_fortune.md"
-      },
-      "sourceUrls": {
-        "en": "https://andersen.sdu.dk/vaerk/hersholt/TheGaloshesOfFortune_e.html",
         "zh": null
       },
       "sourceNames": {
@@ -8136,7 +7835,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4412,
-        "zhCharCount": 8109,
+        "zhCharCount": 7510,
         "paragraphCount": 429
       },
       "tags": [],
@@ -8251,7 +7950,7 @@
       },
       "translationStatus": "complete",
       "stats": {
-        "wordCount": 3465,
+        "wordCount": 3467,
         "zhCharCount": 5596,
         "paragraphCount": 343
       },
@@ -8295,35 +7994,6 @@
       },
       "sourceUrls": {
         "en": "https://andersen.sdu.dk/vaerk/hersholt/TheHappyFamily_e.html",
-        "zh": null
-      },
-      "sourceNames": {
-        "en": "H.C. Andersen Center / SDU",
-        "zh": "来源于网络"
-      }
-    },
-    {
-      "id": "andersen/the_ice_maiden",
-      "slug": "the_ice_maiden",
-      "source": "andersen",
-      "sourceLabel": "Andersen",
-      "title": {
-        "en": "The Ice Maiden",
-        "zh": "冰姑娘"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 18654,
-        "zhCharCount": 8267,
-        "paragraphCount": 1846
-      },
-      "tags": [],
-      "paths": {
-        "en": "content/source/andersen/the_ice_maiden.md",
-        "zh": "content/translations/zh/andersen/the_ice_maiden.md"
-      },
-      "sourceUrls": {
-        "en": "https://andersen.sdu.dk/vaerk/hersholt/TheIceMaiden_e.html",
         "zh": null
       },
       "sourceNames": {
@@ -8465,11 +8135,10 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 940,
-        "zhCharCount": 1376,
+        "zhCharCount": 1439,
         "paragraphCount": 87
       },
       "tags": [
-        "short",
         "classic",
         "gentle",
         "bedtime"
@@ -8480,37 +8149,6 @@
       },
       "sourceUrls": {
         "en": "https://andersen.sdu.dk/vaerk/hersholt/TheLittleMatchGirl_e.html",
-        "zh": null
-      },
-      "sourceNames": {
-        "en": "H.C. Andersen Center / SDU",
-        "zh": "来源于网络"
-      }
-    },
-    {
-      "id": "andersen/the_marsh_kings_daughter",
-      "slug": "the_marsh_kings_daughter",
-      "source": "andersen",
-      "sourceLabel": "Andersen",
-      "title": {
-        "en": "The Marsh King's Daughter",
-        "zh": "沼泽王的女儿"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 14391,
-        "zhCharCount": 8433,
-        "paragraphCount": 1345
-      },
-      "tags": [
-        "princess"
-      ],
-      "paths": {
-        "en": "content/source/andersen/the_marsh_kings_daughter.md",
-        "zh": "content/translations/zh/andersen/the_marsh_kings_daughter.md"
-      },
-      "sourceUrls": {
-        "en": "https://andersen.sdu.dk/vaerk/hersholt/TheMarshKingsDaughter_e.html",
         "zh": null
       },
       "sourceNames": {
@@ -8676,9 +8314,9 @@
       },
       "translationStatus": "complete",
       "stats": {
-        "wordCount": 2626,
+        "wordCount": 4764,
         "zhCharCount": 9442,
-        "paragraphCount": 245
+        "paragraphCount": 434
       },
       "tags": [
         "bedtime"
@@ -8708,7 +8346,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3320,
-        "zhCharCount": 5889,
+        "zhCharCount": 6682,
         "paragraphCount": 344
       },
       "tags": [
@@ -9131,7 +8769,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2297,
-        "zhCharCount": 4336,
+        "zhCharCount": 4334,
         "paragraphCount": 210
       },
       "tags": [],
@@ -9189,7 +8827,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4726,
-        "zhCharCount": 1861,
+        "zhCharCount": 8064,
         "paragraphCount": 453
       },
       "tags": [],
@@ -9368,9 +9006,9 @@
       },
       "translationStatus": "complete",
       "stats": {
-        "wordCount": 1876,
+        "wordCount": 1923,
         "zhCharCount": 3241,
-        "paragraphCount": 194
+        "paragraphCount": 200
       },
       "tags": [],
       "paths": {
@@ -9427,11 +9065,10 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1642,
-        "zhCharCount": 329,
+        "zhCharCount": 2267,
         "paragraphCount": 159
       },
       "tags": [
-        "short",
         "classic",
         "adventure"
       ],
@@ -9605,7 +9242,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 572,
-        "zhCharCount": 1562,
+        "zhCharCount": 1506,
         "paragraphCount": 57
       },
       "tags": [
@@ -9818,7 +9455,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 6308,
-        "zhCharCount": 8180,
+        "zhCharCount": 11558,
         "paragraphCount": 590
       },
       "tags": [],
@@ -9828,35 +9465,6 @@
       },
       "sourceUrls": {
         "en": "https://andersen.sdu.dk/vaerk/hersholt/TheWildSwans_e.html",
-        "zh": null
-      },
-      "sourceNames": {
-        "en": "H.C. Andersen Center / SDU",
-        "zh": "来源于网络"
-      }
-    },
-    {
-      "id": "andersen/the_willothewisps_are_in_town",
-      "slug": "the_willothewisps_are_in_town",
-      "source": "andersen",
-      "sourceLabel": "Andersen",
-      "title": {
-        "en": "The Will-o'-the-Wisps Are in Town",
-        "zh": "鬼火进城了"
-      },
-      "translationStatus": "complete",
-      "stats": {
-        "wordCount": 5009,
-        "zhCharCount": 7737,
-        "paragraphCount": 486
-      },
-      "tags": [],
-      "paths": {
-        "en": "content/source/andersen/the_willothewisps_are_in_town.md",
-        "zh": "content/translations/zh/andersen/the_willothewisps_are_in_town.md"
-      },
-      "sourceUrls": {
-        "en": "https://andersen.sdu.dk/vaerk/hersholt/TheWillOTheWispsAreInTown_e.html",
         "zh": null
       },
       "sourceNames": {
@@ -9934,7 +9542,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 819,
-        "zhCharCount": 1811,
+        "zhCharCount": 1774,
         "paragraphCount": 79
       },
       "tags": [
@@ -9994,7 +9602,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4242,
-        "zhCharCount": 7111,
+        "zhCharCount": 7802,
         "paragraphCount": 391
       },
       "tags": [

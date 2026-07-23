@@ -25,6 +25,10 @@ I'm sure I'm the happiest being in the world!"
 know the world the way we do. There are knots in us." And then
 they creaked out dolefully:
 
+> Snip, snap, snurre,
+> Basse lurre!
+> The ballad is over!
+
 "No, it's not," said the flax. "The sun will shine
 tomorrow, and the rain is so good for me, I can hear myself grow;
 I can feel that I'm in blossom. Who could ever be as happy
@@ -54,6 +58,9 @@ field was made into one piece of cloth.
 "But this is amazing!" cried the flax. "I never should have
 expected it! How lucky I am! What nonsense the hedge stakes used
 to talk with their,
+
+> Snip, snap, snurre,
+> Basse lurre!
 
 "Why, the ballad is by no means over! No, it is just
 beginning! This is wonderful! I've suffered, yes, but
@@ -169,6 +176,10 @@ again. Wherever their feet touched, their footprints, the tiny
 red sparks, could be seen. Thus the children came out of school,
 and the schoolmaster came last. It was a pleasure to watch, and
 the children of the house sang over the dead ashes:
+
+> Snip, snap, snurre,
+> Basse lurre!
+> The ballad is over!
 
 But the tiny invisible beings cried, "The ballad is
 never over! That is the best of all! We know that, and therefore

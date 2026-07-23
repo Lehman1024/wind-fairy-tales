@@ -2,27 +2,30 @@
 
 简体中文 / [English](./README.md)
 
-追风童话故事集是一个基于 `Next.js 16 + TypeScript` 搭建的双语童话文本阅读站，聚合格林童话、安徒生童话与一千零一夜。网站默认使用中文，顶部导航可以切换英文。
+追风童话故事集是一个基于 `Next.js 16 + TypeScript` 搭建的双语童话阅读站，聚合格林童话、安徒生童话与一千零一夜。网站默认使用中文，顶部导航可以切换英文。
 
-当前版本专注文本阅读。后续保留漫画版方向。
+每个故事都配有完整文本阅读器与绘本场景阅读，绘本包含中英文场景文本范围和插图资源。
 
 ## 功能特性
 
 - 支持中文 / English 语种切换。
 - 按 `格林`、`安徒生`、`一千零一夜` 分类浏览。
+- 已完成故事支持绘本模式，包含中英文场景文本范围和响应式插图版面。
 - 支持标题、来源、标签和故事元信息的本地搜索。
 - 支持阅读进度、最近阅读、返回顶部、日夜间模式。
-- 故事正文使用 Markdown 独立维护，JSON 只保存索引信息。
+- 故事正文使用 Markdown 独立维护，JSON 保存索引信息，TypeScript 保存绘本元数据。
 - 静态内容架构，无需数据库，适合部署到 Vercel。
 
 ## 当前数据规模
 
 | 类型 | 数量 | 状态 |
 | --- | ---: | --- |
-| 格林童话 | 201 | 中英文双语文本 |
-| 安徒生童话 | 143 | 中英文双语文本 |
-| 一千零一夜 | 15 | 中英文双语文本 |
-| 合计 | 359 | 全部支持中英切换 |
+| 格林童话 | 196 | 已完成双语绘本 |
+| 安徒生童话 | 135 | 已完成双语绘本 |
+| 一千零一夜 | 15 | 已完成双语绘本 |
+| 合计 | 346 | 全部支持中英切换 |
+
+全部已发布故事均已具备完整绘本元数据和插图。
 
 ## 数据来源与声明
 
@@ -43,6 +46,7 @@
 - 样式：全局 CSS 变量与响应式 CSS
 - 图标：`lucide-react`
 - 内容格式：Markdown 正文 + JSON 索引
+- 绘本资源：TypeScript 场景元数据 + 静态 WebP 图片
 - 数据读取：构建期读取本地文件，不依赖数据库或后台服务
 
 ## 项目结构
@@ -58,21 +62,28 @@ wind-fairy-tales/
 │  ├─ HomeCatalog.tsx
 │  ├─ StoryReader.tsx
 │  ├─ SiteChrome.tsx
+│  ├─ documentMetadata.ts
 │  ├─ languagePreference.ts
-│  └─ readingHistory.ts
+│  ├─ readingHistory.ts
+│  └─ safeStorage.ts
 ├─ content/
 │  ├─ fairy-tales.json
 │  ├─ stories.index.json
 │  ├─ source/{grimm,andersen,arabian}/*.md
 │  └─ translations/zh/{grimm,andersen,arabian}/*.md
 ├─ lib/
+│  ├─ arabianPictureBooks.ts
+│  ├─ pictureBookMetadata/
+│  ├─ pictureBooks.ts
 │  └─ stories.ts
 ├─ public/
-│  └─ brand/
+│  ├─ brand/
+│  └─ picture-books/{source}/{slug}/scene-XX.webp
 ├─ scripts/
 │  ├─ fetch-stories.mjs
 │  ├─ build-fairy-tales-json.mjs
-│  └─ check-data.mjs
+│  ├─ check-data.mjs
+│  └─ check-picture-books.mjs
 ├─ .env.example
 ├─ LICENSE
 ├─ next.config.ts
@@ -89,6 +100,20 @@ wind-fairy-tales/
 ```bash
 npm run data:bundle
 npm run data:check
+```
+
+绘本故事使用单独的接入层：
+
+- 最终插图资源存放在 `public/picture-books/{source}/{slug}/scene-XX.webp`。
+- 场景元数据维护在 `lib/pictureBooks.ts`、`lib/arabianPictureBooks.ts` 与 `lib/pictureBookMetadata/`。
+- 每个场景可以配置中英文 alt、caption，以及通过 `textRanges` 或 `textRangesByLanguage` 精确绑定原文范围。
+
+调整内容或绘本元数据后，执行：
+
+```bash
+npm run lint
+npm run data:check
+npm run build
 ```
 
 ## 环境变量
@@ -130,7 +155,7 @@ npm run build        # 构建生产包
 npm run start        # 以生产模式启动
 npm run data:fetch   # 抓取/整理来源文本并重建内容和索引
 npm run data:bundle  # 重建 content/fairy-tales.json
-npm run data:check   # 校验数据完整性
+npm run data:check   # 校验内容、绘本元数据与插图资源完整性
 ```
 
 ## 部署
@@ -156,8 +181,7 @@ npm run start
 
 ## Roadmap
 
-- 当前版本：文本阅读、中英切换、搜索、分类、最近阅读、日夜间模式。
-- 后续方向：漫画版故事呈现。
+- 已完成：每个已发布故事均支持双语阅读、搜索、分类、最近阅读、日夜间模式与绘本场景阅读。
 
 ## 开源协议
 

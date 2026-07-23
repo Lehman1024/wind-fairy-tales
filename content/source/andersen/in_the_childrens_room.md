@@ -58,7 +58,14 @@ all brand-new! Now listen to the program."
 Then Grandpapa took up a newspaper, and
 pretended to be reading from it:
 
+THE PIPE HEAD AND THE GOOD HEAD
+
 A Family Drama in One Act
+
+CHARACTERS
+
+MR. PIPE HEAD, a father	MR. WAISTCOAT, a lover
+MISS GLOVE, a daughter	MR. BOOT, a suitor
 
 "Now we're ready to start. The curtain
 rises! But we don't have any curtain, so it's up
@@ -92,3 +99,96 @@ little Anna. "I've heard that's the nicest way."
 "Oh, they can do that, too," said Grandfather.
 "And if the public wants it, they'll do it. Just look at
 little Miss Glove, pointing her fingers!
+
+A glove without a mate;
+That's forever my fate!
+
+Ah!
+
+I can't get over it!
+I think my skin will split!
+
+Bah!
+
+"It was Father Pipe Head who said, 'Bah!' And now Mr.
+Waistcoat speaks:
+
+Oh, beautiful Glove,
+You must be my love,
+Though you're from Spain
+And I'm Holger the Dane!
+
+"When Mr. Boot hears this he kicks up his heels, jingles
+his spurs, and knocks down three of our side wings."
+
+"This is such wonderful fun!" said little Anna.
+
+"Quiet, quiet!" said Grandfather. "Silent approval will
+show that you belong to the educated public in the front rows.
+Now Miss Glove sings her great aria with a break in her voice:
+
+I have no voice;
+I can crow, but that's all;
+Caw, caw-in the lofty hall!
+
+"Now comes the really exciting part, little Anna. This is
+the most important scene in the whole play. Mr. Waistcoat
+unbuttons himself and addresses his speech to you out front, so
+that you will applaud. But don't do it; it's more refined not to.
+Hear how his silk cloth rustles.
+
+" 'I am driven to extremities! Take care of yourself!
+Here's my plot! You are the pipe head, and I am the good head.
+Zip! and away you go!'
+
+"Did you see that, little Anna!" said Grandfather.
+"That's a most delightful comic scene; Mr. Waistcoat seized the
+old Pipe Head and put him into his pocket! There he lies, and Mr.
+Waistcoat speaks:
+
+" 'Aha, you are in my pocket now, in my deepest pocket!
+You will never come out unless you promise to unite me to your
+daughter, Miss Left-hand Glove. I hold out my right hand!' "
+
+"My, that's awfully pretty!" said little Anna.
+
+"And now old Pipe Head replies:
+
+I'm getting so awfully dizzy!
+Unlike before, I'm not busy.
+Gone is my humor, I fear.
+Never have I felt so queer.
+Without my stem here I feel so frail.
+Take me from your pocket without fail,
+And you shall have my daughter here,
+To marry and to hold dear.
+
+"Is the play over already?" said little Anna.
+
+"Certainly not," said Grandfather. "It's just all over
+with Mr. Boot. Now the lovers kneel and one of them sings:
+
+Father!
+
+and the other:
+
+Mr. Pipe Head, do as you oughter,
+Bless your son and daughter!
+
+"They receive his blessing and celebrate their wedding, and
+all the furniture sings in chorus:
+
+Clinks and clanks,
+A thousand thanks,
+And now our play is over!
+
+"And now we can applaud," said Grandfather. "We'll bring
+them all out for a curtain call, and the pieces of furniture, too,
+for they're made of mahogany."
+
+"And isn't our play just as good as the ones you see in a
+real theater?"
+
+"Our play is much better!" said Grandfather. "It's
+shorter; the admission was free; and it has passed away the time
+before our tea!"

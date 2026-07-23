@@ -42,6 +42,11 @@ make light of the pebersvend, the bachelor; they tell him
 to put on his nightcap, pull it down over his eyes, and go to
 bed.
 
+Saw, saw the wood!
+His bed feels so good!
+The pebersvend wears a nightcap on his head,
+And must himself light the candle by his bed.
+
 Yes, they sing this about the pebersvend and thus make
 fun of him and his nightcap - only because they know so little
 about either. Ah, but such a nightcap one must never wish for!
@@ -276,3 +281,215 @@ so lovely and yet so sad - but his and Molly's story should never
 be sad; and then he would gaily whistle a song by Walther von der
 Vogelweide, the minnesinger. "Under the lime tree on the heath,"
 it began, and its chorus was so pretty:
+
+Out in the wood, in the quiet dale,
+Tandarai!
+Sang so sweetly the nightingale!
+
+This song was continually on his lips. He sang and whistled it
+all through one bright moonlit night as he rode along the deep
+defile, on the road to Weimar, to visit Molly. He wanted to arrive
+unexpectedly, and so he did.
+
+He was welcomed warmly, with goblets full of wine, friendly
+company, a comfortable room, and a good bed, and yet it wasn't as
+he had imagined it. He did not understand himself or the others,
+but we can easily understand it. One can so often stay in a home
+with a family without taking root in any way; one talks as people
+talk in a carriage; one knows the people as people know each other
+in a carriage; mutual annoyances become irritations, until one
+wishes either oneself or one's neighbor were far away. It was
+something like this that Anton felt.
+
+"I am an honest girl," Molly finally said to him, "and I want to
+tell you the truth. Much has changed since we were together as
+children; things are different, both inside and outside us. Habit
+and will have no control over our hearts. Anton, I don't want you
+to hate me, but soon I shall be far away from here. Believe me, I
+shall always think kindly of you, but love you - the way I know
+now I can love someone else - that I can't do. I never have loved
+you that way. You must reconcile yourself to this. Farewell,
+Anton!"
+
+And Anton bade her farewell; he shed no tears, even though he felt
+he was no longer Molly's friend. The red-hot bar of iron and the
+frozen bar of iron will both tear the skin from our lips if we kiss
+them; Anton was as wild with hatred now as he had been with love
+before.
+
+It didn't take Anton nearly the usual twenty-four hours to ride
+home to Eisenach, but his poor horse was ruined by his speed. "What
+does it matter?" he said. "I'm ruined, and I'll ruin everything
+that reminds me of her - Lady Venus, the false heathen! I shall cut
+down and smash the apple tree and tear up its roots; never shall it
+bloom or bear fruit again!"
+
+But the apple tree was not felled; he himself was felled by a fever
+and brought to his bed. What could help him to rise again? A
+medicine was brought to him, the bitterest to be found, but with
+power to strengthen the sick body and the diseased mind.
+
+Anton's father was no longer a rich merchant; dark days of trial
+were waiting at the door; misfortune, like a flood, poured in and
+streamed over the once rich house. The father had become a poor
+man, shattered by sadness and anxiety, and Anton had other things
+to occupy his mind besides his love grief and anger against Molly.
+He had to be both father and mother in that house; he had to keep
+things in order, to help in every way, really to pitch in and work;
+he even had to go out into the world and earn his bread.
+
+He traveled to Bremen. There he experienced many a day of poverty
+and hardship, and these either strengthen or weaken the heart. How
+very different the world of real men and women was from the
+imaginary world of his childhood! What were the songs of the
+minnesingers to him now? Just so many empty words! Sometimes he
+felt that way, but then sometimes the old songs would sound in his
+soul again, and he would become pious in his attitude.
+
+"God's will is best," he would then say. "It was good that our
+Lord did not let the heart of Molly cling to me, for how would it
+have ended, now that fortune has turned against me? She gave me up
+before she knew of this misfortune. Our Lord has been merciful
+toward me; all has been for the best, all things are ordered
+wisely. And she could not help herself; it was wrong of me to feel
+so bitter and angry!"
+
+And years passed: Anton's father was dead, and now strangers lived
+in the old house. Yet Anton was to see his old home once more, for
+his wealthy master sent him on a journey that took him through his
+native town, Eisenach. Old Wartburg stood unchanged on the
+mountain, with its "Monk and Nun" carved in stone; the mighty oak
+trees lent the same majestic splendor to it all as they had in the
+time of his childhood; the Mountain of Venus still gleamed gray in
+its barrenness. He would gladly have said, "Lady Venus, Lady Venus!
+Open your mountain and take me in! Then, at least, I shall remain
+in my own country!" But that was a sinful thought, and so he
+crossed himself. A little bird was singing at a near-by bush, and
+this turned Anton's thoughts to the old minnesong.
+
+Out in the wood, in the quiet dale,
+Tandarai!
+How sweetly sang the nightingale!
+
+He recalled so many things as he stood here and saw once again the
+home of his childhood; he was looking at it through a veil of
+tears. The house stood exactly as before, but the garden had been
+laid out anew; a road now crossed a corner of it, and the apple
+tree, which he had never destroyed, now was on the other side of
+the road. The sun shone on it and the dew fell on it as before; the
+weight of its rich fruit bowed its branches almost to the earth.
+"It thrives," he said, "and that is good." However, one of the
+large branches of the tree had been broken off, the victim of cruel
+hands - but then, of course, the tree now stood close to the road.
+
+"People tear off its blossoms without a word of thanks. They steal
+the fruit and break off the branches; one could say, speaking of a
+tree, as we do of a human, that at the tree's cradle no song was
+sung about what would be its fate. Its story began so delightfully,
+and what has happened to it? It's forsaken and forgotten, an
+orchard tree standing by a ditch along a highway! There it stands
+without protection - plucked at and broken! It won't die of that,
+but every year there will be fewer blossoms, and soon there will be
+no fruit at all - and, yes, then its story will be ended." Thus
+thought Anton under the old apple tree.
+
+And these later were his thoughts on many a night in the lonely
+little room in the Street of Small Houses in Copenhagen. His
+wealthy master, a merchant of Bremen, had sent him there with the
+understanding that he would not marry. "Marry, indeed! Ha! Ha! and
+Anton had laughed a strange and bitter laugh.
+
+Winter had come early, and it was freezing cold. There was a
+snowstorm, so everyone not compelled to go out remained indoors.
+Thus it happened that Anton's neighbors didn't notice that his
+booth was not open for two whole days. Nor did he show himself, for
+who would go out in such weather if he didn't have to? These were
+gray, gloomy days. In the booth, where, of course, the windows were
+not made of glass, it appeared to be either twilight or dark night.
+During these two days old Anton never left his bed, for the bitter
+cold had sapped his strength and numbed his limbs. The old
+bachelor, the pebersvend, lay forsaken and unable to do more for
+himself than reach the water pitcher beside his bed, and now the
+last drop was gone. It was not a fever, not an illness; it was
+simply old age that had laid him low. There was almost continuous
+night about him where he lay. A tiny spider, which he couldn't see,
+contentedly and diligently spun its web above him, as if preparing
+some fine new crape for mourning, in case his old eyes should close
+in death.
+
+Long and dull were the hours; he had no tears, and he felt no pain.
+Molly was far from his thoughts now; it seemed that he no longer
+was a part of the world and its tumult, that he lay somewhere
+beyond it, with no one to remember him. For a moment he felt hunger
+and thirst - yes, that was painful! - but no one came to help him,
+and no one was going to come.
+
+His thoughts turned to others who had suffered; he remembered that
+the holy Elisabeth, the patron saint of his homeland, the
+magnanimous sovereign of Thuringia, had visited the humblest
+cottages and administered comfort and nourishment to the sick and
+needy. His thoughts brightened as he reflected upon her good deeds;
+he recalled the pious words of hope and trust in God which she had
+spoken to those poor sufferers, how she had bound up their wounds
+and brought food to the hungry, although her cruel husband had
+forbidden it. He remembered the legend about her - how, as she
+passed along with a basket packed with food and wine, her husband,
+who had been following her, suddenly rushed forward and asked her
+angrily what it was she carried in her basket. Terrified, she
+replied, "These are only roses I have picked in the garden."
+Whereupon he tore back the cloth from the basket - and, lo, a
+miracle had been performed for the pious woman - the bread, the
+wine, and all else in the basket had been changed into the loveliest
+roses!
+
+Thus lived the gentle saint in the thoughts of old Anton, and thus
+she stood vividly before his failing eyes, beside his bed in the
+wretched wooden booth in the land of Denmark. He uncovered his head
+and looked up into her kindly eyes; brightness surrounded him, and
+sweet, fragrant roses sprang up all about him! Then a different
+fragrance, that of apple blossoms, reached him; he saw a flowering
+apple tree, and it was spreading its branches over him; it was the
+tree that had grown from the little seed he and Molly had planted.
+
+And the tree sprinkled its fragrant petals upon him, and they cooled
+his hot forehead; they fell upon his parched lips and seemed to
+strengthen him like wine and bread; they fell upon his breast, and
+now he felt so relieved, so protected, and wanted to sleep.
+
+"Now I'll sleep," he whispered softly. "Sleep will be good for me;
+tomorrow I shall be up again, well and strong. Beautiful, beautiful!
+The apple tree planted in love! I can see it now in glory!" And
+then he slept.
+
+The next day - the third after his booth had been closed - the snow
+ceased, and old Anton's neighbor from across the way came to see
+what had happened to him. There he lay, dead, holding between his
+clasped hands his old nightcap. He did not wear this one when he
+lay in his coffin; he had another, clean and white, on then.
+
+Where were now the tears he had shed? What had become of the pearls
+of his memories? They were left in his nightcap, and in the cap
+they remained, for the genuine ones are never lost in the washing.
+The old thoughts, the old dreams, all were left in the nightcap of
+the pebersvend. Don't wish for that nightcap for yourself! It will
+make your forehead too hot, your pulse race too fast, and will
+bring dreams as vivid as reality.
+
+This was experienced by the first man who wore the cap after Anton,
+though this was half a century later. He was the burgomaster himself,
+a very prosperous man, with a wife and eleven children; but he
+promptly dreamed of unhappy love, bankruptcy, and hard times.
+
+"Oh, how hot this nightcap makes you!" he said, tearing it off, as
+one pearl after another trickled down and glittered before his eyes.
+"It must be the gout!" said the burgomaster. "Something glitters
+before my eyes!"
+
+What he saw were tears shed half a hundred years before - shed by
+old Anton of Eisenach.
+
+Everyone who later wore the nightcap had visions and dreams. The
+life of each became like Anton's. This grew to be quite a story -
+in fact, many stories - but we shall leave it to others to tell
+these. We have told the first of them, and we conclude with these
+words - don't ever wish for the nightcap of the pebersvend.

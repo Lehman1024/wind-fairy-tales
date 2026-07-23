@@ -496,7 +496,7 @@ she had already finished. One of the huntsmen had brought these
 with him as curiosities.
 
 "Here you may dream that you are back in your old
-home," the King told her. Here is the work that you were doing
+home," the King told her. "Here is the work that you were doing
 there, and surrounded by all your splendor here it may amuse you
 to think of those times."
 
@@ -513,7 +513,7 @@ ear, but they did not reach his heart. The wedding was to take
 place. The archbishop himself had to place the crown on her head.
 Out of spite, he forced the tight circlet so low on her
 forehead that it hurt her. But a heavier band
-encircled her heart, and; the sorrow she felt for her brothers
+encircled her heart, and the sorrow she felt for her brothers
 kept her from feeling any hurt of the flesh. Her lips were mute,
 for one single word would mean death to her brothers, but her
 eyes shone with love for the kind and handsome King who did his
