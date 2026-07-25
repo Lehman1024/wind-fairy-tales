@@ -23,7 +23,6 @@ import {
   Search,
   Sparkles,
   Tag,
-  WandSparkles,
   X
 } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -32,7 +31,6 @@ import { syncDocumentMetadata } from "./documentMetadata";
 import { localizedHref, readPreferredLanguage, savePreferredLanguage, syncDocumentLanguage } from "./languagePreference";
 import { readReadingHistory, type ReadingHistoryItem } from "./readingHistory";
 import { FloatingTopButton, SiteFooter, SiteNav, useSiteTheme } from "./SiteChrome";
-import { PageLoader } from "./PageLoader";
 
 type SourceFilter = "all" | "grimm" | "andersen" | "arabian";
 type IntentFilter = "all" | StoryIntentTag;
@@ -77,15 +75,26 @@ const STORIES_PER_BATCH = 24;
 
 const recommendationSlugs = [
   "the_emperors_new_clothes",
+  "snow-white",
   "the_little_match_girl",
   "the_ugly_duckling",
-  "aschenputtel",
+  "aschenputtel"
+];
+
+const priorityStorySlugs = [
+  ...recommendationSlugs,
   "little_red_cap",
-  "snow-white",
   "sleeping_beauty",
+  "the_frog_king_or_iron_henry",
+  "rapunzel",
+  "the_princess_on_the_pea",
+  "thumbelina",
+  "the_tinder_box",
   "aladdin_and_the_wonderful_lamp",
   "the_story_of_ali_baba_and_the_forty_thieves"
 ];
+
+const priorityStoryIndex = new Map(priorityStorySlugs.map((slug, index) => [slug, index]));
 
 const pageMetadata = {
   zh: {
@@ -177,6 +186,10 @@ function compareStoryTitles(a: StorySummary, b: StorySummary, language: Language
     numeric: true,
     sensitivity: "base"
   });
+}
+
+function storyPriority(story: StorySummary) {
+  return priorityStoryIndex.get(story.slug) ?? Number.MAX_SAFE_INTEGER;
 }
 
 function sortOrderLabel(sortMode: SortMode, sortOrder: SortOrder, language: LanguageMode) {
@@ -299,7 +312,7 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
       recommendationSlugs
         .map((slug) => stories.find((story) => story.slug === slug))
         .filter((story): story is StorySummary => Boolean(story))
-        .slice(0, 4),
+        .slice(0, 5),
     [stories]
   );
 
@@ -325,6 +338,13 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
 
     return [...filtered].sort((a, b) => {
       const titleCompare = compareStoryTitles(a, b, language);
+
+      if (sortMode === "name" && sortOrder === "asc") {
+        const priorityCompare = storyPriority(a) - storyPriority(b);
+        if (priorityCompare !== 0) {
+          return priorityCompare;
+        }
+      }
 
       if (sortMode === "name") {
         return titleCompare * direction || a.id.localeCompare(b.id);
@@ -381,7 +401,7 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
     <div className="search-field">
       <Search aria-hidden="true" size={18} />
       <input
-        aria-label="Search stories"
+        aria-label={language === "zh" ? "搜索故事" : "Search stories"}
         placeholder={language === "zh" ? "搜索标题、来源或主题" : "Search titles, sources, or moods"}
         value={query}
         onChange={(event) => setQuery(event.target.value)}
@@ -396,7 +416,6 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
 
   return (
     <main className={`page ${nightMode ? "page--night" : ""}`}>
-      {!isReady ? <PageLoader language={language} overlay /> : null}
       <SiteNav
         homeHref={localizedHref("/", language, catalogParams)}
         language={language}
@@ -468,15 +487,16 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
         </section>
       ) : null}
 
-      <section className="toolbar" aria-label="Catalog controls">
+      <section className="toolbar" aria-label={language === "zh" ? "目录筛选" : "Catalog controls"}>
         <div className="toolbar-search">{searchBox}</div>
 
-        <div className="segmented-control" aria-label="Source filter">
+        <div className="segmented-control" aria-label={language === "zh" ? "故事来源筛选" : "Source filter"}>
           {sourceTabs.map((tab) => (
             <button
               className={source === tab.value ? "is-active" : ""}
               key={tab.value}
               onClick={() => setSource(tab.value)}
+              aria-pressed={source === tab.value}
               type="button"
             >
               <BookOpen aria-hidden="true" size={16} />
@@ -491,6 +511,7 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
               className={activeIntent === tab.value ? "is-active" : ""}
               key={tab.value}
               onClick={() => setActiveIntent(tab.value)}
+              aria-pressed={activeIntent === tab.value}
               type="button"
             >
               <Tag aria-hidden="true" size={15} />
@@ -517,6 +538,7 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
                 className={sortMode === tab.value ? "is-active" : ""}
                 key={tab.value}
                 onClick={() => setSortMode(tab.value)}
+                aria-pressed={sortMode === tab.value}
                 type="button"
               >
                 {language === "zh" ? tab.zh : tab.en}
@@ -537,6 +559,23 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
               ? `当前按${sortMode === "name" ? "标题" : "篇幅"}${sortOrder === "asc" ? "升序" : "降序"}排列`
               : `Now sorting by ${sortMode === "name" ? "title" : "length"}, ${sortOrder === "asc" ? "ascending" : "descending"}`}
           </span>
+          <label className="sort-select-label">
+            <span>{language === "zh" ? "排序方式" : "Sort stories"}</span>
+            <select
+              className="sort-select"
+              onChange={(event) => {
+                const [nextMode, nextOrder] = event.target.value.split("-") as [SortMode, SortOrder];
+                setSortMode(nextMode);
+                setSortOrder(nextOrder);
+              }}
+              value={`${sortMode}-${sortOrder}`}
+            >
+              <option value="name-asc">{language === "zh" ? "标题：A 到 Z" : "Title: A to Z"}</option>
+              <option value="name-desc">{language === "zh" ? "标题：Z 到 A" : "Title: Z to A"}</option>
+              <option value="length-asc">{language === "zh" ? "篇幅：由短到长" : "Length: shortest first"}</option>
+              <option value="length-desc">{language === "zh" ? "篇幅：由长到短" : "Length: longest first"}</option>
+            </select>
+          </label>
         </div>
       </section>
 
@@ -548,9 +587,6 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
               href={localizedHref(`/stories/${story.source}/${story.slug}`, language, catalogParams)}
               key={story.id}
             >
-              <span className="story-card__sparkle" aria-hidden="true">
-                <WandSparkles size={18} />
-              </span>
               <div>
                 <div className="story-card__source">{sourceName(story, language)}</div>
                 <h2>{storyTitle(story, language)}</h2>

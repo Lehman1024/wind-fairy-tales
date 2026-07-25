@@ -58,7 +58,7 @@ export function useSiteTheme() {
 
 export function SiteNav({ homeHref, language, nightMode, onHomeClick, onLanguageChange, onThemeToggle }: SiteNavProps) {
   return (
-    <nav className="site-nav" aria-label="Primary navigation">
+    <nav className="site-nav" aria-label={language === "zh" ? "主导航" : "Primary navigation"}>
       <Link className="site-brand" href={homeHref} onClick={onHomeClick}>
         <img src="/brand/favicon.svg" alt="" />
         <span>{language === "zh" ? "追风童话故事集" : "Wind Fairy Tales"}</span>
@@ -73,11 +73,23 @@ export function SiteNav({ homeHref, language, nightMode, onHomeClick, onLanguage
           {nightMode ? <Sun aria-hidden="true" size={16} /> : <Moon aria-hidden="true" size={16} />}
           <span>{language === "zh" ? (nightMode ? "日间" : "夜间") : nightMode ? "Day" : "Night"}</span>
         </button>
-        <div className="language-switch" aria-label="Language switch">
-          <button className={language === "zh" ? "is-active" : ""} onClick={() => onLanguageChange("zh")} type="button">
+        <div className="language-switch" aria-label={language === "zh" ? "语言切换" : "Language switch"}>
+          <button
+            aria-label={language === "zh" ? "切换为中文" : "Switch to Chinese"}
+            aria-pressed={language === "zh"}
+            className={language === "zh" ? "is-active" : ""}
+            onClick={() => onLanguageChange("zh")}
+            type="button"
+          >
             中
           </button>
-          <button className={language === "en" ? "is-active" : ""} onClick={() => onLanguageChange("en")} type="button">
+          <button
+            aria-label={language === "zh" ? "切换为英文" : "Switch to English"}
+            aria-pressed={language === "en"}
+            className={language === "en" ? "is-active" : ""}
+            onClick={() => onLanguageChange("en")}
+            type="button"
+          >
             EN
           </button>
         </div>

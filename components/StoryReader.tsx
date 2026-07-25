@@ -12,9 +12,10 @@ import Link from "next/link";
 import {
   ArrowLeft,
   ArrowRight,
+  ArrowLeftRight,
   BookOpen,
   Feather,
-  Languages
+  Timer
 } from "lucide-react";
 import { useEffect, useRef, useState, type MouseEvent } from "react";
 import type { LanguageMode, StoryDetail } from "../lib/stories";
@@ -22,7 +23,6 @@ import { syncDocumentMetadata } from "./documentMetadata";
 import { localizedHref, readPreferredLanguage, savePreferredLanguage, syncDocumentLanguage } from "./languagePreference";
 import { readReadingHistory, saveReadingProgress } from "./readingHistory";
 import { FloatingTopButton, SiteFooter, SiteNav, useSiteTheme } from "./SiteChrome";
-import { PageLoader } from "./PageLoader";
 
 type StoryReaderProps = {
   story: StoryDetail;
@@ -30,6 +30,44 @@ type StoryReaderProps = {
 
 type PictureBookScene = NonNullable<StoryDetail["pictureBook"]>["scenes"][number];
 type PictureBookTextRange = NonNullable<PictureBookScene["textRanges"]>[number];
+type PictureBookLayout = "paged" | "spread";
+
+type PictureBookIllustrationProps = {
+  alt: string;
+  eager: boolean;
+  src: string;
+  statusLabel: string;
+};
+
+function PictureBookIllustration({ alt, eager, src, statusLabel }: PictureBookIllustrationProps) {
+  const [isLoaded, setIsLoaded] = useState(false);
+  const [hasError, setHasError] = useState(false);
+
+  return (
+    <div
+      aria-busy={!isLoaded}
+      className={`picture-book-image ${isLoaded ? "is-loaded" : ""} ${hasError ? "has-error" : ""}`}
+    >
+      <div aria-hidden="true" className="picture-book-image__placeholder">
+        <span className="picture-book-image__glow" />
+        <span className="picture-book-image__status">{statusLabel}</span>
+      </div>
+      <img
+        alt={alt}
+        decoding="async"
+        height={1086}
+        loading={eager ? "eager" : "lazy"}
+        onError={() => {
+          setHasError(true);
+          setIsLoaded(true);
+        }}
+        onLoad={() => setIsLoaded(true)}
+        src={src}
+        width={1448}
+      />
+    </div>
+  );
+}
 
 function sourceName(story: StoryDetail, language: LanguageMode) {
   if (language === "en") return story.sourceLabel;
@@ -58,6 +96,12 @@ function readCatalogParams() {
 
 function textWeight(text: string) {
   return Array.from(text).length;
+}
+
+function readingMinutes(story: StoryDetail, language: LanguageMode) {
+  const contentLength = language === "zh" && story.body.zh.length ? story.zhCharCount : story.wordCount;
+  const pace = language === "zh" ? 450 : 220;
+  return Math.max(1, Math.ceil(contentLength / pace));
 }
 
 function distributeTextItems(items: string[], groupCount: number) {
@@ -175,8 +219,10 @@ function groupPictureBookText(paragraphs: string[], pictureBook: NonNullable<Sto
 export function StoryReader({ story }: StoryReaderProps) {
   const [language, setLanguage] = useState<LanguageMode>("zh");
   const [catalogParams, setCatalogParams] = useState<Record<string, string>>({});
+  const [pictureBookLayout, setPictureBookLayout] = useState<PictureBookLayout>("paged");
+  const [pictureBookPage, setPictureBookPage] = useState(0);
+  const [isCompactViewport, setIsCompactViewport] = useState(false);
   const [progress, setProgress] = useState(0);
-  const [isReady, setIsReady] = useState(false);
   const { nightMode, toggleTheme } = useSiteTheme();
   const resumePendingRef = useRef(false);
   const paragraphs = language === "zh" && story.body.zh.length ? story.body.zh : story.body.en;
@@ -219,7 +265,20 @@ export function StoryReader({ story }: StoryReaderProps) {
       }
     }
 
-    setIsReady(true);
+  }, [story.id]);
+
+  useEffect(() => {
+    const query = window.matchMedia("(max-width: 760px)");
+    const updateViewport = () => setIsCompactViewport(query.matches);
+
+    updateViewport();
+    query.addEventListener("change", updateViewport);
+
+    return () => query.removeEventListener("change", updateViewport);
+  }, []);
+
+  useEffect(() => {
+    setPictureBookPage(0);
   }, [story.id]);
 
   useEffect(() => {
@@ -274,10 +333,34 @@ export function StoryReader({ story }: StoryReaderProps) {
     window.location.assign(localizedHref("/", language, readCatalogParams()));
   }
 
+  const activePictureBookLayout: PictureBookLayout = isCompactViewport ? "spread" : pictureBookLayout;
+  const activeScene = pictureBook?.scenes[pictureBookPage];
+
+  function goToPictureBookPage(nextPage: number) {
+    if (!pictureBook || nextPage < 0 || nextPage >= pictureBook.scenes.length) {
+      return;
+    }
+
+    setPictureBookPage(nextPage);
+    window.requestAnimationFrame(() => {
+      document.querySelector(".picture-book-shell")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
   return (
-    <main className={`page story-page ${nightMode ? "page--night" : ""}`}>
-      {!isReady ? <PageLoader language={language} overlay /> : null}
-      <div className="reading-progress" aria-label={language === "zh" ? "阅读进度" : "Reading progress"}>
+    <main
+      className={`page story-page ${
+        pictureBook ? `story-page--picture-book story-page--picture-book-${activePictureBookLayout}` : ""
+      } ${nightMode ? "page--night" : ""}`}
+    >
+      <div
+        aria-label={language === "zh" ? "阅读进度" : "Reading progress"}
+        aria-valuemax={100}
+        aria-valuemin={0}
+        aria-valuenow={progress}
+        className="reading-progress"
+        role="progressbar"
+      >
         <span style={{ width: `${progress}%` }} />
       </div>
 
@@ -292,17 +375,40 @@ export function StoryReader({ story }: StoryReaderProps) {
 
       <section className="story-hero">
         <div className="story-hero__inner">
-          <Link className="back-link" href={localizedHref("/", language, catalogParams)} onClick={handleCatalogNavigation}>
-            <ArrowLeft aria-hidden="true" size={18} />
-            {language === "zh" ? "返回目录" : "Back to catalog"}
-          </Link>
+          <div className="story-hero__topline">
+            <Link className="back-link" href={localizedHref("/", language, catalogParams)} onClick={handleCatalogNavigation}>
+              <ArrowLeft aria-hidden="true" size={18} />
+              {language === "zh" ? "返回目录" : "Back to catalog"}
+            </Link>
+            {pictureBook ? (
+              <div aria-label={language === "zh" ? "阅读布局" : "Reading layout"} className="picture-book-layout-switch" role="group">
+                <button
+                  aria-pressed={pictureBookLayout === "paged"}
+                  className={pictureBookLayout === "paged" ? "is-active" : ""}
+                  onClick={() => setPictureBookLayout("paged")}
+                  type="button"
+                >
+                  <BookOpen aria-hidden="true" size={16} />
+                  {language === "zh" ? "绘本分页" : "Picture pages"}
+                </button>
+                <button
+                  aria-pressed={pictureBookLayout === "spread"}
+                  className={pictureBookLayout === "spread" ? "is-active" : ""}
+                  onClick={() => setPictureBookLayout("spread")}
+                  type="button"
+                >
+                  <ArrowLeftRight aria-hidden="true" size={16} />
+                  {language === "zh" ? "交错阅读" : "Spread view"}
+                </button>
+              </div>
+            ) : null}
+          </div>
           <div className="story-title-block">
             <div className="eyebrow">
               <BookOpen aria-hidden="true" size={16} />
               {sourceName(story, language)}
             </div>
             <h1>{titleFor(story, language)}</h1>
-            {language === "zh" ? <p>{story.title.en}</p> : story.title.zh ? <p>{story.title.zh}</p> : null}
           </div>
           <div className="story-meta-row">
             <span>
@@ -312,46 +418,67 @@ export function StoryReader({ story }: StoryReaderProps) {
                 : `${story.wordCount.toLocaleString()} English words`}
             </span>
             <span>
-              {pictureBook
-                ? language === "zh"
-                  ? `${pictureBook.scenes.length.toLocaleString()} 个插图场景`
-                  : `${pictureBook.scenes.length.toLocaleString()} illustrated scenes`
-                : language === "zh"
-                  ? `${story.body.zh.length.toLocaleString()} 段中文内容`
-                  : `${story.paragraphCount.toLocaleString()} source paragraphs`}
-            </span>
-            <span>
-              <Languages aria-hidden="true" size={15} />
-              {language === "zh" ? "当前中文" : "English"}
+              <Timer aria-hidden="true" size={15} />
+              {language === "zh" ? `约 ${readingMinutes(story, language)} 分钟读完` : `About ${readingMinutes(story, language)} min read`}
             </span>
           </div>
         </div>
       </section>
 
       {pictureBook ? (
-        <section className="picture-book-shell" aria-label={language === "zh" ? "绘本阅读" : "Picture-book reading"}>
-          <article className="picture-book">
-            {pictureBook.scenes.map((scene, index) => (
-              <section className={`picture-book-scene ${index % 2 ? "picture-book-scene--reverse" : ""}`} key={scene.imageSrc}>
+        <section
+          className={`picture-book-shell picture-book-shell--${activePictureBookLayout}`}
+          aria-label={language === "zh" ? "绘本阅读" : "Picture-book reading"}
+        >
+          <article className={`picture-book picture-book--${activePictureBookLayout}`}>
+            {(activePictureBookLayout === "paged" && activeScene
+              ? [{ scene: activeScene, index: pictureBookPage }]
+              : pictureBook.scenes.map((scene, index) => ({ scene, index }))
+            ).map(({ scene, index }) => (
+              <section
+                className={`picture-book-scene picture-book-scene--${activePictureBookLayout} ${
+                  activePictureBookLayout === "spread" && index % 2 ? "picture-book-scene--reverse" : ""
+                }`}
+                key={`${activePictureBookLayout}-${scene.imageSrc}`}
+              >
                 <figure className="picture-book-scene__art">
-                  <img
+                  <PictureBookIllustration
                     alt={language === "zh" ? scene.alt.zh : scene.alt.en}
-                    height={1086}
-                    loading={index === 0 ? "eager" : "lazy"}
+                    eager={activePictureBookLayout === "paged" || index === 0}
                     src={scene.imageSrc}
-                    width={1448}
+                    statusLabel={language === "zh" ? "插画正在展开" : "Opening illustration"}
                   />
                 </figure>
                 <div className={`picture-book-scene__text ${language === "zh" ? "picture-book-scene__text--zh" : ""}`}>
+                  {activePictureBookLayout === "paged" ? (
+                    <span className="picture-book-scene__page" aria-label={language === "zh" ? `第 ${index + 1} 页` : `Page ${index + 1}`}>
+                      {language === "zh" ? `第 ${String(index + 1).padStart(2, "0")} 页` : `Page ${String(index + 1).padStart(2, "0")}`}
+                    </span>
+                  ) : null}
                   {(pictureBookTextGroups[index] ?? []).map((paragraph, paragraphIndex) => (
-                    <p key={`${index}-${paragraphIndex}`}>
-                      {paragraph}
-                    </p>
+                    <p key={`${index}-${paragraphIndex}`}>{paragraph}</p>
                   ))}
                 </div>
               </section>
             ))}
           </article>
+          {activePictureBookLayout === "paged" ? (
+            <nav className="picture-book-pagination" aria-label={language === "zh" ? "绘本分页" : "Picture-book pagination"}>
+              <button disabled={pictureBookPage === 0} onClick={() => goToPictureBookPage(pictureBookPage - 1)} type="button">
+                <ArrowLeft aria-hidden="true" size={17} />
+                {language === "zh" ? "上一页" : "Previous"}
+              </button>
+              <span aria-live="polite">
+                {language === "zh"
+                  ? `第 ${pictureBookPage + 1} / ${pictureBook.scenes.length} 页`
+                  : `${pictureBookPage + 1} / ${pictureBook.scenes.length}`}
+              </span>
+              <button disabled={pictureBookPage === pictureBook.scenes.length - 1} onClick={() => goToPictureBookPage(pictureBookPage + 1)} type="button">
+                {language === "zh" ? "下一页" : "Next"}
+                <ArrowRight aria-hidden="true" size={17} />
+              </button>
+            </nav>
+          ) : null}
         </section>
       ) : (
         <section className="reader-shell">
