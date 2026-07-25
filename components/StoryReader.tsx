@@ -219,7 +219,7 @@ function groupPictureBookText(paragraphs: string[], pictureBook: NonNullable<Sto
 export function StoryReader({ story }: StoryReaderProps) {
   const [language, setLanguage] = useState<LanguageMode>("zh");
   const [catalogParams, setCatalogParams] = useState<Record<string, string>>({});
-  const [pictureBookLayout, setPictureBookLayout] = useState<PictureBookLayout>("paged");
+  const [pictureBookLayout, setPictureBookLayout] = useState<PictureBookLayout>("spread");
   const [pictureBookPage, setPictureBookPage] = useState(0);
   const [isCompactViewport, setIsCompactViewport] = useState(false);
   const [progress, setProgress] = useState(0);
@@ -349,9 +349,8 @@ export function StoryReader({ story }: StoryReaderProps) {
 
   return (
     <main
-      className={`page story-page ${
-        pictureBook ? `story-page--picture-book story-page--picture-book-${activePictureBookLayout}` : ""
-      } ${nightMode ? "page--night" : ""}`}
+      className={`page story-page ${pictureBook ? `story-page--picture-book story-page--picture-book-${activePictureBookLayout}` : ""
+        } ${nightMode ? "page--night" : ""}`}
     >
       <div
         aria-label={language === "zh" ? "阅读进度" : "Reading progress"}
@@ -436,9 +435,8 @@ export function StoryReader({ story }: StoryReaderProps) {
               : pictureBook.scenes.map((scene, index) => ({ scene, index }))
             ).map(({ scene, index }) => (
               <section
-                className={`picture-book-scene picture-book-scene--${activePictureBookLayout} ${
-                  activePictureBookLayout === "spread" && index % 2 ? "picture-book-scene--reverse" : ""
-                }`}
+                className={`picture-book-scene picture-book-scene--${activePictureBookLayout} ${activePictureBookLayout === "spread" && index % 2 ? "picture-book-scene--reverse" : ""
+                  }`}
                 key={`${activePictureBookLayout}-${scene.imageSrc}`}
               >
                 <figure className="picture-book-scene__art">
@@ -450,11 +448,6 @@ export function StoryReader({ story }: StoryReaderProps) {
                   />
                 </figure>
                 <div className={`picture-book-scene__text ${language === "zh" ? "picture-book-scene__text--zh" : ""}`}>
-                  {activePictureBookLayout === "paged" ? (
-                    <span className="picture-book-scene__page" aria-label={language === "zh" ? `第 ${index + 1} 页` : `Page ${index + 1}`}>
-                      {language === "zh" ? `第 ${String(index + 1).padStart(2, "0")} 页` : `Page ${String(index + 1).padStart(2, "0")}`}
-                    </span>
-                  ) : null}
                   {(pictureBookTextGroups[index] ?? []).map((paragraph, paragraphIndex) => (
                     <p key={`${index}-${paragraphIndex}`}>{paragraph}</p>
                   ))}
@@ -482,9 +475,27 @@ export function StoryReader({ story }: StoryReaderProps) {
         </section>
       ) : (
         <section className="reader-shell">
+          <aside className="reader-rail" aria-label={language === "zh" ? "本篇阅读进度" : "Reading progress"}>
+            <span className="reader-rail__label">{language === "zh" ? "本篇阅读" : "Reading"}</span>
+            <strong>{progress}%</strong>
+            <span
+              aria-label={language === "zh" ? `阅读进度 ${progress}%` : `Reading progress ${progress}%`}
+              aria-valuemax={100}
+              aria-valuemin={0}
+              aria-valuenow={progress}
+              className="reader-rail__track"
+              role="progressbar"
+            >
+              <span style={{ height: `${progress}%` }} />
+            </span>
+            <span className="reader-rail__time">
+              <Timer aria-hidden="true" size={14} />
+              {language === "zh" ? `${readingMinutes(story, language)} 分钟` : `${readingMinutes(story, language)} min`}
+            </span>
+          </aside>
           <article className={`reader ${language === "zh" ? "reader--zh" : "reader--en"}`}>
             {paragraphs.map((paragraph, index) => (
-              <p key={index}>
+              <p className={index === 0 ? "reader__lead" : undefined} key={index}>
                 {paragraph}
               </p>
             ))}
