@@ -80,7 +80,6 @@ export function SiteNav({ homeHref, language, nightMode, onHomeClick, onLanguage
           target="_blank"
         >
           <GitHubIcon size={16} />
-          <span>GitHub</span>
         </a>
         <button
           aria-label={language === "zh" ? (nightMode ? "切换日间模式" : "切换夜间模式") : nightMode ? "Switch to day mode" : "Switch to night mode"}

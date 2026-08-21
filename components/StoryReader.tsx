@@ -17,7 +17,7 @@ import {
   Feather,
   Timer
 } from "lucide-react";
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import type { LanguageMode, StoryDetail } from "../lib/stories";
 import { syncDocumentMetadata } from "./documentMetadata";
 import { localizedHref, readPreferredLanguage, savePreferredLanguage, syncDocumentLanguage } from "./languagePreference";
@@ -43,44 +43,23 @@ type PictureBookIllustrationProps = {
 function PictureBookIllustration({ alt, src, statusLabel, onReadyChange }: PictureBookIllustrationProps) {
   const [isLoaded, setIsLoaded] = useState(false);
   const [hasError, setHasError] = useState(false);
-  const imageRef = useRef<HTMLImageElement>(null);
 
-  useLayoutEffect(() => {
+  useEffect(() => {
     setIsLoaded(false);
     setHasError(false);
     onReadyChange?.(src, false);
+  }, [src]);
 
-    const image = imageRef.current;
-    if (!image) {
-      return;
-    }
+  const handleLoad = useCallback(() => {
+    setIsLoaded(true);
+    onReadyChange?.(src, true);
+  }, [src, onReadyChange]);
 
-    const markReady = (error = false) => {
-      setHasError(error);
-      setIsLoaded(true);
-      onReadyChange?.(src, true);
-    };
-
-    if (image.complete) {
-      if (image.naturalWidth > 0) {
-        markReady(false);
-      } else {
-        markReady(true);
-      }
-      return;
-    }
-
-    const handleLoad = () => markReady(false);
-    const handleError = () => markReady(true);
-
-    image.addEventListener("load", handleLoad);
-    image.addEventListener("error", handleError);
-
-    return () => {
-      image.removeEventListener("load", handleLoad);
-      image.removeEventListener("error", handleError);
-    };
-  }, [onReadyChange, src]);
+  const handleError = useCallback(() => {
+    setHasError(true);
+    setIsLoaded(true);
+    onReadyChange?.(src, true);
+  }, [src, onReadyChange]);
 
   return (
     <div
@@ -96,16 +75,8 @@ function PictureBookIllustration({ alt, src, statusLabel, onReadyChange }: Pictu
         decoding="async"
         height={1086}
         loading="eager"
-        onError={() => {
-          setHasError(true);
-          setIsLoaded(true);
-          onReadyChange?.(src, true);
-        }}
-        onLoad={() => {
-          setIsLoaded(true);
-          onReadyChange?.(src, true);
-        }}
-        ref={imageRef}
+        onError={handleError}
+        onLoad={handleLoad}
         src={src}
         width={1448}
       />
@@ -492,9 +463,9 @@ export function StoryReader({ story }: StoryReaderProps) {
     >
       {!isReadingReady ? (
         <PageLoader
-          detail={language === "zh" ? "插画与正文准备好后即可阅读" : "Reading unlocks when text and art are ready"}
+          detail={language === "zh" ? "正在翻开故事书" : "Reading unlocks when text and art are ready"}
           language={language}
-          message={language === "zh" ? "正在准备这篇童话" : "Preparing this tale"}
+          message={language === "zh" ? "请稍候…" : "Preparing this tale"}
           overlay
           transparent
         />
