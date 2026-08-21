@@ -104,6 +104,23 @@ p {
   backdrop-filter: blur(8px);
 }
 
+.page-loader--transparent {
+  background: rgba(255, 252, 245, 0.42);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.page--night .page-loader--transparent {
+  background: rgba(18, 28, 42, 0.48);
+}
+
+.story-page.is-reading-pending .picture-book-shell,
+.story-page.is-reading-pending .reader-shell,
+.story-page.is-reading-pending .story-nav {
+  pointer-events: none;
+  user-select: none;
+}
+
 .page-loader__card {
   display: flex;
   min-width: min(100%, 250px);
@@ -202,6 +219,33 @@ p {
   gap: 10px;
 }
 
+.site-github,
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--nav-control-height);
+  min-height: var(--nav-control-height);
+  gap: 7px;
+  padding: 0 12px;
+  border: 1px solid rgba(38, 51, 66, 0.14);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 900;
+  box-shadow: none;
+}
+
+.site-github:hover,
+.site-github:focus-visible,
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+  background: var(--sun);
+}
+
 .language-switch {
   display: inline-flex;
   gap: 4px;
@@ -232,24 +276,9 @@ p {
 }
 
 .theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: var(--nav-control-height);
-  min-height: var(--nav-control-height);
-  gap: 7px;
-  padding: 0 13px;
-  border: 1px solid rgba(38, 51, 66, 0.14);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--ink);
-  cursor: pointer;
   font-weight: 950;
-  box-shadow: none;
 }
 
-.theme-toggle:hover,
-.theme-toggle:focus-visible,
 .theme-toggle.is-active {
   background: #e1f2ff;
 }
@@ -649,8 +678,7 @@ p {
 .sort-shelf,
 .sort-shelf__label,
 .sort-shelf__modes,
-.sort-order-button,
-.sort-shelf__hint {
+.sort-order-button {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -681,14 +709,6 @@ p {
   padding: 0 8px 0 10px;
   color: #876000;
   font-weight: 950;
-  white-space: nowrap;
-}
-
-.sort-shelf__hint {
-  padding: 0 8px 0 4px;
-  color: var(--muted);
-  font-size: 0.78rem;
-  font-weight: 750;
   white-space: nowrap;
 }
 
@@ -734,20 +754,6 @@ p {
 .sort-order-button:hover,
 .sort-order-button:focus-visible {
   background: var(--sun);
-  color: var(--ink);
-}
-
-.sort-select-label {
-  display: none;
-}
-
-.sort-select {
-  width: 100%;
-  min-height: 42px;
-  padding: 0 34px 0 12px;
-  border: 1px solid rgba(38, 51, 66, 0.18);
-  border-radius: 12px;
-  background: var(--paper-strong);
   color: var(--ink);
 }
 
@@ -1791,7 +1797,6 @@ p {
 .page--night .story-nav__copy small,
 .page--night .result-header,
 .page--night .sort-shelf__label,
-.page--night .sort-shelf__hint,
 .page--night .empty-state p,
 .page--night .empty-recommendations>span,
 .page--night .site-footer,
@@ -1864,11 +1869,11 @@ p {
 
 .page--night .language-switch,
 .page--night .theme-toggle,
+.page--night .site-github,
 .page--night .search-field,
 .page--night .segmented-control,
 .page--night .sort-shelf__modes,
 .page--night .sort-order-button,
-.page--night .sort-select,
 .page--night .intent-row button,
 .page--night .empty-recommendations a,
 .page--night .back-link,
@@ -2152,14 +2157,17 @@ p {
     gap: 6px;
   }
 
+  .site-github span,
+  .theme-toggle span {
+    display: none;
+  }
+
+  .site-github,
   .theme-toggle {
     height: 38px;
     min-height: 38px;
-    padding: 0 10px;
-  }
-
-  .theme-toggle span {
-    display: none;
+    width: 38px;
+    padding: 0;
   }
 
   .language-switch {
@@ -2270,6 +2278,7 @@ p {
 
   .result-header {
     align-items: stretch;
+    gap: 10px;
     padding-inline: 14px;
   }
 
@@ -2279,35 +2288,40 @@ p {
   }
 
   .sort-shelf {
-    justify-content: flex-start;
-    border-radius: var(--radius-card);
-  }
-
-  .sort-shelf__label,
-  .sort-shelf__modes,
-  .sort-order-button,
-  .sort-shelf__hint {
-    display: none;
-  }
-
-  .result-header .sort-shelf__label,
-  .result-header .sort-shelf__modes,
-  .result-header .sort-order-button,
-  .result-header .sort-shelf__hint {
-    display: none;
-  }
-
-  .sort-select-label {
     display: grid;
-    width: 100%;
-    gap: 5px;
-    color: var(--muted);
-    font-size: 0.78rem;
-    font-weight: 800;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 6px;
+    justify-content: stretch;
+    padding: 6px;
+    border-radius: 18px;
   }
 
-  .sort-select {
-    display: block;
+  .sort-shelf__label {
+    padding: 0 4px 0 8px;
+    font-size: 0.78rem;
+  }
+
+  .sort-shelf__modes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-width: 0;
+    width: 100%;
+  }
+
+  .sort-shelf__modes button {
+    min-width: 0;
+    padding: 0 8px;
+    font-size: 0.8rem;
+  }
+
+  .sort-order-button {
+    min-width: 42px;
+    padding: 0 10px;
+  }
+
+  .sort-order-button__label {
+    display: none;
   }
 
   .story-grid {

@@ -552,30 +552,8 @@ export function HomeCatalog({ stories, stats }: HomeCatalogProps) {
             type="button"
           >
             <SortDirectionIcon aria-hidden="true" size={15} />
-            {sortOrderLabel(sortMode, sortOrder, language)}
+            <span className="sort-order-button__label">{sortOrderLabel(sortMode, sortOrder, language)}</span>
           </button>
-          <span className="sort-shelf__hint">
-            {language === "zh"
-              ? `当前按${sortMode === "name" ? "标题" : "篇幅"}${sortOrder === "asc" ? "升序" : "降序"}排列`
-              : `Now sorting by ${sortMode === "name" ? "title" : "length"}, ${sortOrder === "asc" ? "ascending" : "descending"}`}
-          </span>
-          <label className="sort-select-label">
-            <span>{language === "zh" ? "排序方式" : "Sort stories"}</span>
-            <select
-              className="sort-select"
-              onChange={(event) => {
-                const [nextMode, nextOrder] = event.target.value.split("-") as [SortMode, SortOrder];
-                setSortMode(nextMode);
-                setSortOrder(nextOrder);
-              }}
-              value={`${sortMode}-${sortOrder}`}
-            >
-              <option value="name-asc">{language === "zh" ? "标题：A 到 Z" : "Title: A to Z"}</option>
-              <option value="name-desc">{language === "zh" ? "标题：Z 到 A" : "Title: Z to A"}</option>
-              <option value="length-asc">{language === "zh" ? "篇幅：由短到长" : "Length: shortest first"}</option>
-              <option value="length-desc">{language === "zh" ? "篇幅：由长到短" : "Length: longest first"}</option>
-            </select>
-          </label>
         </div>
       </section>
 

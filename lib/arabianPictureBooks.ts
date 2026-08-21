@@ -110,90 +110,90 @@ export const arabianPictureBooks = {
         imageSrc: "/picture-books/arabian/the_story_of_the_second_old_man_and_of_the_two_black_dogs/scene-01.webp",
         textRangesByLanguage: {
           en: [{ paragraphIndex: 0, paragraphEnd: 3 }],
-          zh: [{ paragraphIndex: 0, paragraphEnd: 2 }]
+          zh: [{ paragraphIndex: 0, paragraphEnd: 3 }]
         },
         alt: {
           en: "Three merchant brothers, shown as 2-to-3-head-tall big-head chibi characters, open colorful shop doors beneath a friendly morning sky while two black dogs watch as gentle story symbols; exaggerated expressions, thick black cel outlines, bright warm flat colors, simple Japanese storybook background, no watercolor.",
           zh: "三兄弟商人在晨光下打开色彩明亮的店门，两条黑狗作为温和故事象征在旁边注视；人物为2-3头身大头卡通、夸张表情、粗黑赛璐珞线、明亮暖色平涂、简约日式故事感背景、明确非水彩。"
         },
         caption: {
-          en: "Three brothers begin as merchants, while the Chinese sidecar opens with a peaceful kingdom and a tax ledger that has one missing region.",
-          zh: "三兄弟从商旅生活开始；中文侧车则从太平王国和一份少了一个地区的税册开始。"
+          en: "Three brothers begin as merchants with equal inheritances.",
+          zh: "三兄弟各得遗产，一同开店经商。"
         }
       },
       {
         imageSrc: "/picture-books/arabian/the_story_of_the_second_old_man_and_of_the_two_black_dogs/scene-02.webp",
         textRangesByLanguage: {
           en: [{ paragraphIndex: 3, paragraphEnd: 5 }],
-          zh: [{ paragraphIndex: 2, paragraphEnd: 4 }]
+          zh: [{ paragraphIndex: 3, paragraphEnd: 5 }]
         },
         alt: {
-          en: "A generous chibi brother shares a bright coin pouch and fresh robes with a tired traveler, while a small royal ledger and calm vizier appear in a background alcove; thick black cel outlines, bright warm flat colors, simple Japanese storybook style, no watercolor.",
-          zh: "慷慨的大头卡通兄弟把钱袋和新衣递给疲惫旅人，背景小壁龛里有王室税册和冷静宰相；粗黑赛璐珞线、明亮暖色平涂、简约日式故事感、非水彩。"
+          en: "A generous chibi brother shares a bright coin pouch and fresh robes with a tired traveler beside a reopened shop; thick black cel outlines, bright warm flat colors, simple Japanese storybook style, no watercolor.",
+          zh: "慷慨的大头卡通兄弟把钱袋和新衣递给疲惫旅人，重新开张的店铺在身后；粗黑赛璐珞线、明亮暖色平涂、简约日式故事感、非水彩。"
         },
         caption: {
-          en: "A returned brother is welcomed and supported, while the Chinese account shows the vizier explaining that a disaster may have delayed the taxes.",
-          zh: "归来的兄弟得到接纳与帮助；中文故事里，宰相解释巴士拉或许因灾情耽误了税款。"
+          en: "A returned brother is welcomed, clothed, and given a fresh start.",
+          zh: "归来的兄弟得到接纳、照料与重新开业的本钱。"
         }
       },
       {
         imageSrc: "/picture-books/arabian/the_story_of_the_second_old_man_and_of_the_two_black_dogs/scene-03.webp",
         textRangesByLanguage: {
           en: [{ paragraphIndex: 5, paragraphEnd: 8 }],
-          zh: [{ paragraphIndex: 4, paragraphEnd: 6 }]
+          zh: [{ paragraphIndex: 5, paragraphEnd: 8 }]
         },
         alt: {
-          en: "A cheerful chibi trading vessel leaves a harbor with three brothers and a kindly disguised fairy bride on board, surrounded by floating stars and safe ripples; a distant royal hall echoes the same sense of departure, with exaggerated expressions, thick black cel outlines, bright warm flat colors, simple Japanese storybook background, no watercolor.",
-          zh: "三兄弟和化作普通旅人的善良仙女新娘乘着明亮商船离港，四周是星星和安全水波；远处王宫也呈现出出发的感觉，夸张表情、粗黑赛璐珞线、明亮暖色平涂、简约日式故事背景、非水彩。"
+          en: "A cheerful chibi trading vessel leaves a harbor with three brothers and a kindly disguised fairy bride on board, surrounded by floating stars and safe ripples; exaggerated expressions, thick black cel outlines, bright warm flat colors, simple Japanese storybook background, no watercolor.",
+          zh: "三兄弟和化作普通旅人的善良仙女新娘乘着明亮商船离港，四周是星星和安全水波；夸张表情、粗黑赛璐珞线、明亮暖色平涂、简约日式故事背景、非水彩。"
         },
         caption: {
-          en: "After years of persuasion, the brothers sail to trade, and a kind stranger joins their journey; the Chinese text instead sends an appointed messenger toward Basra.",
-          zh: "多年劝说后，兄弟们乘船经商，一位善良陌生人加入旅程；中文文本则写到受命使者启程前往巴士拉。"
+          en: "After years of persuasion, the brothers sail to trade, and a kind stranger joins their journey.",
+          zh: "多年劝说后，兄弟们乘船经商，一位善良陌生人加入旅程。"
         }
       },
       {
         imageSrc: "/picture-books/arabian/the_story_of_the_second_old_man_and_of_the_two_black_dogs/scene-04.webp",
         textRangesByLanguage: {
           en: [{ paragraphIndex: 8, paragraphEnd: 11 }],
-          zh: [{ paragraphIndex: 6, paragraphEnd: 8 }]
+          zh: [{ paragraphIndex: 8, paragraphEnd: 11 }]
         },
         alt: {
           en: "A fairy makes a gentle ring of protective light around a safe island, then two sorrowful black dogs sit beside a returning merchant and a reopened shop; no betrayal or harm is shown, only symbolic tangled ribbons, with big-head chibi figures, thick black cel outlines, bright warm flat colors, simple Japanese storybook background, no watercolor.",
           zh: "仙女用柔和光环守护安全小岛，归来的商人身边坐着两条神情忧伤的黑狗，重新开张的店铺在阳光下敞开；不表现背叛或伤害，只用缠结丝带作象征，2-3头身大头卡通、粗黑赛璐珞线、明亮暖色平涂、简约日式故事背景、非水彩。"
         },
         caption: {
-          en: "The fairy saves the merchant, and a surprising transformation gives his brothers ten years to learn patience and humility; the Chinese account records the messenger's official mission.",
-          zh: "仙女救下商人，意外的变形让两位兄弟有十年时间学习耐心与谦逊；中文故事记录使者接受正式差事。"
+          en: "The fairy saves the merchant, and his brothers are given ten years in another shape to learn patience and humility.",
+          zh: "仙女救下商人，两位哥哥被罚保持狗形十年，以学习耐心与谦逊。"
         }
       },
       {
         imageSrc: "/picture-books/arabian/the_story_of_the_second_old_man_and_of_the_two_black_dogs/scene-05.webp",
         textRangesByLanguage: {
           en: [{ paragraphIndex: 11, paragraphEnd: 15 }],
-          zh: [{ paragraphIndex: 8, paragraphEnd: 10 }]
+          zh: [{ paragraphIndex: 11, paragraphEnd: 15 }]
         },
         alt: {
           en: "The chibi merchant and three old storytellers sit in a warm circle before a thoughtful genius made of soft blue cloud shapes, with two black dogs resting peacefully at their feet; exaggerated listening faces, thick black cel outlines, bright warm flat colors, simple Japanese storybook background, no watercolor.",
           zh: "大头卡通商人和三位老人围坐在温暖故事圈里，柔和蓝色云朵组成的魔鬼认真倾听，两条黑狗安静趴在脚边；夸张倾听表情、粗黑赛璐珞线、明亮暖色平涂、简约日式故事感、非水彩。"
         },
         caption: {
-          en: "The second old man asks for mercy through a marvellous tale, while the Chinese sidecar concludes its messenger's promise to complete the tax mission.",
-          zh: "第二位老人用离奇故事请求宽恕；中文侧车则在此处结束使者答应完成税务使命的段落。"
+          en: "The second old man asks for mercy through his marvellous tale.",
+          zh: "第二位老人用离奇故事请求宽恕。"
         }
       },
       {
         imageSrc: "/picture-books/arabian/the_story_of_the_second_old_man_and_of_the_two_black_dogs/scene-06.webp",
         textRangesByLanguage: {
           en: [{ paragraphIndex: 15, paragraphEnd: 18 }],
-          zh: [{ paragraphIndex: 10, paragraphEnd: 12 }]
+          zh: [{ paragraphIndex: 15, paragraphEnd: 18 }]
         },
         alt: {
           en: "A bright farewell road shows the merchant returning toward his family while the three old storytellers wave beside friendly black dogs and a golden sunrise; a small storybook scroll hints at the next Fisherman tale, with 2-to-3-head-tall chibi characters, exaggerated expressions, thick black cel outlines, bright warm flat colors, simple Japanese storybook background, no watercolor.",
           zh: "明亮告别小路上，商人朝家人方向归去，三位老人和友善黑狗在金色朝阳旁挥手，故事卷轴提示下一个渔夫故事；2-3头身大头卡通、夸张表情、粗黑赛璐珞线、明亮暖色平涂、简约日式故事背景、非水彩。"
         },
         caption: {
-          en: "The genius releases the remaining punishment, everyone parts happily, and Scheherazade turns the page toward the Fisherman; the Chinese range is fully retained from its separate tax narrative.",
-          zh: "魔鬼免去剩余惩罚，众人欢喜道别，谢赫拉莎德把故事翻向《渔夫》；中文范围则完整保留其独立的税务叙事。"
+          en: "The genius releases the remaining punishment, everyone parts happily, and Scheherazade turns toward the Fisherman.",
+          zh: "精灵免去剩余惩罚，众人欢喜道别，山鲁佐德把故事翻向《渔夫》。"
         }
       }
     ]

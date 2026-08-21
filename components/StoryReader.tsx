@@ -2,7 +2,7 @@
  * Story detail reader with bilingual text, progress tracking, and source navigation.
  *
  * @author Lehman+AI
- * @blog https://www.lehman.top
+ * @site https://www.lehman.top
  * @since 2026/06/11 14:57
  */
 
@@ -17,10 +17,11 @@ import {
   Feather,
   Timer
 } from "lucide-react";
-import { useEffect, useRef, useState, type MouseEvent } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent } from "react";
 import type { LanguageMode, StoryDetail } from "../lib/stories";
 import { syncDocumentMetadata } from "./documentMetadata";
 import { localizedHref, readPreferredLanguage, savePreferredLanguage, syncDocumentLanguage } from "./languagePreference";
+import { PageLoader } from "./PageLoader";
 import { readReadingHistory, saveReadingProgress } from "./readingHistory";
 import { FloatingTopButton, SiteFooter, SiteNav, useSiteTheme } from "./SiteChrome";
 
@@ -34,14 +35,52 @@ type PictureBookLayout = "paged" | "spread";
 
 type PictureBookIllustrationProps = {
   alt: string;
-  eager: boolean;
   src: string;
   statusLabel: string;
+  onReadyChange?: (src: string, ready: boolean) => void;
 };
 
-function PictureBookIllustration({ alt, eager, src, statusLabel }: PictureBookIllustrationProps) {
+function PictureBookIllustration({ alt, src, statusLabel, onReadyChange }: PictureBookIllustrationProps) {
   const [isLoaded, setIsLoaded] = useState(false);
   const [hasError, setHasError] = useState(false);
+  const imageRef = useRef<HTMLImageElement>(null);
+
+  useLayoutEffect(() => {
+    setIsLoaded(false);
+    setHasError(false);
+    onReadyChange?.(src, false);
+
+    const image = imageRef.current;
+    if (!image) {
+      return;
+    }
+
+    const markReady = (error = false) => {
+      setHasError(error);
+      setIsLoaded(true);
+      onReadyChange?.(src, true);
+    };
+
+    if (image.complete) {
+      if (image.naturalWidth > 0) {
+        markReady(false);
+      } else {
+        markReady(true);
+      }
+      return;
+    }
+
+    const handleLoad = () => markReady(false);
+    const handleError = () => markReady(true);
+
+    image.addEventListener("load", handleLoad);
+    image.addEventListener("error", handleError);
+
+    return () => {
+      image.removeEventListener("load", handleLoad);
+      image.removeEventListener("error", handleError);
+    };
+  }, [onReadyChange, src]);
 
   return (
     <div
@@ -56,12 +95,17 @@ function PictureBookIllustration({ alt, eager, src, statusLabel }: PictureBookIl
         alt={alt}
         decoding="async"
         height={1086}
-        loading={eager ? "eager" : "lazy"}
+        loading="eager"
         onError={() => {
           setHasError(true);
           setIsLoaded(true);
+          onReadyChange?.(src, true);
         }}
-        onLoad={() => setIsLoaded(true)}
+        onLoad={() => {
+          setIsLoaded(true);
+          onReadyChange?.(src, true);
+        }}
+        ref={imageRef}
         src={src}
         width={1448}
       />
@@ -84,7 +128,7 @@ function readCatalogParams() {
   const params = new URLSearchParams(window.location.search);
   const retainedParams: Record<string, string> = {};
 
-  for (const key of ["q", "source", "tag"]) {
+  for (const key of ["q", "source", "tag", "sort", "order"]) {
     const value = params.get(key);
     if (value) {
       retainedParams[key] = value;
@@ -143,7 +187,7 @@ function splitSentences(paragraph: string) {
 }
 
 function sliceSentences(paragraph: string, sentenceStart = 0, sentenceEnd?: number) {
-  const sentencePattern = /[^\u3002\uff01\uff1f.!?]+[\u3002\uff01\uff1f.!?'"鈥濃€欙級)]*|[^\u3002\uff01\uff1f.!?]+$/g;
+  const sentencePattern = /[^\u3002\uff01\uff1f.!?]+[\u3002\uff01\uff1f.!?'"”’）)]*|[^\u3002\uff01\uff1f.!?]+$/g;
   const matches = [...paragraph.matchAll(sentencePattern)];
 
   if (!matches.length) {
@@ -223,11 +267,29 @@ export function StoryReader({ story }: StoryReaderProps) {
   const [pictureBookPage, setPictureBookPage] = useState(0);
   const [isCompactViewport, setIsCompactViewport] = useState(false);
   const [progress, setProgress] = useState(0);
+  const [imageReadyMap, setImageReadyMap] = useState<Record<string, boolean>>({});
+  const [isReadingReady, setIsReadingReady] = useState(false);
   const { nightMode, toggleTheme } = useSiteTheme();
   const resumePendingRef = useRef(false);
   const paragraphs = language === "zh" && story.body.zh.length ? story.body.zh : story.body.en;
   const pictureBook = story.pictureBook;
   const pictureBookTextGroups = pictureBook ? groupPictureBookText(paragraphs, pictureBook, language) : [];
+  const activePictureBookLayout: PictureBookLayout = isCompactViewport ? "spread" : pictureBookLayout;
+  const activeScene = pictureBook?.scenes[pictureBookPage];
+
+  const visibleScenes = useMemo(() => {
+    if (!pictureBook) {
+      return [] as Array<{ scene: PictureBookScene; index: number }>;
+    }
+
+    if (activePictureBookLayout === "paged" && activeScene) {
+      return [{ scene: activeScene, index: pictureBookPage }];
+    }
+
+    return pictureBook.scenes.map((scene, index) => ({ scene, index }));
+  }, [activePictureBookLayout, activeScene, pictureBook, pictureBookPage]);
+
+  const requiredImageSrcs = useMemo(() => visibleScenes.map(({ scene }) => scene.imageSrc), [visibleScenes]);
 
   useEffect(() => {
     const title = titleFor(story, language);
@@ -255,16 +317,8 @@ export function StoryReader({ story }: StoryReaderProps) {
       const item = readReadingHistory().find((historyItem) => historyItem.id === story.id);
       if (item && item.progress > 3) {
         resumePendingRef.current = true;
-        window.setTimeout(() => {
-          const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-          window.scrollTo({ top: maxScroll * (item.progress / 100), behavior: "smooth" });
-          window.setTimeout(() => {
-            resumePendingRef.current = false;
-          }, 600);
-        }, 280);
       }
     }
-
   }, [story.id]);
 
   useEffect(() => {
@@ -282,6 +336,80 @@ export function StoryReader({ story }: StoryReaderProps) {
   }, [story.id]);
 
   useEffect(() => {
+    setIsReadingReady(false);
+    setImageReadyMap({});
+  }, [activePictureBookLayout, pictureBookPage, story.id]);
+
+  useEffect(() => {
+    setIsReadingReady(false);
+  }, [language]);
+
+  useEffect(() => {
+    if (!pictureBook) {
+      const frame = window.requestAnimationFrame(() => setIsReadingReady(true));
+      return () => window.cancelAnimationFrame(frame);
+    }
+
+    if (!requiredImageSrcs.length) {
+      setIsReadingReady(false);
+      return;
+    }
+
+    const allReady = requiredImageSrcs.every((src) => imageReadyMap[src]);
+    if (allReady) {
+      setIsReadingReady(true);
+      return;
+    }
+
+    // Cached images may already be complete after language-only switches.
+    const frame = window.requestAnimationFrame(() => {
+      const nodes = document.querySelectorAll<HTMLImageElement>(".picture-book-image img");
+      const completeMap: Record<string, boolean> = {};
+      nodes.forEach((image) => {
+        if (image.currentSrc || image.src) {
+          completeMap[image.getAttribute("src") || image.currentSrc] = image.complete && image.naturalWidth > 0;
+        }
+      });
+
+      setImageReadyMap((current) => {
+        let changed = false;
+        const next = { ...current };
+        for (const src of requiredImageSrcs) {
+          if (!next[src] && completeMap[src]) {
+            next[src] = true;
+            changed = true;
+          }
+        }
+        return changed ? next : current;
+      });
+    });
+
+    return () => window.cancelAnimationFrame(frame);
+  }, [imageReadyMap, language, pictureBook, requiredImageSrcs]);
+
+  useEffect(() => {
+    if (!isReadingReady || !resumePendingRef.current) {
+      return;
+    }
+
+    const item = readReadingHistory().find((historyItem) => historyItem.id === story.id);
+    if (!item || item.progress <= 3) {
+      resumePendingRef.current = false;
+      return;
+    }
+
+    const timer = window.setTimeout(() => {
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      window.scrollTo({ top: maxScroll * (item.progress / 100), behavior: "smooth" });
+      window.setTimeout(() => {
+        resumePendingRef.current = false;
+      }, 600);
+    }, 180);
+
+    return () => window.clearTimeout(timer);
+  }, [isReadingReady, story.id]);
+
+  useEffect(() => {
     let frame = 0;
 
     const updateProgress = () => {
@@ -290,7 +418,7 @@ export function StoryReader({ story }: StoryReaderProps) {
       }
 
       frame = window.requestAnimationFrame(() => {
-        if (resumePendingRef.current) {
+        if (resumePendingRef.current || !isReadingReady) {
           return;
         }
 
@@ -312,7 +440,7 @@ export function StoryReader({ story }: StoryReaderProps) {
       window.removeEventListener("scroll", updateProgress);
       window.removeEventListener("resize", updateProgress);
     };
-  }, [language, story]);
+  }, [isReadingReady, language, story]);
 
   function updateLanguage(nextLanguage: LanguageMode) {
     setLanguage(nextLanguage);
@@ -330,11 +458,19 @@ export function StoryReader({ story }: StoryReaderProps) {
     }
 
     event.preventDefault();
-    window.location.assign(localizedHref("/", language, readCatalogParams()));
+    const retained = { ...readCatalogParams(), ...catalogParams };
+    window.location.assign(localizedHref("/", language, retained));
   }
 
-  const activePictureBookLayout: PictureBookLayout = isCompactViewport ? "spread" : pictureBookLayout;
-  const activeScene = pictureBook?.scenes[pictureBookPage];
+  function handleImageReadyChange(src: string, ready: boolean) {
+    setImageReadyMap((current) => {
+      if (current[src] === ready) {
+        return current;
+      }
+
+      return { ...current, [src]: ready };
+    });
+  }
 
   function goToPictureBookPage(nextPage: number) {
     if (!pictureBook || nextPage < 0 || nextPage >= pictureBook.scenes.length) {
@@ -347,11 +483,23 @@ export function StoryReader({ story }: StoryReaderProps) {
     });
   }
 
+  const catalogHref = localizedHref("/", language, catalogParams);
+
   return (
     <main
       className={`page story-page ${pictureBook ? `story-page--picture-book story-page--picture-book-${activePictureBookLayout}` : ""
-        } ${nightMode ? "page--night" : ""}`}
+        } ${nightMode ? "page--night" : ""} ${isReadingReady ? "is-reading-ready" : "is-reading-pending"}`}
     >
+      {!isReadingReady ? (
+        <PageLoader
+          detail={language === "zh" ? "插画与正文准备好后即可阅读" : "Reading unlocks when text and art are ready"}
+          language={language}
+          message={language === "zh" ? "正在准备这篇童话" : "Preparing this tale"}
+          overlay
+          transparent
+        />
+      ) : null}
+
       <div
         aria-label={language === "zh" ? "阅读进度" : "Reading progress"}
         aria-valuemax={100}
@@ -364,7 +512,7 @@ export function StoryReader({ story }: StoryReaderProps) {
       </div>
 
       <SiteNav
-        homeHref={localizedHref("/", language, catalogParams)}
+        homeHref={catalogHref}
         language={language}
         nightMode={nightMode}
         onHomeClick={handleCatalogNavigation}
@@ -375,7 +523,7 @@ export function StoryReader({ story }: StoryReaderProps) {
       <section className="story-hero">
         <div className="story-hero__inner">
           <div className="story-hero__topline">
-            <Link className="back-link" href={localizedHref("/", language, catalogParams)} onClick={handleCatalogNavigation}>
+            <Link className="back-link" href={catalogHref} onClick={handleCatalogNavigation}>
               <ArrowLeft aria-hidden="true" size={18} />
               {language === "zh" ? "返回目录" : "Back to catalog"}
             </Link>
@@ -428,12 +576,10 @@ export function StoryReader({ story }: StoryReaderProps) {
         <section
           className={`picture-book-shell picture-book-shell--${activePictureBookLayout}`}
           aria-label={language === "zh" ? "绘本阅读" : "Picture-book reading"}
+          aria-hidden={!isReadingReady}
         >
           <article className={`picture-book picture-book--${activePictureBookLayout}`}>
-            {(activePictureBookLayout === "paged" && activeScene
-              ? [{ scene: activeScene, index: pictureBookPage }]
-              : pictureBook.scenes.map((scene, index) => ({ scene, index }))
-            ).map(({ scene, index }) => (
+            {visibleScenes.map(({ scene, index }) => (
               <section
                 className={`picture-book-scene picture-book-scene--${activePictureBookLayout} ${activePictureBookLayout === "spread" && index % 2 ? "picture-book-scene--reverse" : ""
                   }`}
@@ -442,7 +588,7 @@ export function StoryReader({ story }: StoryReaderProps) {
                 <figure className="picture-book-scene__art">
                   <PictureBookIllustration
                     alt={language === "zh" ? scene.alt.zh : scene.alt.en}
-                    eager={activePictureBookLayout === "paged" || index === 0}
+                    onReadyChange={handleImageReadyChange}
                     src={scene.imageSrc}
                     statusLabel={language === "zh" ? "插画正在展开" : "Opening illustration"}
                   />
@@ -457,7 +603,7 @@ export function StoryReader({ story }: StoryReaderProps) {
           </article>
           {activePictureBookLayout === "paged" ? (
             <nav className="picture-book-pagination" aria-label={language === "zh" ? "绘本分页" : "Picture-book pagination"}>
-              <button disabled={pictureBookPage === 0} onClick={() => goToPictureBookPage(pictureBookPage - 1)} type="button">
+              <button disabled={pictureBookPage === 0 || !isReadingReady} onClick={() => goToPictureBookPage(pictureBookPage - 1)} type="button">
                 <ArrowLeft aria-hidden="true" size={17} />
                 {language === "zh" ? "上一页" : "Previous"}
               </button>
@@ -466,7 +612,11 @@ export function StoryReader({ story }: StoryReaderProps) {
                   ? `第 ${pictureBookPage + 1} / ${pictureBook.scenes.length} 页`
                   : `${pictureBookPage + 1} / ${pictureBook.scenes.length}`}
               </span>
-              <button disabled={pictureBookPage === pictureBook.scenes.length - 1} onClick={() => goToPictureBookPage(pictureBookPage + 1)} type="button">
+              <button
+                disabled={pictureBookPage === pictureBook.scenes.length - 1 || !isReadingReady}
+                onClick={() => goToPictureBookPage(pictureBookPage + 1)}
+                type="button"
+              >
                 {language === "zh" ? "下一页" : "Next"}
                 <ArrowRight aria-hidden="true" size={17} />
               </button>
@@ -474,7 +624,7 @@ export function StoryReader({ story }: StoryReaderProps) {
           ) : null}
         </section>
       ) : (
-        <section className="reader-shell">
+        <section className="reader-shell" aria-hidden={!isReadingReady}>
           <aside className="reader-rail" aria-label={language === "zh" ? "本篇阅读进度" : "Reading progress"}>
             <span className="reader-rail__label">{language === "zh" ? "本篇阅读" : "Reading"}</span>
             <strong>{progress}%</strong>

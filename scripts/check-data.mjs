@@ -127,7 +127,9 @@ async function main() {
   if (counts.andersen !== index.expectedCounts?.andersen) {
     errors.push(`Expected ${index.expectedCounts?.andersen} Andersen stories, found ${counts.andersen}.`);
   }
-  if (counts.grimm !== 196) errors.push(`Expected 196 bilingual Grimm stories, found ${counts.grimm}.`);
+  if (counts.grimm !== index.expectedCounts?.grimm) {
+    errors.push(`Expected ${index.expectedCounts?.grimm} bilingual Grimm stories, found ${counts.grimm}.`);
+  }
   if (counts.arabian !== index.expectedCounts?.arabian) {
     errors.push(`Expected ${index.expectedCounts?.arabian} Arabian Nights stories, found ${counts.arabian}.`);
   }

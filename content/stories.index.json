@@ -9,7 +9,7 @@
         "zh": 211,
         "skippedPairs": 10
       },
-      "imported": 201
+      "imported": 171
     },
     "andersen": {
       "en": "https://andersen.sdu.dk/vaerk/hersholt/index_e.html",
@@ -34,10 +34,10 @@
     }
   },
   "expectedCounts": {
-    "grimm": 196,
+    "grimm": 166,
     "andersen": 135,
     "arabian": 15,
-    "total": 346
+    "total": 316
   },
   "stories": [
     {
@@ -877,28 +877,6 @@
       }
     },
     {
-      "id": "grimm/herr_korbes",
-      "slug": "herr_korbes",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Herr Korbes",
-        "zh": "海尔·柯贝斯"
-      },
-      "paths": {
-        "en": "content/source/grimm/herr_korbes.md",
-        "zh": "content/translations/zh/grimm/herr_korbes.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/herr_korbes",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/haier_ke_beisi"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/the_godfather",
       "slug": "the_godfather",
       "source": "grimm",
@@ -914,28 +892,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_godfather",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/jiaofu"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/frau_trude",
-      "slug": "frau_trude",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Frau Trude",
-        "zh": "特鲁得太太"
-      },
-      "paths": {
-        "en": "content/source/grimm/frau_trude.md",
-        "zh": "content/translations/zh/grimm/frau_trude.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/frau_trude",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/te_lu_de_taitai"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -1537,28 +1493,6 @@
       }
     },
     {
-      "id": "grimm/the_fox_and_the_cat",
-      "slug": "the_fox_and_the_cat",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The fox and the cat",
-        "zh": "狐狸和猫"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_fox_and_the_cat.md",
-        "zh": "content/translations/zh/grimm/the_fox_and_the_cat.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_fox_and_the_cat",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/huli_he_mao"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/the_pink",
       "slug": "the_pink",
       "source": "grimm",
@@ -1596,50 +1530,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/clever_grethel",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/congming_de_ge_lei_te"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_old_man_and_his_grandson",
-      "slug": "the_old_man_and_his_grandson",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The old man and his grandson",
-        "zh": "祖父和孙子"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_old_man_and_his_grandson.md",
-        "zh": "content/translations/zh/grimm/the_old_man_and_his_grandson.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_old_man_and_his_grandson",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/zufu_he_sunzi"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_water-nix",
-      "slug": "the_water-nix",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The water-nix",
-        "zh": "女水妖"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_water-nix.md",
-        "zh": "content/translations/zh/grimm/the_water-nix.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_water-nix",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/nu_shui_yao"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -1772,28 +1662,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_gold-children",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/jin_wawa"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_fox_and_the_geese",
-      "slug": "the_fox_and_the_geese",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The fox and the geese",
-        "zh": "狐狸和鹅群"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_fox_and_the_geese.md",
-        "zh": "content/translations/zh/grimm/the_fox_and_the_geese.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_fox_and_the_geese",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/huli_he_e_qun"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -2153,28 +2021,6 @@
       }
     },
     {
-      "id": "grimm/sweet_porridge",
-      "slug": "sweet_porridge",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Sweet porridge",
-        "zh": "甜粥"
-      },
-      "paths": {
-        "en": "content/source/grimm/sweet_porridge.md",
-        "zh": "content/translations/zh/grimm/sweet_porridge.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/sweet_porridge",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/tian_zhou"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/wise_folks",
       "slug": "wise_folks",
       "source": "grimm",
@@ -2278,28 +2124,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/hans_the_hedgehog",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/ciwei_han_si"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_shroud",
-      "slug": "the_shroud",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The shroud",
-        "zh": "寿衣"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_shroud.md",
-        "zh": "content/translations/zh/grimm/the_shroud.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_shroud",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/shouyi"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -2454,28 +2278,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_blue_light",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/lan_deng"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_wilful_child",
-      "slug": "the_wilful_child",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The wilful child",
-        "zh": "犟孩子"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_wilful_child.md",
-        "zh": "content/translations/zh/grimm/the_wilful_child.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_wilful_child",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/jiang_haizi"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -2923,28 +2725,6 @@
       }
     },
     {
-      "id": "grimm/domestic_servants",
-      "slug": "domestic_servants",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Domestic servants",
-        "zh": "拉家常"
-      },
-      "paths": {
-        "en": "content/source/grimm/domestic_servants.md",
-        "zh": "content/translations/zh/grimm/domestic_servants.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/domestic_servants",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/la_jiachang"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/the_lambkin_and_the_little_fish",
       "slug": "the_lambkin_and_the_little_fish",
       "source": "grimm",
@@ -3004,28 +2784,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_donkey",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/xiao_maolu"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_ungrateful_son",
-      "slug": "the_ungrateful_son",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The ungrateful son",
-        "zh": "不肖之子"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_ungrateful_son.md",
-        "zh": "content/translations/zh/grimm/the_ungrateful_son.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_ungrateful_son",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/buxiao_zhizi"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -3099,28 +2857,6 @@
       }
     },
     {
-      "id": "grimm/the_three_sluggards",
-      "slug": "the_three_sluggards",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The three sluggards",
-        "zh": "三个懒汉"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_three_sluggards.md",
-        "zh": "content/translations/zh/grimm/the_three_sluggards.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_three_sluggards",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/san_ge_lanhan"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/the_twelve_idle_servants",
       "slug": "the_twelve_idle_servants",
       "source": "grimm",
@@ -3143,182 +2879,6 @@
       }
     },
     {
-      "id": "grimm/the_shepherd_boy",
-      "slug": "the_shepherd_boy",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The shepherd boy",
-        "zh": "聪明的小牧童"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_shepherd_boy.md",
-        "zh": "content/translations/zh/grimm/the_shepherd_boy.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_shepherd_boy",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/congming_de_xiao_mutong"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_star-money",
-      "slug": "the_star-money",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The star-money",
-        "zh": "星星银元"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_star-money.md",
-        "zh": "content/translations/zh/grimm/the_star-money.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_star-money",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/xingxing_yinyuan"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_stolen_farthings",
-      "slug": "the_stolen_farthings",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The stolen farthings",
-        "zh": "两枚硬币"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_stolen_farthings.md",
-        "zh": "content/translations/zh/grimm/the_stolen_farthings.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_stolen_farthings",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/liang_mei_yingbi"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/brides_on_their_trial",
-      "slug": "brides_on_their_trial",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Brides on their trial",
-        "zh": "挑媳妇"
-      },
-      "paths": {
-        "en": "content/source/grimm/brides_on_their_trial.md",
-        "zh": "content/translations/zh/grimm/brides_on_their_trial.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/brides_on_their_trial",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/tiao_xifu"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/odds_and_ends",
-      "slug": "odds_and_ends",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Odds and ends",
-        "zh": "扔掉的亚麻"
-      },
-      "paths": {
-        "en": "content/source/grimm/odds_and_ends.md",
-        "zh": "content/translations/zh/grimm/odds_and_ends.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/odds_and_ends",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/reng_diao_de_yama"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_tale_of_cockaigne",
-      "slug": "the_tale_of_cockaigne",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The tale of Cockaigne",
-        "zh": "极乐世界里的故事"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_tale_of_cockaigne.md",
-        "zh": "content/translations/zh/grimm/the_tale_of_cockaigne.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_tale_of_cockaigne",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/jile_shijie_li_de_gushi"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_ditmarsch_tale_of_wonders",
-      "slug": "the_ditmarsch_tale_of_wonders",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The Ditmarsch tale of wonders",
-        "zh": "迪特马斯的奇谈怪论"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_ditmarsch_tale_of_wonders.md",
-        "zh": "content/translations/zh/grimm/the_ditmarsch_tale_of_wonders.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_ditmarsch_tale_of_wonders",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/di_te_ma_si_de_qitan_guai_lun"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/a_riddling_tale",
-      "slug": "a_riddling_tale",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "A riddling tale",
-        "zh": "谜语童话"
-      },
-      "paths": {
-        "en": "content/source/grimm/a_riddling_tale.md",
-        "zh": "content/translations/zh/grimm/a_riddling_tale.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/a_riddling_tale",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/miyu_tonghua"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/snow-white_and_rose-red",
       "slug": "snow-white_and_rose-red",
       "source": "grimm",
@@ -3334,28 +2894,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/snow-white_and_rose-red",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/baixue_yu_hong_mei"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_wise_servant",
-      "slug": "the_wise_servant",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The wise servant",
-        "zh": "聪明的小伙计"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_wise_servant.md",
-        "zh": "content/translations/zh/grimm/the_wise_servant.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_wise_servant",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/congming_de_xiao_huoji"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -3451,28 +2989,6 @@
       }
     },
     {
-      "id": "grimm/the_peasant_in_heaven",
-      "slug": "the_peasant_in_heaven",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The peasant in heaven",
-        "zh": "天堂里的农夫"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_peasant_in_heaven.md",
-        "zh": "content/translations/zh/grimm/the_peasant_in_heaven.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_peasant_in_heaven",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/tiantang_li_de_nongfu"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/lean_lisa",
       "slug": "lean_lisa",
       "source": "grimm",
@@ -3554,50 +3070,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_willow-wren",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/liba_guowang"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_sole",
-      "slug": "the_sole",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The sole",
-        "zh": "鲽鱼"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_sole.md",
-        "zh": "content/translations/zh/grimm/the_sole.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_sole",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/die_yu"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_bittern_and_the_hoopoe",
-      "slug": "the_bittern_and_the_hoopoe",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The bittern and the hoopoe",
-        "zh": "鸬鹚和戴胜"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_bittern_and_the_hoopoe.md",
-        "zh": "content/translations/zh/grimm/the_bittern_and_the_hoopoe.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_bittern_and_the_hoopoe",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/lu_ci_he_dai_sheng"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -3825,28 +3297,6 @@
       }
     },
     {
-      "id": "grimm/the_nail",
-      "slug": "the_nail",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The nail",
-        "zh": "钉子"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_nail.md",
-        "zh": "content/translations/zh/grimm/the_nail.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_nail",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/dinzi"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/the_poor_boy_in_the_grave",
       "slug": "the_poor_boy_in_the_grave",
       "source": "grimm",
@@ -4023,28 +3473,6 @@
       }
     },
     {
-      "id": "grimm/the_ear_of_corn",
-      "slug": "the_ear_of_corn",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The ear of corn",
-        "zh": "麦穗的故事"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_ear_of_corn.md",
-        "zh": "content/translations/zh/grimm/the_ear_of_corn.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_ear_of_corn",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/mai_sui_de_gushi"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/the_grave-mound",
       "slug": "the_grave-mound",
       "source": "grimm",
@@ -4155,28 +3583,6 @@
       }
     },
     {
-      "id": "grimm/the_golden_key",
-      "slug": "the_golden_key",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The golden key",
-        "zh": "金钥匙"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_golden_key.md",
-        "zh": "content/translations/zh/grimm/the_golden_key.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_golden_key",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/jin_yaoshi"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/st_joseph_in_the_forest",
       "slug": "st_joseph_in_the_forest",
       "source": "grimm",
@@ -4243,28 +3649,6 @@
       }
     },
     {
-      "id": "grimm/gods_food",
-      "slug": "gods_food",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "God's food",
-        "zh": "上帝的食物"
-      },
-      "paths": {
-        "en": "content/source/grimm/gods_food.md",
-        "zh": "content/translations/zh/grimm/gods_food.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/gods_food",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/shangdi_de_shiwu"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/the_three_green_twigs",
       "slug": "the_three_green_twigs",
       "source": "grimm",
@@ -4287,28 +3671,6 @@
       }
     },
     {
-      "id": "grimm/our_ladys_little_glass",
-      "slug": "our_ladys_little_glass",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "Our lady's little glass",
-        "zh": "圣母的小酒杯"
-      },
-      "paths": {
-        "en": "content/source/grimm/our_ladys_little_glass.md",
-        "zh": "content/translations/zh/grimm/our_ladys_little_glass.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/our_ladys_little_glass",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/shengmu_de_xiao_jiubei"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
       "id": "grimm/the_aged_mother",
       "slug": "the_aged_mother",
       "source": "grimm",
@@ -4324,28 +3686,6 @@
       "sourceUrls": {
         "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_aged_mother",
         "zh": "https://www.grimmstories.com/zh/grimm_tonghua/lao_mama"
-      },
-      "sourceNames": {
-        "en": "GrimmStories",
-        "zh": "GrimmStories"
-      }
-    },
-    {
-      "id": "grimm/the_hazel-branch",
-      "slug": "the_hazel-branch",
-      "source": "grimm",
-      "sourceLabel": "Grimm",
-      "title": {
-        "en": "The hazel-branch",
-        "zh": "榛树枝"
-      },
-      "paths": {
-        "en": "content/source/grimm/the_hazel-branch.md",
-        "zh": "content/translations/zh/grimm/the_hazel-branch.md"
-      },
-      "sourceUrls": {
-        "en": "https://www.grimmstories.com/en/grimm_fairy-tales/the_hazel-branch",
-        "zh": "https://www.grimmstories.com/zh/grimm_tonghua/zhen_shuzhi"
       },
       "sourceNames": {
         "en": "GrimmStories",
@@ -7351,7 +6691,7 @@
       "sourceLabel": "Arabian Nights",
       "title": {
         "en": "The Story of the Second Old Man, and of the Two Black Dogs",
-        "zh": "阿卜杜拉和两条狗的故事"
+        "zh": "三兄弟和两条黑狗的故事"
       },
       "paths": {
         "en": "content/source/arabian/the_story_of_the_second_old_man_and_of_the_two_black_dogs.md",

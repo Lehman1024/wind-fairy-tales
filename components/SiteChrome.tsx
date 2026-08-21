@@ -28,6 +28,14 @@ const PUBLIC_SECURITY_RECORD_URL =
     ? `https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=${PUBLIC_SECURITY_RECORD_CODE}`
     : "https://www.beian.gov.cn/");
 
+function GitHubIcon({ size = 16 }: { size?: number }) {
+  return (
+    <svg aria-hidden="true" fill="currentColor" height={size} viewBox="0 0 24 24" width={size}>
+      <path d="M12 2C6.477 2 2 6.584 2 12.223c0 4.515 2.865 8.342 6.839 9.694.5.095.683-.222.683-.492 0-.243-.01-1.052-.014-1.91-2.782.618-3.369-1.37-3.369-1.37-.454-1.178-1.11-1.492-1.11-1.492-.908-.637.069-.624.069-.624 1.004.072 1.532 1.055 1.532 1.055.892 1.563 2.341 1.111 2.91.85.091-.661.35-1.111.636-1.367-2.22-.258-4.555-1.138-4.555-5.067 0-1.119.39-2.034 1.029-2.751-.103-.259-.447-1.3.098-2.71 0 0 .84-.275 2.75 1.05A9.35 9.35 0 0 1 12 7.06c.85.004 1.705.117 2.504.344 1.909-1.325 2.747-1.05 2.747-1.05.547 1.41.203 2.451.1 2.71.64.717 1.028 1.632 1.028 2.751 0 3.939-2.339 4.806-4.566 5.059.359.317.679.943.679 1.901 0 1.372-.012 2.478-.012 2.815 0 .273.18.593.688.491C19.138 20.561 22 16.735 22 12.223 22 6.584 17.523 2 12 2Z" />
+    </svg>
+  );
+}
+
 type SiteNavProps = {
   homeHref: string;
   language: LanguageMode;
@@ -64,6 +72,16 @@ export function SiteNav({ homeHref, language, nightMode, onHomeClick, onLanguage
         <span>{language === "zh" ? "追风童话故事集" : "Wind Fairy Tales"}</span>
       </Link>
       <div className="site-actions">
+        <a
+          aria-label={language === "zh" ? "在 GitHub 上查看源码" : "View source on GitHub"}
+          className="site-github"
+          href="https://github.com/Lehman1024/wind-fairy-tales"
+          rel="noreferrer"
+          target="_blank"
+        >
+          <GitHubIcon size={16} />
+          <span>GitHub</span>
+        </a>
         <button
           aria-label={language === "zh" ? (nightMode ? "切换日间模式" : "切换夜间模式") : nightMode ? "Switch to day mode" : "Switch to night mode"}
           className={`theme-toggle ${nightMode ? "is-active" : ""}`}
