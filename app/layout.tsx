@@ -1,5 +1,24 @@
+/**
+ * Root document shell with metadata and pre-hydration theme initialization.
+ *
+ * @author Lehman+AI
+ * @site https://www.lehman.top
+ * @since 2026/08/25 11:50
+ */
+
 import type { Metadata } from "next";
 import "./globals.css";
+
+const themeScript = `
+  try {
+    const nightMode = window.localStorage.getItem("wind-fairy-tales-theme") === "night";
+    document.documentElement.classList.toggle("page--night", nightMode);
+    document.documentElement.style.colorScheme = nightMode ? "dark" : "light";
+  } catch {
+    document.documentElement.classList.remove("page--night");
+    document.documentElement.style.colorScheme = "light";
+  }
+`;
 
 export const metadata: Metadata = {
   title: {
@@ -18,7 +37,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="zh-CN">
+    <html lang="zh-CN" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} id="theme-initializer" />
+      </head>
       <body>{children}</body>
     </html>
   );

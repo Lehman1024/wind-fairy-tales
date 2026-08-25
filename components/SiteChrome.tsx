@@ -2,7 +2,7 @@
  * Shared site chrome with navigation, theme switching, footer links, and scroll controls.
  *
  * @author Lehman+AI
- * @blog https://www.lehman.top
+ * @site https://www.lehman.top
  * @since 2026/06/16 13:42
  */
 
@@ -45,20 +45,29 @@ type SiteNavProps = {
   onThemeToggle: () => void;
 };
 
+function applySiteTheme(nightMode: boolean) {
+  document.documentElement.classList.toggle("page--night", nightMode);
+  document.documentElement.style.colorScheme = nightMode ? "dark" : "light";
+}
+
 export function useSiteTheme() {
   const [nightMode, setNightMode] = useState(false);
 
   useEffect(() => {
     const storedTheme = readStorageItem(THEME_STORAGE_KEY);
-    setNightMode(storedTheme === "night");
+    const nextNightMode =
+      storedTheme === "night" ||
+      (storedTheme !== "day" && document.documentElement.classList.contains("page--night"));
+
+    applySiteTheme(nextNightMode);
+    setNightMode(nextNightMode);
   }, []);
 
   function toggleTheme() {
-    setNightMode((value) => {
-      const nextValue = !value;
-      writeStorageItem(THEME_STORAGE_KEY, nextValue ? "night" : "day");
-      return nextValue;
-    });
+    const nextNightMode = !document.documentElement.classList.contains("page--night");
+    applySiteTheme(nextNightMode);
+    writeStorageItem(THEME_STORAGE_KEY, nextNightMode ? "night" : "day");
+    setNightMode(nextNightMode);
   }
 
   return { nightMode, toggleTheme };
@@ -83,12 +92,14 @@ export function SiteNav({ homeHref, language, nightMode, onHomeClick, onLanguage
         </a>
         <button
           aria-label={language === "zh" ? (nightMode ? "切换日间模式" : "切换夜间模式") : nightMode ? "Switch to day mode" : "Switch to night mode"}
-          className={`theme-toggle ${nightMode ? "is-active" : ""}`}
+          className="theme-toggle"
           onClick={onThemeToggle}
           type="button"
         >
-          {nightMode ? <Sun aria-hidden="true" size={16} /> : <Moon aria-hidden="true" size={16} />}
-          <span>{language === "zh" ? (nightMode ? "日间" : "夜间") : nightMode ? "Day" : "Night"}</span>
+          <Moon aria-hidden="true" className="theme-toggle__night-icon" size={16} />
+          <Sun aria-hidden="true" className="theme-toggle__day-icon" size={16} />
+          <span className="theme-toggle__night-label">{language === "zh" ? "夜间" : "Night"}</span>
+          <span className="theme-toggle__day-label">{language === "zh" ? "日间" : "Day"}</span>
         </button>
         <div className="language-switch" aria-label={language === "zh" ? "语言切换" : "Language switch"}>
           <button

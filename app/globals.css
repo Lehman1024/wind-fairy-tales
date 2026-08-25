@@ -2,7 +2,7 @@
  * Global visual system and responsive layouts for the bilingual fairy-tale reading site.
  *
  * @author Lehman+AI
- * @blog https://www.lehman.top
+ * @site https://www.lehman.top
  * @since 2026/06/11 10:36
  */
 
@@ -55,6 +55,10 @@ body {
     sans-serif;
 }
 
+html.page--night body {
+  background: #172131;
+}
+
 button,
 input,
 select {
@@ -94,31 +98,6 @@ p {
   background:
     radial-gradient(circle at 50% 35%, rgba(255, 209, 102, 0.32), transparent 28%),
     var(--paper);
-}
-
-.page-loader--overlay {
-  position: fixed;
-  z-index: 100;
-  inset: 0;
-  background: rgba(255, 248, 236, 0.92);
-  backdrop-filter: blur(8px);
-}
-
-.page-loader--transparent {
-  background: rgba(255, 252, 245, 0.42);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-.page--night .page-loader--transparent {
-  background: rgba(18, 28, 42, 0.48);
-}
-
-.story-page.is-reading-pending .picture-book-shell,
-.story-page.is-reading-pending .reader-shell,
-.story-page.is-reading-pending .story-nav {
-  pointer-events: none;
-  user-select: none;
 }
 
 .page-loader__card {
@@ -279,8 +258,22 @@ p {
   font-weight: 950;
 }
 
-.theme-toggle.is-active {
-  background: #e1f2ff;
+.theme-toggle__day-icon,
+.theme-toggle__day-label {
+  display: none;
+}
+
+html.page--night .theme-toggle__night-icon,
+html.page--night .theme-toggle__night-label {
+  display: none;
+}
+
+html.page--night .theme-toggle__day-icon {
+  display: block;
+}
+
+html.page--night .theme-toggle__day-label {
+  display: inline;
 }
 
 .catalog-hero {
@@ -1380,6 +1373,10 @@ p {
   opacity: 1;
 }
 
+.picture-book-image.has-error .picture-book-image__glow {
+  animation: none;
+}
+
 .picture-book-scene__art img {
   display: block;
   width: 100%;
@@ -1752,12 +1749,30 @@ p {
   text-underline-offset: 4px;
 }
 
-.page--night {
+.page--night,
+html.page--night .page {
   color: #fff4dc;
   background:
     linear-gradient(135deg, rgba(58, 79, 104, 0.42), transparent 34%),
     linear-gradient(225deg, rgba(36, 86, 89, 0.28), transparent 38%),
     #172131;
+}
+
+html.page--night .page-loader {
+  background:
+    radial-gradient(circle at 50% 35%, rgba(68, 89, 126, 0.48), transparent 28%),
+    #172131;
+}
+
+html.page--night .page-loader__card {
+  border-color: #f4d58d;
+  background: #202d3e;
+  box-shadow: 10px 10px 0 rgba(244, 213, 141, 0.24), var(--shadow-soft);
+  color: #fff4dc;
+}
+
+html.page--night .page-loader__card>span:last-child {
+  color: #efe3c7;
 }
 
 .page--night .site-nav,
@@ -1906,7 +1921,7 @@ p {
 }
 
 .page--night .language-switch .is-active,
-.page--night .theme-toggle.is-active,
+.page--night .theme-toggle,
 .page--night .story-nav__icon,
 .page--night .top-button__mascot {
   background: var(--sun);
@@ -2158,7 +2173,8 @@ p {
   }
 
   .site-github span,
-  .theme-toggle span {
+  .theme-toggle span,
+  html.page--night .theme-toggle__day-label {
     display: none;
   }
 
