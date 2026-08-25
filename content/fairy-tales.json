@@ -5069,7 +5069,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2122,
-        "zhCharCount": 7032,
+        "zhCharCount": 5105,
         "paragraphCount": 200
       },
       "tags": [],
@@ -5129,7 +5129,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4076,
-        "zhCharCount": 7148,
+        "zhCharCount": 7141,
         "paragraphCount": 379
       },
       "tags": [],
@@ -5158,7 +5158,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 841,
-        "zhCharCount": 1473,
+        "zhCharCount": 1400,
         "paragraphCount": 76
       },
       "tags": [
@@ -5190,7 +5190,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2155,
-        "zhCharCount": 4192,
+        "zhCharCount": 4053,
         "paragraphCount": 209
       },
       "tags": [],
@@ -5219,7 +5219,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4071,
-        "zhCharCount": 6896,
+        "zhCharCount": 6736,
         "paragraphCount": 409
       },
       "tags": [],
@@ -5248,7 +5248,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4987,
-        "zhCharCount": 11209,
+        "zhCharCount": 10959,
         "paragraphCount": 479
       },
       "tags": [],
@@ -5277,7 +5277,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 733,
-        "zhCharCount": 1509,
+        "zhCharCount": 1305,
         "paragraphCount": 68
       },
       "tags": [
@@ -5371,7 +5371,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3306,
-        "zhCharCount": 5989,
+        "zhCharCount": 5723,
         "paragraphCount": 311
       },
       "tags": [],
@@ -5400,7 +5400,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1221,
-        "zhCharCount": 2440,
+        "zhCharCount": 2340,
         "paragraphCount": 120
       },
       "tags": [],
@@ -5460,7 +5460,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 8339,
-        "zhCharCount": 14866,
+        "zhCharCount": 14558,
         "paragraphCount": 353
       },
       "tags": [],
@@ -5489,7 +5489,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2790,
-        "zhCharCount": 5539,
+        "zhCharCount": 5383,
         "paragraphCount": 285
       },
       "tags": [],
@@ -5518,7 +5518,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 690,
-        "zhCharCount": 1344,
+        "zhCharCount": 1307,
         "paragraphCount": 61
       },
       "tags": [
@@ -5550,7 +5550,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1760,
-        "zhCharCount": 3071,
+        "zhCharCount": 2721,
         "paragraphCount": 171
       },
       "tags": [],
@@ -5579,7 +5579,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1698,
-        "zhCharCount": 4029,
+        "zhCharCount": 3359,
         "paragraphCount": 159
       },
       "tags": [],
@@ -5608,7 +5608,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4436,
-        "zhCharCount": 7734,
+        "zhCharCount": 7640,
         "paragraphCount": 428
       },
       "tags": [],
@@ -5637,7 +5637,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1139,
-        "zhCharCount": 2232,
+        "zhCharCount": 2229,
         "paragraphCount": 141
       },
       "tags": [
@@ -5668,7 +5668,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2080,
-        "zhCharCount": 3668,
+        "zhCharCount": 3579,
         "paragraphCount": 231
       },
       "tags": [],
@@ -5697,7 +5697,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 844,
-        "zhCharCount": 1847,
+        "zhCharCount": 1780,
         "paragraphCount": 81
       },
       "tags": [
@@ -5728,7 +5728,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1099,
-        "zhCharCount": 2301,
+        "zhCharCount": 2255,
         "paragraphCount": 111
       },
       "tags": [],
@@ -5786,7 +5786,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 945,
-        "zhCharCount": 1625,
+        "zhCharCount": 1552,
         "paragraphCount": 88
       },
       "tags": [],
@@ -5815,7 +5815,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1605,
-        "zhCharCount": 3022,
+        "zhCharCount": 2870,
         "paragraphCount": 147
       },
       "tags": [],
@@ -5844,7 +5844,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2399,
-        "zhCharCount": 4845,
+        "zhCharCount": 4632,
         "paragraphCount": 229
       },
       "tags": [],
@@ -5873,7 +5873,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1420,
-        "zhCharCount": 2829,
+        "zhCharCount": 2698,
         "paragraphCount": 141
       },
       "tags": [],
@@ -5902,7 +5902,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1954,
-        "zhCharCount": 3713,
+        "zhCharCount": 3371,
         "paragraphCount": 180
       },
       "tags": [],
@@ -5931,7 +5931,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 848,
-        "zhCharCount": 1629,
+        "zhCharCount": 1529,
         "paragraphCount": 87
       },
       "tags": [
@@ -5962,7 +5962,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 13083,
-        "zhCharCount": 19319,
+        "zhCharCount": 19318,
         "paragraphCount": 814
       },
       "tags": [],
@@ -6020,7 +6020,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2502,
-        "zhCharCount": 4812,
+        "zhCharCount": 4752,
         "paragraphCount": 231
       },
       "tags": [],
@@ -6049,7 +6049,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 5274,
-        "zhCharCount": 9491,
+        "zhCharCount": 9360,
         "paragraphCount": 476
       },
       "tags": [],
@@ -6078,7 +6078,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1219,
-        "zhCharCount": 1964,
+        "zhCharCount": 1847,
         "paragraphCount": 112
       },
       "tags": [],
@@ -6107,7 +6107,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 992,
-        "zhCharCount": 3185,
+        "zhCharCount": 2394,
         "paragraphCount": 115
       },
       "tags": [],
@@ -6136,7 +6136,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2838,
-        "zhCharCount": 5635,
+        "zhCharCount": 5573,
         "paragraphCount": 312
       },
       "tags": [],
@@ -6194,7 +6194,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1256,
-        "zhCharCount": 2355,
+        "zhCharCount": 2131,
         "paragraphCount": 115
       },
       "tags": [],
@@ -6223,7 +6223,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1177,
-        "zhCharCount": 2068,
+        "zhCharCount": 1870,
         "paragraphCount": 112
       },
       "tags": [],
@@ -6252,7 +6252,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3401,
-        "zhCharCount": 6012,
+        "zhCharCount": 6011,
         "paragraphCount": 322
       },
       "tags": [],
@@ -6312,7 +6312,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 873,
-        "zhCharCount": 1822,
+        "zhCharCount": 1776,
         "paragraphCount": 88
       },
       "tags": [
@@ -6343,7 +6343,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 938,
-        "zhCharCount": 1573,
+        "zhCharCount": 1530,
         "paragraphCount": 95
       },
       "tags": [],
@@ -6372,7 +6372,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1681,
-        "zhCharCount": 3513,
+        "zhCharCount": 3440,
         "paragraphCount": 168
       },
       "tags": [],
@@ -6401,7 +6401,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1568,
-        "zhCharCount": 2469,
+        "zhCharCount": 2467,
         "paragraphCount": 150
       },
       "tags": [],
@@ -6430,7 +6430,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1659,
-        "zhCharCount": 2505,
+        "zhCharCount": 2469,
         "paragraphCount": 150
       },
       "tags": [],
@@ -6488,7 +6488,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1252,
-        "zhCharCount": 2634,
+        "zhCharCount": 2446,
         "paragraphCount": 129
       },
       "tags": [],
@@ -6517,7 +6517,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 742,
-        "zhCharCount": 2070,
+        "zhCharCount": 1500,
         "paragraphCount": 73
       },
       "tags": [
@@ -6548,7 +6548,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 593,
-        "zhCharCount": 1088,
+        "zhCharCount": 1036,
         "paragraphCount": 58
       },
       "tags": [
@@ -6579,7 +6579,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 8156,
-        "zhCharCount": 14501,
+        "zhCharCount": 13386,
         "paragraphCount": 806
       },
       "tags": [],
@@ -6608,7 +6608,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3152,
-        "zhCharCount": 6332,
+        "zhCharCount": 6040,
         "paragraphCount": 307
       },
       "tags": [],
@@ -6637,7 +6637,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2512,
-        "zhCharCount": 4740,
+        "zhCharCount": 4337,
         "paragraphCount": 247
       },
       "tags": [],
@@ -6666,7 +6666,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1533,
-        "zhCharCount": 3098,
+        "zhCharCount": 3051,
         "paragraphCount": 160
       },
       "tags": [
@@ -6697,7 +6697,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 885,
-        "zhCharCount": 1591,
+        "zhCharCount": 1559,
         "paragraphCount": 91
       },
       "tags": [
@@ -6728,7 +6728,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3300,
-        "zhCharCount": 6033,
+        "zhCharCount": 5913,
         "paragraphCount": 321
       },
       "tags": [],
@@ -6815,7 +6815,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2135,
-        "zhCharCount": 4276,
+        "zhCharCount": 4155,
         "paragraphCount": 206
       },
       "tags": [],
@@ -6844,7 +6844,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 5490,
-        "zhCharCount": 9881,
+        "zhCharCount": 9334,
         "paragraphCount": 533
       },
       "tags": [],
@@ -6873,7 +6873,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2467,
-        "zhCharCount": 3969,
+        "zhCharCount": 3944,
         "paragraphCount": 247
       },
       "tags": [],
@@ -6931,7 +6931,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3138,
-        "zhCharCount": 5390,
+        "zhCharCount": 5241,
         "paragraphCount": 307
       },
       "tags": [],
@@ -6960,7 +6960,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1420,
-        "zhCharCount": 2537,
+        "zhCharCount": 2481,
         "paragraphCount": 131
       },
       "tags": [],
@@ -6989,7 +6989,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1634,
-        "zhCharCount": 3029,
+        "zhCharCount": 3025,
         "paragraphCount": 165
       },
       "tags": [],
@@ -7018,7 +7018,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3467,
-        "zhCharCount": 5596,
+        "zhCharCount": 5594,
         "paragraphCount": 343
       },
       "tags": [
@@ -7049,7 +7049,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1333,
-        "zhCharCount": 2485,
+        "zhCharCount": 2456,
         "paragraphCount": 132
       },
       "tags": [
@@ -7080,7 +7080,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1688,
-        "zhCharCount": 3096,
+        "zhCharCount": 3023,
         "paragraphCount": 160
       },
       "tags": [],
@@ -7109,7 +7109,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 702,
-        "zhCharCount": 1434,
+        "zhCharCount": 1378,
         "paragraphCount": 70
       },
       "tags": [
@@ -7235,7 +7235,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4144,
-        "zhCharCount": 7755,
+        "zhCharCount": 7748,
         "paragraphCount": 408
       },
       "tags": [],
@@ -7293,7 +7293,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1359,
-        "zhCharCount": 2451,
+        "zhCharCount": 2344,
         "paragraphCount": 135
       },
       "tags": [],
@@ -7322,7 +7322,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 805,
-        "zhCharCount": 1731,
+        "zhCharCount": 1574,
         "paragraphCount": 80
       },
       "tags": [
@@ -7353,7 +7353,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2055,
-        "zhCharCount": 5193,
+        "zhCharCount": 4425,
         "paragraphCount": 212
       },
       "tags": [],
@@ -7382,7 +7382,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4764,
-        "zhCharCount": 9442,
+        "zhCharCount": 8818,
         "paragraphCount": 434
       },
       "tags": [
@@ -7413,7 +7413,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3320,
-        "zhCharCount": 6682,
+        "zhCharCount": 6503,
         "paragraphCount": 344
       },
       "tags": [
@@ -7445,7 +7445,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1859,
-        "zhCharCount": 3829,
+        "zhCharCount": 3158,
         "paragraphCount": 171
       },
       "tags": [],
@@ -7474,7 +7474,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2973,
-        "zhCharCount": 5681,
+        "zhCharCount": 5621,
         "paragraphCount": 284
       },
       "tags": [],
@@ -7503,7 +7503,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2084,
-        "zhCharCount": 3737,
+        "zhCharCount": 3688,
         "paragraphCount": 200
       },
       "tags": [
@@ -7534,7 +7534,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2547,
-        "zhCharCount": 4869,
+        "zhCharCount": 4664,
         "paragraphCount": 249
       },
       "tags": [],
@@ -7656,7 +7656,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 6686,
-        "zhCharCount": 8187,
+        "zhCharCount": 7914,
         "paragraphCount": 695
       },
       "tags": [],
@@ -7718,7 +7718,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3780,
-        "zhCharCount": 10411,
+        "zhCharCount": 9501,
         "paragraphCount": 376
       },
       "tags": [],
@@ -7747,7 +7747,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1662,
-        "zhCharCount": 3558,
+        "zhCharCount": 3428,
         "paragraphCount": 154
       },
       "tags": [],
@@ -7776,7 +7776,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1172,
-        "zhCharCount": 1999,
+        "zhCharCount": 1995,
         "paragraphCount": 110
       },
       "tags": [],
@@ -7805,7 +7805,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 647,
-        "zhCharCount": 1391,
+        "zhCharCount": 1279,
         "paragraphCount": 62
       },
       "tags": [
@@ -7836,7 +7836,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2297,
-        "zhCharCount": 4334,
+        "zhCharCount": 4307,
         "paragraphCount": 210
       },
       "tags": [],
@@ -7923,7 +7923,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1765,
-        "zhCharCount": 3352,
+        "zhCharCount": 3245,
         "paragraphCount": 185
       },
       "tags": [],
@@ -7952,7 +7952,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 862,
-        "zhCharCount": 1667,
+        "zhCharCount": 1658,
         "paragraphCount": 89
       },
       "tags": [
@@ -7983,7 +7983,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 703,
-        "zhCharCount": 1506,
+        "zhCharCount": 1470,
         "paragraphCount": 68
       },
       "tags": [
@@ -8132,7 +8132,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1642,
-        "zhCharCount": 2267,
+        "zhCharCount": 2264,
         "paragraphCount": 159
       },
       "tags": [
@@ -8164,7 +8164,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 5919,
-        "zhCharCount": 10753,
+        "zhCharCount": 10694,
         "paragraphCount": 556
       },
       "tags": [],
@@ -8193,7 +8193,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1810,
-        "zhCharCount": 3337,
+        "zhCharCount": 3306,
         "paragraphCount": 180
       },
       "tags": [],
@@ -8222,7 +8222,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1495,
-        "zhCharCount": 2572,
+        "zhCharCount": 2488,
         "paragraphCount": 141
       },
       "tags": [],
@@ -8280,7 +8280,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3404,
-        "zhCharCount": 6363,
+        "zhCharCount": 6069,
         "paragraphCount": 330
       },
       "tags": [],
@@ -8309,7 +8309,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 572,
-        "zhCharCount": 1506,
+        "zhCharCount": 1202,
         "paragraphCount": 57
       },
       "tags": [
@@ -8371,7 +8371,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1458,
-        "zhCharCount": 2849,
+        "zhCharCount": 2833,
         "paragraphCount": 143
       },
       "tags": [],
@@ -8400,7 +8400,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2639,
-        "zhCharCount": 4976,
+        "zhCharCount": 4886,
         "paragraphCount": 253
       },
       "tags": [
@@ -8431,7 +8431,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 2744,
-        "zhCharCount": 4540,
+        "zhCharCount": 4397,
         "paragraphCount": 282
       },
       "tags": [],
@@ -8460,7 +8460,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 3701,
-        "zhCharCount": 6532,
+        "zhCharCount": 6469,
         "paragraphCount": 356
       },
       "tags": [
@@ -8522,7 +8522,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 6308,
-        "zhCharCount": 11558,
+        "zhCharCount": 11502,
         "paragraphCount": 590
       },
       "tags": [],
@@ -8551,7 +8551,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 4137,
-        "zhCharCount": 7193,
+        "zhCharCount": 6937,
         "paragraphCount": 385
       },
       "tags": [],
@@ -8580,7 +8580,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 924,
-        "zhCharCount": 2162,
+        "zhCharCount": 2013,
         "paragraphCount": 90
       },
       "tags": [],
@@ -8609,7 +8609,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 819,
-        "zhCharCount": 1774,
+        "zhCharCount": 1524,
         "paragraphCount": 79
       },
       "tags": [
@@ -8640,7 +8640,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1304,
-        "zhCharCount": 2619,
+        "zhCharCount": 2592,
         "paragraphCount": 134
       },
       "tags": [],
@@ -8700,7 +8700,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1497,
-        "zhCharCount": 3792,
+        "zhCharCount": 2663,
         "paragraphCount": 160
       },
       "tags": [],
@@ -8729,7 +8729,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 702,
-        "zhCharCount": 1610,
+        "zhCharCount": 1184,
         "paragraphCount": 68
       },
       "tags": [
@@ -8820,7 +8820,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 678,
-        "zhCharCount": 1323,
+        "zhCharCount": 1297,
         "paragraphCount": 70
       },
       "tags": [
@@ -8851,7 +8851,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1450,
-        "zhCharCount": 2695,
+        "zhCharCount": 2682,
         "paragraphCount": 148
       },
       "tags": [],
@@ -8880,7 +8880,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 5472,
-        "zhCharCount": 7847,
+        "zhCharCount": 7699,
         "paragraphCount": 527
       },
       "tags": [],
@@ -8909,7 +8909,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1422,
-        "zhCharCount": 2402,
+        "zhCharCount": 2370,
         "paragraphCount": 136
       },
       "tags": [],
@@ -8938,7 +8938,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1854,
-        "zhCharCount": 4055,
+        "zhCharCount": 3985,
         "paragraphCount": 197
       },
       "tags": [],
@@ -8967,7 +8967,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1023,
-        "zhCharCount": 1819,
+        "zhCharCount": 1708,
         "paragraphCount": 98
       },
       "tags": [],
@@ -8996,7 +8996,7 @@
       "translationStatus": "complete",
       "stats": {
         "wordCount": 1587,
-        "zhCharCount": 2963,
+        "zhCharCount": 2924,
         "paragraphCount": 158
       },
       "tags": [],
